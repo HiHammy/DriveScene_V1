@@ -1,0 +1,13 @@
+sequence_name,benchmark_category,weather,scene,timeofday,status,elapsed_minutes,error
+b2036451-aa924fd1,rainy,rainy,residential,dawn/dusk,completed,0.77,
+b20eae11-149766ce,rainy,rainy,city street,night,completed,0.76,
+b204a5c1-05981158,snowy,snowy,city street,daytime,completed,0.0,
+b237db93-fab44bf2,snowy,snowy,highway,daytime,completed,0.74,
+b2505382-549785d3,night,clear,city street,night,completed,0.78,
+b1e62c91-eca210a9,night,clear,residential,night,completed,0.81,
+b1f4491b-cf446195,highway_day,overcast,highway,daytime,completed,0.84,
+b1ea0ae4-4f770228,highway_day,partly cloudy,highway,daytime,completed,0.79,
+b1e3e9f5-92377424,residential_day,clear,residential,daytime,completed,0.81,
+b20b69d2-650e674d,residential_day,clear,residential,daytime,completed,0.81,
+b22f385b-5d7e5202,city_day,overcast,city street,daytime,completed,0.76,
+b2331b83-a28e6b57,city_day,clear,city street,daytime,completed,0.83,

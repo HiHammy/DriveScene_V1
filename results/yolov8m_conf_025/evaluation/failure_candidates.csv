@@ -1,0 +1,201 @@
+sample_id,gt_count,pred_count,true_positives,false_positives,false_negatives,precision,recall,weather,scene,time_of_day,image_path,label_path,failure_score
+bcf55067-920ad457,45,12,10,2,35,0.8333333333333334,0.2222222222222222,clear,residential,daytime,data/bdd100k_sample/images/val/bcf55067-920ad457.jpg,data/bdd100k_sample/labels/detection/bcf55067-920ad457.json,72
+c1557ff7-0103f652,37,11,8,3,29,0.7272727272727273,0.21621621621621623,clear,city street,night,data/bdd100k_sample/images/val/c1557ff7-0103f652.jpg,data/bdd100k_sample/labels/detection/c1557ff7-0103f652.json,61
+c7922063-76dde2db,36,13,9,4,27,0.6923076923076923,0.25,overcast,city street,daytime,data/bdd100k_sample/images/val/c7922063-76dde2db.jpg,data/bdd100k_sample/labels/detection/c7922063-76dde2db.json,58
+bc2552ff-c72260e0,33,7,6,1,27,0.8571428571428571,0.18181818181818182,clear,city street,daytime,data/bdd100k_sample/images/val/bc2552ff-c72260e0.jpg,data/bdd100k_sample/labels/detection/bc2552ff-c72260e0.json,55
+b803d91d-17b149ce,40,24,17,7,23,0.7083333333333334,0.425,snowy,city street,daytime,data/bdd100k_sample/images/val/b803d91d-17b149ce.jpg,data/bdd100k_sample/labels/detection/b803d91d-17b149ce.json,53
+bb97c366-2adf3cdc,35,18,12,6,23,0.6666666666666666,0.34285714285714286,overcast,city street,daytime,data/bdd100k_sample/images/val/bb97c366-2adf3cdc.jpg,data/bdd100k_sample/labels/detection/bb97c366-2adf3cdc.json,52
+bd626633-ad3626a7,33,11,9,2,24,0.8181818181818182,0.2727272727272727,clear,city street,night,data/bdd100k_sample/images/val/bd626633-ad3626a7.jpg,data/bdd100k_sample/labels/detection/bd626633-ad3626a7.json,50
+c4a19ba6-872ab53e,38,16,14,2,24,0.875,0.3684210526315789,undefined,city street,daytime,data/bdd100k_sample/images/val/c4a19ba6-872ab53e.jpg,data/bdd100k_sample/labels/detection/c4a19ba6-872ab53e.json,50
+b2b70230-bad4ff6e,32,19,11,8,21,0.5789473684210527,0.34375,partly cloudy,parking lot,daytime,data/bdd100k_sample/images/val/b2b70230-bad4ff6e.jpg,data/bdd100k_sample/labels/detection/b2b70230-bad4ff6e.json,50
+c1ed2bc1-883eb236,31,15,9,6,22,0.6,0.2903225806451613,snowy,city street,night,data/bdd100k_sample/images/val/c1ed2bc1-883eb236.jpg,data/bdd100k_sample/labels/detection/c1ed2bc1-883eb236.json,50
+bdd0049d-8c592c39,43,28,22,6,21,0.7857142857142857,0.5116279069767442,clear,city street,daytime,data/bdd100k_sample/images/val/bdd0049d-8c592c39.jpg,data/bdd100k_sample/labels/detection/bdd0049d-8c592c39.json,48
+bcd37eef-1b958ae3,29,6,6,0,23,1.0,0.20689655172413793,clear,highway,night,data/bdd100k_sample/images/val/bcd37eef-1b958ae3.jpg,data/bdd100k_sample/labels/detection/bcd37eef-1b958ae3.json,46
+bcd900a7-02adf687,25,16,7,9,18,0.4375,0.28,overcast,city street,daytime,data/bdd100k_sample/images/val/bcd900a7-02adf687.jpg,data/bdd100k_sample/labels/detection/bcd900a7-02adf687.json,45
+ca28f275-cac4f254,29,11,8,3,21,0.7272727272727273,0.27586206896551724,clear,city street,night,data/bdd100k_sample/images/val/ca28f275-cac4f254.jpg,data/bdd100k_sample/labels/detection/ca28f275-cac4f254.json,45
+c98a01d0-a1e7bb72,31,10,9,1,22,0.9,0.2903225806451613,clear,city street,night,data/bdd100k_sample/images/val/c98a01d0-a1e7bb72.jpg,data/bdd100k_sample/labels/detection/c98a01d0-a1e7bb72.json,45
+c7284932-c3a7badf,23,3,2,1,21,0.6666666666666666,0.08695652173913043,snowy,city street,night,data/bdd100k_sample/images/val/c7284932-c3a7badf.jpg,data/bdd100k_sample/labels/detection/c7284932-c3a7badf.json,43
+c48ba79f-a2bf2dcf,27,13,8,5,19,0.6153846153846154,0.2962962962962963,clear,city street,night,data/bdd100k_sample/images/val/c48ba79f-a2bf2dcf.jpg,data/bdd100k_sample/labels/detection/c48ba79f-a2bf2dcf.json,43
+b4aefa17-2444bcc7,37,26,19,7,18,0.7307692307692307,0.5135135135135135,overcast,city street,daytime,data/bdd100k_sample/images/val/b4aefa17-2444bcc7.jpg,data/bdd100k_sample/labels/detection/b4aefa17-2444bcc7.json,43
+c5a4ccc0-87c6df6e,29,12,9,3,20,0.75,0.3103448275862069,partly cloudy,city street,daytime,data/bdd100k_sample/images/val/c5a4ccc0-87c6df6e.jpg,data/bdd100k_sample/labels/detection/c5a4ccc0-87c6df6e.json,43
+b87ca2c5-c3c18e68,30,21,13,8,17,0.6190476190476191,0.43333333333333335,undefined,city street,daytime,data/bdd100k_sample/images/val/b87ca2c5-c3c18e68.jpg,data/bdd100k_sample/labels/detection/b87ca2c5-c3c18e68.json,42
+b7e98aaf-df117cd8,30,12,10,2,20,0.8333333333333334,0.3333333333333333,clear,residential,night,data/bdd100k_sample/images/val/b7e98aaf-df117cd8.jpg,data/bdd100k_sample/labels/detection/b7e98aaf-df117cd8.json,42
+b43bcc83-c97d569e,32,14,12,2,20,0.8571428571428571,0.375,partly cloudy,city street,daytime,data/bdd100k_sample/images/val/b43bcc83-c97d569e.jpg,data/bdd100k_sample/labels/detection/b43bcc83-c97d569e.json,42
+b4b09f5b-11633a17,19,12,3,9,16,0.25,0.15789473684210525,clear,city street,night,data/bdd100k_sample/images/val/b4b09f5b-11633a17.jpg,data/bdd100k_sample/labels/detection/b4b09f5b-11633a17.json,41
+c342b42d-09b85192,25,9,6,3,19,0.6666666666666666,0.24,clear,city street,night,data/bdd100k_sample/images/val/c342b42d-09b85192.jpg,data/bdd100k_sample/labels/detection/c342b42d-09b85192.json,41
+bdf8fcad-f9afb0af,26,12,8,4,18,0.6666666666666666,0.3076923076923077,clear,city street,dawn/dusk,data/bdd100k_sample/images/val/bdf8fcad-f9afb0af.jpg,data/bdd100k_sample/labels/detection/bdf8fcad-f9afb0af.json,40
+bc07d865-b2971089,24,4,4,0,20,1.0,0.16666666666666666,clear,highway,night,data/bdd100k_sample/images/val/bc07d865-b2971089.jpg,data/bdd100k_sample/labels/detection/bc07d865-b2971089.json,40
+c0035eda-6e1b34d6,30,10,10,0,20,1.0,0.3333333333333333,overcast,city street,daytime,data/bdd100k_sample/images/val/c0035eda-6e1b34d6.jpg,data/bdd100k_sample/labels/detection/c0035eda-6e1b34d6.json,40
+c4e92086-e0ea5438,25,11,7,4,18,0.6363636363636364,0.28,clear,city street,night,data/bdd100k_sample/images/val/c4e92086-e0ea5438.jpg,data/bdd100k_sample/labels/detection/c4e92086-e0ea5438.json,40
+c8c21a87-5eb41ad6,28,11,9,2,19,0.8181818181818182,0.32142857142857145,clear,city street,daytime,data/bdd100k_sample/images/val/c8c21a87-5eb41ad6.jpg,data/bdd100k_sample/labels/detection/c8c21a87-5eb41ad6.json,40
+b284c0e8-b813f3cf,25,10,7,3,18,0.7,0.28,undefined,city street,daytime,data/bdd100k_sample/images/val/b284c0e8-b813f3cf.jpg,data/bdd100k_sample/labels/detection/b284c0e8-b813f3cf.json,39
+c30f013a-9e9fe3ce,27,9,8,1,19,0.8888888888888888,0.2962962962962963,clear,city street,daytime,data/bdd100k_sample/images/val/c30f013a-9e9fe3ce.jpg,data/bdd100k_sample/labels/detection/c30f013a-9e9fe3ce.json,39
+bd1b8b79-16ecdafa,31,16,13,3,18,0.8125,0.41935483870967744,overcast,city street,dawn/dusk,data/bdd100k_sample/images/val/bd1b8b79-16ecdafa.jpg,data/bdd100k_sample/labels/detection/bd1b8b79-16ecdafa.json,39
+c95fecc3-4a1dd709,27,14,10,4,17,0.7142857142857143,0.37037037037037035,partly cloudy,residential,daytime,data/bdd100k_sample/images/val/c95fecc3-4a1dd709.jpg,data/bdd100k_sample/labels/detection/c95fecc3-4a1dd709.json,38
+b6d82c09-389f4f78,29,16,12,4,17,0.75,0.41379310344827586,snowy,city street,daytime,data/bdd100k_sample/images/val/b6d82c09-389f4f78.jpg,data/bdd100k_sample/labels/detection/b6d82c09-389f4f78.json,38
+c605bc6e-b329a5c1,25,14,9,5,16,0.6428571428571429,0.36,snowy,city street,night,data/bdd100k_sample/images/val/c605bc6e-b329a5c1.jpg,data/bdd100k_sample/labels/detection/c605bc6e-b329a5c1.json,37
+b39ffdda-eec0cc38,25,16,10,6,15,0.625,0.4,partly cloudy,highway,daytime,data/bdd100k_sample/images/val/b39ffdda-eec0cc38.jpg,data/bdd100k_sample/labels/detection/b39ffdda-eec0cc38.json,36
+bcef7536-5c2e5a49,21,3,3,0,18,1.0,0.14285714285714285,clear,highway,night,data/bdd100k_sample/images/val/bcef7536-5c2e5a49.jpg,data/bdd100k_sample/labels/detection/bcef7536-5c2e5a49.json,36
+c752e922-355b0f70,25,24,13,11,12,0.5416666666666666,0.52,clear,city street,dawn/dusk,data/bdd100k_sample/images/val/c752e922-355b0f70.jpg,data/bdd100k_sample/labels/detection/c752e922-355b0f70.json,35
+bb69d2b0-fc67c3d9,29,16,13,3,16,0.8125,0.4482758620689655,snowy,city street,daytime,data/bdd100k_sample/images/val/bb69d2b0-fc67c3d9.jpg,data/bdd100k_sample/labels/detection/bb69d2b0-fc67c3d9.json,35
+bcbc98a8-5f8e6e4f,19,7,4,3,15,0.5714285714285714,0.21052631578947367,clear,city street,night,data/bdd100k_sample/images/val/bcbc98a8-5f8e6e4f.jpg,data/bdd100k_sample/labels/detection/bcbc98a8-5f8e6e4f.json,33
+b1ff4656-ebcfeb35,19,4,3,1,16,0.75,0.15789473684210525,overcast,city street,daytime,data/bdd100k_sample/images/val/b1ff4656-ebcfeb35.jpg,data/bdd100k_sample/labels/detection/b1ff4656-ebcfeb35.json,33
+bc5e32e9-f71674c4,22,12,8,4,14,0.6666666666666666,0.36363636363636365,clear,city street,dawn/dusk,data/bdd100k_sample/images/val/bc5e32e9-f71674c4.jpg,data/bdd100k_sample/labels/detection/bc5e32e9-f71674c4.json,32
+b84146a1-a5f588ef,23,9,8,1,15,0.8888888888888888,0.34782608695652173,clear,city street,daytime,data/bdd100k_sample/images/val/b84146a1-a5f588ef.jpg,data/bdd100k_sample/labels/detection/b84146a1-a5f588ef.json,31
+c76fbaa1-cd6c2860,22,14,9,5,13,0.6428571428571429,0.4090909090909091,undefined,city street,daytime,data/bdd100k_sample/images/val/c76fbaa1-cd6c2860.jpg,data/bdd100k_sample/labels/detection/c76fbaa1-cd6c2860.json,31
+c315b14e-429b1108,24,9,9,0,15,1.0,0.375,overcast,city street,daytime,data/bdd100k_sample/images/val/c315b14e-429b1108.jpg,data/bdd100k_sample/labels/detection/c315b14e-429b1108.json,30
+b6ff1331-f6d3fba8,25,13,11,2,14,0.8461538461538461,0.44,rainy,residential,daytime,data/bdd100k_sample/images/val/b6ff1331-f6d3fba8.jpg,data/bdd100k_sample/labels/detection/b6ff1331-f6d3fba8.json,30
+b6decb24-3f0404d4,18,10,6,4,12,0.6,0.3333333333333333,snowy,city street,dawn/dusk,data/bdd100k_sample/images/val/b6decb24-3f0404d4.jpg,data/bdd100k_sample/labels/detection/b6decb24-3f0404d4.json,28
+ba9e2861-004544a0,16,4,3,1,13,0.75,0.1875,clear,highway,night,data/bdd100k_sample/images/val/ba9e2861-004544a0.jpg,data/bdd100k_sample/labels/detection/ba9e2861-004544a0.json,27
+b3a9281a-74ae5b60,22,13,10,3,12,0.7692307692307693,0.45454545454545453,clear,city street,dawn/dusk,data/bdd100k_sample/images/val/b3a9281a-74ae5b60.jpg,data/bdd100k_sample/labels/detection/b3a9281a-74ae5b60.json,27
+b5465c6e-0aad0ec3,18,6,5,1,13,0.8333333333333334,0.2777777777777778,clear,city street,night,data/bdd100k_sample/images/val/b5465c6e-0aad0ec3.jpg,data/bdd100k_sample/labels/detection/b5465c6e-0aad0ec3.json,27
+bf293835-27fe9270,22,16,11,5,11,0.6875,0.5,overcast,city street,daytime,data/bdd100k_sample/images/val/bf293835-27fe9270.jpg,data/bdd100k_sample/labels/detection/bf293835-27fe9270.json,27
+b645271a-42c7ec52,24,15,12,3,12,0.8,0.5,rainy,city street,night,data/bdd100k_sample/images/val/b645271a-42c7ec52.jpg,data/bdd100k_sample/labels/detection/b645271a-42c7ec52.json,27
+b641595b-a1ea9ccc,21,9,8,1,13,0.8888888888888888,0.38095238095238093,overcast,highway,daytime,data/bdd100k_sample/images/val/b641595b-a1ea9ccc.jpg,data/bdd100k_sample/labels/detection/b641595b-a1ea9ccc.json,27
+b56edcfa-49d5dd9e,18,5,5,0,13,1.0,0.2777777777777778,clear,highway,night,data/bdd100k_sample/images/val/b56edcfa-49d5dd9e.jpg,data/bdd100k_sample/labels/detection/b56edcfa-49d5dd9e.json,26
+b928271b-fe5cc5d1,21,11,9,2,12,0.8181818181818182,0.42857142857142855,clear,city street,daytime,data/bdd100k_sample/images/val/b928271b-fe5cc5d1.jpg,data/bdd100k_sample/labels/detection/b928271b-fe5cc5d1.json,26
+c482a775-8e9c09c8,18,10,7,3,11,0.7,0.3888888888888889,undefined,city street,daytime,data/bdd100k_sample/images/val/c482a775-8e9c09c8.jpg,data/bdd100k_sample/labels/detection/c482a775-8e9c09c8.json,25
+c994e726-d8b6115b,17,8,6,2,11,0.75,0.35294117647058826,clear,residential,night,data/bdd100k_sample/images/val/c994e726-d8b6115b.jpg,data/bdd100k_sample/labels/detection/c994e726-d8b6115b.json,24
+b205eb4d-f84aaa1a,19,10,8,2,11,0.8,0.42105263157894735,clear,highway,daytime,data/bdd100k_sample/images/val/b205eb4d-f84aaa1a.jpg,data/bdd100k_sample/labels/detection/b205eb4d-f84aaa1a.json,24
+b394dd7a-db2b62a1,17,5,5,0,12,1.0,0.29411764705882354,clear,city street,dawn/dusk,data/bdd100k_sample/images/val/b394dd7a-db2b62a1.jpg,data/bdd100k_sample/labels/detection/b394dd7a-db2b62a1.json,24
+bb7792f1-e7ef3677,25,21,16,5,9,0.7619047619047619,0.64,undefined,city street,daytime,data/bdd100k_sample/images/val/bb7792f1-e7ef3677.jpg,data/bdd100k_sample/labels/detection/bb7792f1-e7ef3677.json,23
+beb53c44-f3619124,13,3,2,1,11,0.6666666666666666,0.15384615384615385,clear,city street,night,data/bdd100k_sample/images/val/beb53c44-f3619124.jpg,data/bdd100k_sample/labels/detection/beb53c44-f3619124.json,23
+b1dce572-c6a8cb5e,21,14,11,3,10,0.7857142857142857,0.5238095238095238,clear,residential,daytime,data/bdd100k_sample/images/val/b1dce572-c6a8cb5e.jpg,data/bdd100k_sample/labels/detection/b1dce572-c6a8cb5e.json,23
+c97fc7da-ed179cad,18,10,8,2,10,0.8,0.4444444444444444,clear,city street,night,data/bdd100k_sample/images/val/c97fc7da-ed179cad.jpg,data/bdd100k_sample/labels/detection/c97fc7da-ed179cad.json,22
+c12ea027-1f29fc11,26,21,17,4,9,0.8095238095238095,0.6538461538461539,undefined,residential,daytime,data/bdd100k_sample/images/val/c12ea027-1f29fc11.jpg,data/bdd100k_sample/labels/detection/c12ea027-1f29fc11.json,22
+c1362f73-3bafc956,12,4,2,2,10,0.5,0.16666666666666666,clear,city street,night,data/bdd100k_sample/images/val/c1362f73-3bafc956.jpg,data/bdd100k_sample/labels/detection/c1362f73-3bafc956.json,22
+ca40ddd3-f81f28e9,14,9,5,4,9,0.5555555555555556,0.35714285714285715,clear,city street,night,data/bdd100k_sample/images/val/ca40ddd3-f81f28e9.jpg,data/bdd100k_sample/labels/detection/ca40ddd3-f81f28e9.json,22
+bc19c993-c0a0f85f,18,10,8,2,10,0.8,0.4444444444444444,overcast,city street,daytime,data/bdd100k_sample/images/val/bc19c993-c0a0f85f.jpg,data/bdd100k_sample/labels/detection/bc19c993-c0a0f85f.json,22
+bf2c174a-547a550a,19,14,10,4,9,0.7142857142857143,0.5263157894736842,undefined,city street,daytime,data/bdd100k_sample/images/val/bf2c174a-547a550a.jpg,data/bdd100k_sample/labels/detection/bf2c174a-547a550a.json,22
+b605d5d8-aec799ca,18,7,7,0,11,1.0,0.3888888888888889,undefined,city street,daytime,data/bdd100k_sample/images/val/b605d5d8-aec799ca.jpg,data/bdd100k_sample/labels/detection/b605d5d8-aec799ca.json,22
+b5479087-2e92b8f5,16,10,7,3,9,0.7,0.4375,clear,residential,night,data/bdd100k_sample/images/val/b5479087-2e92b8f5.jpg,data/bdd100k_sample/labels/detection/b5479087-2e92b8f5.json,21
+c15c29a5-6881956e,16,7,6,1,10,0.8571428571428571,0.375,overcast,city street,daytime,data/bdd100k_sample/images/val/c15c29a5-6881956e.jpg,data/bdd100k_sample/labels/detection/c15c29a5-6881956e.json,21
+bed3db3f-f0ce3c29,16,7,6,1,10,0.8571428571428571,0.375,clear,city street,night,data/bdd100k_sample/images/val/bed3db3f-f0ce3c29.jpg,data/bdd100k_sample/labels/detection/bed3db3f-f0ce3c29.json,21
+c31aa396-beb4f81b,23,17,14,3,9,0.8235294117647058,0.6086956521739131,undefined,city street,daytime,data/bdd100k_sample/images/val/c31aa396-beb4f81b.jpg,data/bdd100k_sample/labels/detection/c31aa396-beb4f81b.json,21
+b2c88d3b-1c1ad881,13,4,3,1,10,0.75,0.23076923076923078,clear,city street,night,data/bdd100k_sample/images/val/b2c88d3b-1c1ad881.jpg,data/bdd100k_sample/labels/detection/b2c88d3b-1c1ad881.json,21
+c760a824-730269a3,21,12,11,1,10,0.9166666666666666,0.5238095238095238,overcast,city street,daytime,data/bdd100k_sample/images/val/c760a824-730269a3.jpg,data/bdd100k_sample/labels/detection/c760a824-730269a3.json,21
+b9ca94a2-7f349303,13,7,4,3,9,0.5714285714285714,0.3076923076923077,overcast,city street,night,data/bdd100k_sample/images/val/b9ca94a2-7f349303.jpg,data/bdd100k_sample/labels/detection/b9ca94a2-7f349303.json,21
+c308561a-7b825f0b,19,21,13,8,6,0.6190476190476191,0.6842105263157895,partly cloudy,city street,daytime,data/bdd100k_sample/images/val/c308561a-7b825f0b.jpg,data/bdd100k_sample/labels/detection/c308561a-7b825f0b.json,20
+b585f637-93030b36,20,12,11,1,9,0.9166666666666666,0.55,snowy,residential,daytime,data/bdd100k_sample/images/val/b585f637-93030b36.jpg,data/bdd100k_sample/labels/detection/b585f637-93030b36.json,19
+c7dab685-05c2f1df,15,10,7,3,8,0.7,0.4666666666666667,clear,highway,daytime,data/bdd100k_sample/images/val/c7dab685-05c2f1df.jpg,data/bdd100k_sample/labels/detection/c7dab685-05c2f1df.json,19
+bb76c63a-f232154d,15,7,6,1,9,0.8571428571428571,0.4,clear,city street,daytime,data/bdd100k_sample/images/val/bb76c63a-f232154d.jpg,data/bdd100k_sample/labels/detection/bb76c63a-f232154d.json,19
+c838d26c-769b5f1b,12,4,3,1,9,0.75,0.25,clear,city street,night,data/bdd100k_sample/images/val/c838d26c-769b5f1b.jpg,data/bdd100k_sample/labels/detection/c838d26c-769b5f1b.json,19
+c15c29a5-b3da941e,15,15,9,6,6,0.6,0.6,overcast,city street,daytime,data/bdd100k_sample/images/val/c15c29a5-b3da941e.jpg,data/bdd100k_sample/labels/detection/c15c29a5-b3da941e.json,18
+c1f9f357-ab0da339,12,6,4,2,8,0.6666666666666666,0.3333333333333333,rainy,highway,daytime,data/bdd100k_sample/images/val/c1f9f357-ab0da339.jpg,data/bdd100k_sample/labels/detection/c1f9f357-ab0da339.json,18
+c589f726-1a6459e8,15,9,7,2,8,0.7777777777777778,0.4666666666666667,overcast,city street,dawn/dusk,data/bdd100k_sample/images/val/c589f726-1a6459e8.jpg,data/bdd100k_sample/labels/detection/c589f726-1a6459e8.json,18
+b764f1b2-7ce1c79f,13,10,6,4,7,0.6,0.46153846153846156,clear,city street,night,data/bdd100k_sample/images/val/b764f1b2-7ce1c79f.jpg,data/bdd100k_sample/labels/detection/b764f1b2-7ce1c79f.json,18
+ca17cd93-f9c06b09,12,6,4,2,8,0.6666666666666666,0.3333333333333333,rainy,city street,night,data/bdd100k_sample/images/val/ca17cd93-f9c06b09.jpg,data/bdd100k_sample/labels/detection/ca17cd93-f9c06b09.json,18
+bb160b7f-0553000b,16,13,9,4,7,0.6923076923076923,0.5625,undefined,city street,daytime,data/bdd100k_sample/images/val/bb160b7f-0553000b.jpg,data/bdd100k_sample/labels/detection/bb160b7f-0553000b.json,18
+c159a842-7a45f3d9,10,1,1,0,9,1.0,0.1,clear,highway,night,data/bdd100k_sample/images/val/c159a842-7a45f3d9.jpg,data/bdd100k_sample/labels/detection/c159a842-7a45f3d9.json,18
+b766079c-62ff02f3,15,9,7,2,8,0.7777777777777778,0.4666666666666667,undefined,city street,daytime,data/bdd100k_sample/images/val/b766079c-62ff02f3.jpg,data/bdd100k_sample/labels/detection/b766079c-62ff02f3.json,18
+c174a2be-b32a8285,14,5,5,0,9,1.0,0.35714285714285715,overcast,city street,daytime,data/bdd100k_sample/images/val/c174a2be-b32a8285.jpg,data/bdd100k_sample/labels/detection/c174a2be-b32a8285.json,18
+c926408d-366b16ee,12,3,3,0,9,1.0,0.25,clear,highway,dawn/dusk,data/bdd100k_sample/images/val/c926408d-366b16ee.jpg,data/bdd100k_sample/labels/detection/c926408d-366b16ee.json,18
+c737e602-e8793fdc,25,25,19,6,6,0.76,0.76,clear,city street,daytime,data/bdd100k_sample/images/val/c737e602-e8793fdc.jpg,data/bdd100k_sample/labels/detection/c737e602-e8793fdc.json,18
+b30b460d-73d12a29,12,11,6,5,6,0.5454545454545454,0.5,clear,city street,night,data/bdd100k_sample/images/val/b30b460d-73d12a29.jpg,data/bdd100k_sample/labels/detection/b30b460d-73d12a29.json,17
+c82b8f6c-0e90f4f7,10,6,3,3,7,0.5,0.3,clear,city street,night,data/bdd100k_sample/images/val/c82b8f6c-0e90f4f7.jpg,data/bdd100k_sample/labels/detection/c82b8f6c-0e90f4f7.json,17
+c6af6422-517e663a,14,10,7,3,7,0.7,0.5,clear,residential,dawn/dusk,data/bdd100k_sample/images/val/c6af6422-517e663a.jpg,data/bdd100k_sample/labels/detection/c6af6422-517e663a.json,17
+c0c23a94-d914f7ec,14,7,6,1,8,0.8571428571428571,0.42857142857142855,clear,highway,daytime,data/bdd100k_sample/images/val/c0c23a94-d914f7ec.jpg,data/bdd100k_sample/labels/detection/c0c23a94-d914f7ec.json,17
+b5032e1d-d2f24352,19,18,13,5,6,0.7222222222222222,0.6842105263157895,clear,residential,daytime,data/bdd100k_sample/images/val/b5032e1d-d2f24352.jpg,data/bdd100k_sample/labels/detection/b5032e1d-d2f24352.json,17
+b4a2565f-3fc0ab61,10,6,3,3,7,0.5,0.3,clear,city street,daytime,data/bdd100k_sample/images/val/b4a2565f-3fc0ab61.jpg,data/bdd100k_sample/labels/detection/b4a2565f-3fc0ab61.json,17
+bfb4dfcd-2f987f2b,14,16,9,7,5,0.5625,0.6428571428571429,clear,city street,daytime,data/bdd100k_sample/images/val/bfb4dfcd-2f987f2b.jpg,data/bdd100k_sample/labels/detection/bfb4dfcd-2f987f2b.json,17
+bfc5dbe7-792c876f,13,9,6,3,7,0.6666666666666666,0.46153846153846156,snowy,city street,daytime,data/bdd100k_sample/images/val/bfc5dbe7-792c876f.jpg,data/bdd100k_sample/labels/detection/bfc5dbe7-792c876f.json,17
+c0c9ec9a-ce2ae421,8,4,1,3,7,0.25,0.125,clear,city street,night,data/bdd100k_sample/images/val/c0c9ec9a-ce2ae421.jpg,data/bdd100k_sample/labels/detection/c0c9ec9a-ce2ae421.json,17
+b42df626-3c4d9bfd,19,17,13,4,6,0.7647058823529411,0.6842105263157895,clear,highway,dawn/dusk,data/bdd100k_sample/images/val/b42df626-3c4d9bfd.jpg,data/bdd100k_sample/labels/detection/b42df626-3c4d9bfd.json,16
+b4888487-83bb5db4,11,3,3,0,8,1.0,0.2727272727272727,clear,city street,night,data/bdd100k_sample/images/val/b4888487-83bb5db4.jpg,data/bdd100k_sample/labels/detection/b4888487-83bb5db4.json,16
+bcfdd6af-698c03e3,24,22,18,4,6,0.8181818181818182,0.75,snowy,parking lot,daytime,data/bdd100k_sample/images/val/bcfdd6af-698c03e3.jpg,data/bdd100k_sample/labels/detection/bcfdd6af-698c03e3.json,16
+bab9f7f7-1cc4e542,10,2,2,0,8,1.0,0.2,rainy,city street,night,data/bdd100k_sample/images/val/bab9f7f7-1cc4e542.jpg,data/bdd100k_sample/labels/detection/bab9f7f7-1cc4e542.json,16
+b83ec6be-953a634b,14,9,7,2,7,0.7777777777777778,0.5,clear,city street,night,data/bdd100k_sample/images/val/b83ec6be-953a634b.jpg,data/bdd100k_sample/labels/detection/b83ec6be-953a634b.json,16
+bb9712ba-8ec90d89,13,5,5,0,8,1.0,0.38461538461538464,undefined,city street,dawn/dusk,data/bdd100k_sample/images/val/bb9712ba-8ec90d89.jpg,data/bdd100k_sample/labels/detection/bb9712ba-8ec90d89.json,16
+c78f7d9c-783ee02d,11,5,4,1,7,0.8,0.36363636363636365,clear,highway,daytime,data/bdd100k_sample/images/val/c78f7d9c-783ee02d.jpg,data/bdd100k_sample/labels/detection/c78f7d9c-783ee02d.json,15
+bb2f678a-af43ed71,11,8,5,3,6,0.625,0.45454545454545453,snowy,residential,daytime,data/bdd100k_sample/images/val/bb2f678a-af43ed71.jpg,data/bdd100k_sample/labels/detection/bb2f678a-af43ed71.json,15
+c889c950-53fabe91,10,4,3,1,7,0.75,0.3,snowy,city street,night,data/bdd100k_sample/images/val/c889c950-53fabe91.jpg,data/bdd100k_sample/labels/detection/c889c950-53fabe91.json,15
+c0dc9cd3-ff30805f,16,13,10,3,6,0.7692307692307693,0.625,overcast,city street,daytime,data/bdd100k_sample/images/val/c0dc9cd3-ff30805f.jpg,data/bdd100k_sample/labels/detection/c0dc9cd3-ff30805f.json,15
+b5cd3939-4a911068,14,14,9,5,5,0.6428571428571429,0.6428571428571429,snowy,highway,daytime,data/bdd100k_sample/images/val/b5cd3939-4a911068.jpg,data/bdd100k_sample/labels/detection/b5cd3939-4a911068.json,15
+bcbfbfb8-297deca0,14,11,8,3,6,0.7272727272727273,0.5714285714285714,clear,highway,daytime,data/bdd100k_sample/images/val/bcbfbfb8-297deca0.jpg,data/bdd100k_sample/labels/detection/bcbfbfb8-297deca0.json,15
+b7872bf3-ddf64f77,16,13,10,3,6,0.7692307692307693,0.625,clear,city street,night,data/bdd100k_sample/images/val/b7872bf3-ddf64f77.jpg,data/bdd100k_sample/labels/detection/b7872bf3-ddf64f77.json,15
+c44d8c58-1e08c667,10,9,5,4,5,0.5555555555555556,0.5,snowy,highway,daytime,data/bdd100k_sample/images/val/c44d8c58-1e08c667.jpg,data/bdd100k_sample/labels/detection/c44d8c58-1e08c667.json,14
+bafad57f-2e29ac87,12,5,5,0,7,1.0,0.4166666666666667,clear,highway,daytime,data/bdd100k_sample/images/val/bafad57f-2e29ac87.jpg,data/bdd100k_sample/labels/detection/bafad57f-2e29ac87.json,14
+ba147ca3-583de3f4,12,8,6,2,6,0.75,0.5,snowy,city street,daytime,data/bdd100k_sample/images/val/ba147ca3-583de3f4.jpg,data/bdd100k_sample/labels/detection/ba147ca3-583de3f4.json,14
+ca656c47-e483f464,19,15,13,2,6,0.8666666666666667,0.6842105263157895,undefined,city street,daytime,data/bdd100k_sample/images/val/ca656c47-e483f464.jpg,data/bdd100k_sample/labels/detection/ca656c47-e483f464.json,14
+b4fa53bd-ca8d0317,16,12,10,2,6,0.8333333333333334,0.625,undefined,city street,daytime,data/bdd100k_sample/images/val/b4fa53bd-ca8d0317.jpg,data/bdd100k_sample/labels/detection/b4fa53bd-ca8d0317.json,14
+bbe7c596-88457d26,12,8,6,2,6,0.75,0.5,clear,city street,night,data/bdd100k_sample/images/val/bbe7c596-88457d26.jpg,data/bdd100k_sample/labels/detection/bbe7c596-88457d26.json,14
+b23f7012-32d284ce,12,8,6,2,6,0.75,0.5,rainy,city street,night,data/bdd100k_sample/images/val/b23f7012-32d284ce.jpg,data/bdd100k_sample/labels/detection/b23f7012-32d284ce.json,14
+b75da19e-a1d997ec,18,17,13,4,5,0.7647058823529411,0.7222222222222222,overcast,city street,daytime,data/bdd100k_sample/images/val/b75da19e-a1d997ec.jpg,data/bdd100k_sample/labels/detection/b75da19e-a1d997ec.json,14
+bb123691-777cee95,14,9,8,1,6,0.8888888888888888,0.5714285714285714,undefined,city street,daytime,data/bdd100k_sample/images/val/bb123691-777cee95.jpg,data/bdd100k_sample/labels/detection/bb123691-777cee95.json,13
+b6aeb288-6615a6dc,10,5,4,1,6,0.8,0.4,clear,city street,night,data/bdd100k_sample/images/val/b6aeb288-6615a6dc.jpg,data/bdd100k_sample/labels/detection/b6aeb288-6615a6dc.json,13
+c7d72934-2162b615,17,15,12,3,5,0.8,0.7058823529411765,undefined,residential,daytime,data/bdd100k_sample/images/val/c7d72934-2162b615.jpg,data/bdd100k_sample/labels/detection/c7d72934-2162b615.json,13
+c44e7068-cc04270e,15,10,9,1,6,0.9,0.6,clear,highway,daytime,data/bdd100k_sample/images/val/c44e7068-cc04270e.jpg,data/bdd100k_sample/labels/detection/c44e7068-cc04270e.json,13
+c1059f09-10ccdbd4,8,8,4,4,4,0.5,0.5,clear,city street,night,data/bdd100k_sample/images/val/c1059f09-10ccdbd4.jpg,data/bdd100k_sample/labels/detection/c1059f09-10ccdbd4.json,12
+bab0332c-a7074812,6,0,0,0,6,0.0,0.0,clear,city street,night,data/bdd100k_sample/images/val/bab0332c-a7074812.jpg,data/bdd100k_sample/labels/detection/bab0332c-a7074812.json,12
+c07ceafc-344c73cd,11,8,6,2,5,0.75,0.5454545454545454,overcast,highway,dawn/dusk,data/bdd100k_sample/images/val/c07ceafc-344c73cd.jpg,data/bdd100k_sample/labels/detection/c07ceafc-344c73cd.json,12
+be377d8f-7c22e445,10,7,5,2,5,0.7142857142857143,0.5,overcast,residential,daytime,data/bdd100k_sample/images/val/be377d8f-7c22e445.jpg,data/bdd100k_sample/labels/detection/be377d8f-7c22e445.json,12
+c9557697-e1fc666a,13,10,8,2,5,0.8,0.6153846153846154,clear,city street,night,data/bdd100k_sample/images/val/c9557697-e1fc666a.jpg,data/bdd100k_sample/labels/detection/c9557697-e1fc666a.json,12
+bd50478a-4eb79ba3,12,9,7,2,5,0.7777777777777778,0.5833333333333334,clear,city street,daytime,data/bdd100k_sample/images/val/bd50478a-4eb79ba3.jpg,data/bdd100k_sample/labels/detection/bd50478a-4eb79ba3.json,12
+c66cd6fa-bd40ffc6,15,11,10,1,5,0.9090909090909091,0.6666666666666666,clear,city street,night,data/bdd100k_sample/images/val/c66cd6fa-bd40ffc6.jpg,data/bdd100k_sample/labels/detection/c66cd6fa-bd40ffc6.json,11
+b851c0af-7345afd1,5,1,0,1,5,0.0,0.0,clear,city street,night,data/bdd100k_sample/images/val/b851c0af-7345afd1.jpg,data/bdd100k_sample/labels/detection/b851c0af-7345afd1.json,11
+ba122c97-69a4038b,7,6,3,3,4,0.5,0.42857142857142855,clear,residential,daytime,data/bdd100k_sample/images/val/ba122c97-69a4038b.jpg,data/bdd100k_sample/labels/detection/ba122c97-69a4038b.json,11
+b6658d33-fe2d18f8,7,3,2,1,5,0.6666666666666666,0.2857142857142857,clear,city street,night,data/bdd100k_sample/images/val/b6658d33-fe2d18f8.jpg,data/bdd100k_sample/labels/detection/b6658d33-fe2d18f8.json,11
+bb0c13d5-3a2adbe3,10,6,5,1,5,0.8333333333333334,0.5,clear,city street,night,data/bdd100k_sample/images/val/bb0c13d5-3a2adbe3.jpg,data/bdd100k_sample/labels/detection/bb0c13d5-3a2adbe3.json,11
+bae47c98-102dd98e,13,9,8,1,5,0.8888888888888888,0.6153846153846154,clear,city street,daytime,data/bdd100k_sample/images/val/bae47c98-102dd98e.jpg,data/bdd100k_sample/labels/detection/bae47c98-102dd98e.json,11
+bb856696-8aa6a20a,14,10,9,1,5,0.9,0.6428571428571429,clear,city street,daytime,data/bdd100k_sample/images/val/bb856696-8aa6a20a.jpg,data/bdd100k_sample/labels/detection/bb856696-8aa6a20a.json,11
+c776d10b-06d930cf,11,7,6,1,5,0.8571428571428571,0.5454545454545454,clear,city street,night,data/bdd100k_sample/images/val/c776d10b-06d930cf.jpg,data/bdd100k_sample/labels/detection/c776d10b-06d930cf.json,11
+b4f9f50c-35823e7c,8,4,3,1,5,0.75,0.375,snowy,residential,daytime,data/bdd100k_sample/images/val/b4f9f50c-35823e7c.jpg,data/bdd100k_sample/labels/detection/b4f9f50c-35823e7c.json,11
+c80bf9a4-757fadcb,11,9,7,2,4,0.7777777777777778,0.6363636363636364,undefined,city street,daytime,data/bdd100k_sample/images/val/c80bf9a4-757fadcb.jpg,data/bdd100k_sample/labels/detection/c80bf9a4-757fadcb.json,10
+bc07bbae-a3783fe4,15,16,12,4,3,0.75,0.8,undefined,city street,daytime,data/bdd100k_sample/images/val/bc07bbae-a3783fe4.jpg,data/bdd100k_sample/labels/detection/bc07bbae-a3783fe4.json,10
+c18b5a00-f7a987d8,17,18,14,4,3,0.7777777777777778,0.8235294117647058,clear,city street,daytime,data/bdd100k_sample/images/val/c18b5a00-f7a987d8.jpg,data/bdd100k_sample/labels/detection/c18b5a00-f7a987d8.json,10
+c9fb1a4c-0bd0ea9d,7,2,2,0,5,1.0,0.2857142857142857,clear,city street,daytime,data/bdd100k_sample/images/val/c9fb1a4c-0bd0ea9d.jpg,data/bdd100k_sample/labels/detection/c9fb1a4c-0bd0ea9d.json,10
+b4715825-7c265849,5,0,0,0,5,0.0,0.0,rainy,highway,night,data/bdd100k_sample/images/val/b4715825-7c265849.jpg,data/bdd100k_sample/labels/detection/b4715825-7c265849.json,10
+bcde71de-1bf86b19,8,6,4,2,4,0.6666666666666666,0.5,clear,city street,daytime,data/bdd100k_sample/images/val/bcde71de-1bf86b19.jpg,data/bdd100k_sample/labels/detection/bcde71de-1bf86b19.json,10
+be8bceff-efda56f8,8,5,4,1,4,0.8,0.5,clear,highway,night,data/bdd100k_sample/images/val/be8bceff-efda56f8.jpg,data/bdd100k_sample/labels/detection/be8bceff-efda56f8.json,9
+b4a8ec73-0c39599d,15,12,11,1,4,0.9166666666666666,0.7333333333333333,undefined,city street,daytime,data/bdd100k_sample/images/val/b4a8ec73-0c39599d.jpg,data/bdd100k_sample/labels/detection/b4a8ec73-0c39599d.json,9
+ba36b0a9-6c380330,7,4,3,1,4,0.75,0.42857142857142855,clear,city street,daytime,data/bdd100k_sample/images/val/ba36b0a9-6c380330.jpg,data/bdd100k_sample/labels/detection/ba36b0a9-6c380330.json,9
+b46d2f57-82953e7a,13,13,10,3,3,0.7692307692307693,0.7692307692307693,overcast,city street,daytime,data/bdd100k_sample/images/val/b46d2f57-82953e7a.jpg,data/bdd100k_sample/labels/detection/b46d2f57-82953e7a.json,9
+bab692c9-35904fdb,13,15,11,4,2,0.7333333333333333,0.8461538461538461,clear,city street,daytime,data/bdd100k_sample/images/val/bab692c9-35904fdb.jpg,data/bdd100k_sample/labels/detection/bab692c9-35904fdb.json,8
+c5caf169-f75db8a9,4,0,0,0,4,0.0,0.0,clear,city street,night,data/bdd100k_sample/images/val/c5caf169-f75db8a9.jpg,data/bdd100k_sample/labels/detection/c5caf169-f75db8a9.json,8
+b869965a-88ad8b77,4,3,1,2,3,0.3333333333333333,0.25,clear,highway,daytime,data/bdd100k_sample/images/val/b869965a-88ad8b77.jpg,data/bdd100k_sample/labels/detection/b869965a-88ad8b77.json,8
+bdfd3a09-7a86654b,4,0,0,0,4,0.0,0.0,clear,highway,night,data/bdd100k_sample/images/val/bdfd3a09-7a86654b.jpg,data/bdd100k_sample/labels/detection/bdfd3a09-7a86654b.json,8
+b57b9ee8-3e089c95,7,6,4,2,3,0.6666666666666666,0.5714285714285714,overcast,highway,daytime,data/bdd100k_sample/images/val/b57b9ee8-3e089c95.jpg,data/bdd100k_sample/labels/detection/b57b9ee8-3e089c95.json,8
+c981c004-35dc44b9,4,2,1,1,3,0.5,0.25,clear,residential,night,data/bdd100k_sample/images/val/c981c004-35dc44b9.jpg,data/bdd100k_sample/labels/detection/c981c004-35dc44b9.json,7
+b1ceb32e-3f481b43,10,8,7,1,3,0.875,0.7,clear,city street,night,data/bdd100k_sample/images/val/b1ceb32e-3f481b43.jpg,data/bdd100k_sample/labels/detection/b1ceb32e-3f481b43.json,7
+bfe587eb-6335f4b3,4,2,1,1,3,0.5,0.25,clear,highway,dawn/dusk,data/bdd100k_sample/images/val/bfe587eb-6335f4b3.jpg,data/bdd100k_sample/labels/detection/bfe587eb-6335f4b3.json,7
+c43daa45-612283ce,9,10,7,3,2,0.7,0.7777777777777778,clear,city street,night,data/bdd100k_sample/images/val/c43daa45-612283ce.jpg,data/bdd100k_sample/labels/detection/c43daa45-612283ce.json,7
+b8c0d4a5-0b8ec726,7,5,4,1,3,0.8,0.5714285714285714,clear,city street,night,data/bdd100k_sample/images/val/b8c0d4a5-0b8ec726.jpg,data/bdd100k_sample/labels/detection/b8c0d4a5-0b8ec726.json,7
+b5a4b486-dde596cb,10,8,7,1,3,0.875,0.7,partly cloudy,highway,daytime,data/bdd100k_sample/images/val/b5a4b486-dde596cb.jpg,data/bdd100k_sample/labels/detection/b5a4b486-dde596cb.json,7
+b41ace08-c8468690,9,7,6,1,3,0.8571428571428571,0.6666666666666666,overcast,city street,daytime,data/bdd100k_sample/images/val/b41ace08-c8468690.jpg,data/bdd100k_sample/labels/detection/b41ace08-c8468690.json,7
+bedd1376-090caeff,4,2,1,1,3,0.5,0.25,snowy,city street,daytime,data/bdd100k_sample/images/val/bedd1376-090caeff.jpg,data/bdd100k_sample/labels/detection/bedd1376-090caeff.json,7
+c64dd3d9-3981f6e3,8,5,5,0,3,1.0,0.625,clear,highway,daytime,data/bdd100k_sample/images/val/c64dd3d9-3981f6e3.jpg,data/bdd100k_sample/labels/detection/c64dd3d9-3981f6e3.json,6
+b85d7504-1eef8eea,8,5,5,0,3,1.0,0.625,snowy,city street,daytime,data/bdd100k_sample/images/val/b85d7504-1eef8eea.jpg,data/bdd100k_sample/labels/detection/b85d7504-1eef8eea.json,6
+b2778280-4179c4af,8,5,5,0,3,1.0,0.625,undefined,residential,daytime,data/bdd100k_sample/images/val/b2778280-4179c4af.jpg,data/bdd100k_sample/labels/detection/b2778280-4179c4af.json,6
+c385a199-0bb19524,8,5,5,0,3,1.0,0.625,overcast,highway,daytime,data/bdd100k_sample/images/val/c385a199-0bb19524.jpg,data/bdd100k_sample/labels/detection/c385a199-0bb19524.json,6
+c9d6dbc7-edc72471,14,11,11,0,3,1.0,0.7857142857142857,undefined,residential,daytime,data/bdd100k_sample/images/val/c9d6dbc7-edc72471.jpg,data/bdd100k_sample/labels/detection/c9d6dbc7-edc72471.json,6
+c2f06deb-e3f1630a,14,14,12,2,2,0.8571428571428571,0.8571428571428571,overcast,city street,daytime,data/bdd100k_sample/images/val/c2f06deb-e3f1630a.jpg,data/bdd100k_sample/labels/detection/c2f06deb-e3f1630a.json,6
+c614250f-060df27c,7,4,4,0,3,1.0,0.5714285714285714,clear,city street,night,data/bdd100k_sample/images/val/c614250f-060df27c.jpg,data/bdd100k_sample/labels/detection/c614250f-060df27c.json,6
+c53986c1-9107e7a9,5,4,3,1,2,0.75,0.6,snowy,city street,daytime,data/bdd100k_sample/images/val/c53986c1-9107e7a9.jpg,data/bdd100k_sample/labels/detection/c53986c1-9107e7a9.json,5
+c9de245d-d0bf2816,6,5,4,1,2,0.8,0.6666666666666666,clear,highway,daytime,data/bdd100k_sample/images/val/c9de245d-d0bf2816.jpg,data/bdd100k_sample/labels/detection/c9de245d-d0bf2816.json,5
+b82f91d7-7c84fdc5,4,3,2,1,2,0.6666666666666666,0.5,snowy,residential,daytime,data/bdd100k_sample/images/val/b82f91d7-7c84fdc5.jpg,data/bdd100k_sample/labels/detection/b82f91d7-7c84fdc5.json,5
+bfe587eb-9394a16a,6,5,4,1,2,0.8,0.6666666666666666,clear,highway,dawn/dusk,data/bdd100k_sample/images/val/bfe587eb-9394a16a.jpg,data/bdd100k_sample/labels/detection/bfe587eb-9394a16a.json,5
+b2edfbf5-e0fc7810,8,7,6,1,2,0.8571428571428571,0.75,undefined,city street,daytime,data/bdd100k_sample/images/val/b2edfbf5-e0fc7810.jpg,data/bdd100k_sample/labels/detection/b2edfbf5-e0fc7810.json,5
+c889c950-865ca5b6,5,3,3,0,2,1.0,0.6,clear,highway,night,data/bdd100k_sample/images/val/c889c950-865ca5b6.jpg,data/bdd100k_sample/labels/detection/c889c950-865ca5b6.json,4
+c7472294-e121cc79,4,2,2,0,2,1.0,0.5,clear,highway,night,data/bdd100k_sample/images/val/c7472294-e121cc79.jpg,data/bdd100k_sample/labels/detection/c7472294-e121cc79.json,4
+b5dd20c5-250725fa,4,2,2,0,2,1.0,0.5,undefined,city street,night,data/bdd100k_sample/images/val/b5dd20c5-250725fa.jpg,data/bdd100k_sample/labels/detection/b5dd20c5-250725fa.json,4
+c09f3c10-25c675f4,3,3,2,1,1,0.6666666666666666,0.6666666666666666,overcast,highway,daytime,data/bdd100k_sample/images/val/c09f3c10-25c675f4.jpg,data/bdd100k_sample/labels/detection/c09f3c10-25c675f4.json,3
+c39f04ad-07b3e09f,13,13,12,1,1,0.9230769230769231,0.9230769230769231,clear,residential,night,data/bdd100k_sample/images/val/c39f04ad-07b3e09f.jpg,data/bdd100k_sample/labels/detection/c39f04ad-07b3e09f.json,3
+c65d48bf-be0f479e,3,3,2,1,1,0.6666666666666666,0.6666666666666666,clear,highway,night,data/bdd100k_sample/images/val/c65d48bf-be0f479e.jpg,data/bdd100k_sample/labels/detection/c65d48bf-be0f479e.json,3
+b62279e2-257b5cc0,6,5,5,0,1,1.0,0.8333333333333334,partly cloudy,highway,daytime,data/bdd100k_sample/images/val/b62279e2-257b5cc0.jpg,data/bdd100k_sample/labels/detection/b62279e2-257b5cc0.json,2
+b3079ec6-df7b2d92,4,3,3,0,1,1.0,0.75,clear,residential,daytime,data/bdd100k_sample/images/val/b3079ec6-df7b2d92.jpg,data/bdd100k_sample/labels/detection/b3079ec6-df7b2d92.json,2
+c8359900-96959e0f,2,1,1,0,1,1.0,0.5,undefined,city street,daytime,data/bdd100k_sample/images/val/c8359900-96959e0f.jpg,data/bdd100k_sample/labels/detection/c8359900-96959e0f.json,2
+c1fbed4d-18be096c,4,3,3,0,1,1.0,0.75,partly cloudy,residential,daytime,data/bdd100k_sample/images/val/c1fbed4d-18be096c.jpg,data/bdd100k_sample/labels/detection/c1fbed4d-18be096c.json,2
+c85d1e8c-a96baacd,4,3,3,0,1,1.0,0.75,clear,highway,night,data/bdd100k_sample/images/val/c85d1e8c-a96baacd.jpg,data/bdd100k_sample/labels/detection/c85d1e8c-a96baacd.json,2
+c7930146-1a9e5399,4,3,3,0,1,1.0,0.75,rainy,residential,daytime,data/bdd100k_sample/images/val/c7930146-1a9e5399.jpg,data/bdd100k_sample/labels/detection/c7930146-1a9e5399.json,2
+bbd20d96-3f8c363a,5,6,5,1,0,0.8333333333333334,1.0,snowy,city street,night,data/bdd100k_sample/images/val/bbd20d96-3f8c363a.jpg,data/bdd100k_sample/labels/detection/bbd20d96-3f8c363a.json,1
+b63b1c14-f01a2f6b,4,5,4,1,0,0.8,1.0,overcast,residential,daytime,data/bdd100k_sample/images/val/b63b1c14-f01a2f6b.jpg,data/bdd100k_sample/labels/detection/b63b1c14-f01a2f6b.json,1
+bb0479a0-b3c8e0ea,3,4,3,1,0,0.75,1.0,undefined,city street,daytime,data/bdd100k_sample/images/val/bb0479a0-b3c8e0ea.jpg,data/bdd100k_sample/labels/detection/bb0479a0-b3c8e0ea.json,1
+c20ae70f-0e43133b,1,2,1,1,0,0.5,1.0,clear,city street,night,data/bdd100k_sample/images/val/c20ae70f-0e43133b.jpg,data/bdd100k_sample/labels/detection/c20ae70f-0e43133b.json,1
+b5dd20c5-ed2da652,0,0,0,0,0,0.0,0.0,clear,city street,night,data/bdd100k_sample/images/val/b5dd20c5-ed2da652.jpg,data/bdd100k_sample/labels/detection/b5dd20c5-ed2da652.json,0
+c8c40f8e-20c429b3,8,8,8,0,0,1.0,1.0,snowy,city street,night,data/bdd100k_sample/images/val/c8c40f8e-20c429b3.jpg,data/bdd100k_sample/labels/detection/c8c40f8e-20c429b3.json,0
+bb3d0123-3c8183bd,1,1,1,0,0,1.0,1.0,clear,city street,night,data/bdd100k_sample/images/val/bb3d0123-3c8183bd.jpg,data/bdd100k_sample/labels/detection/bb3d0123-3c8183bd.json,0
+bd60211c-07f21245,0,0,0,0,0,0.0,0.0,clear,city street,daytime,data/bdd100k_sample/images/val/bd60211c-07f21245.jpg,data/bdd100k_sample/labels/detection/bd60211c-07f21245.json,0
+bd605431-86ad04a8,0,0,0,0,0,0.0,0.0,clear,highway,night,data/bdd100k_sample/images/val/bd605431-86ad04a8.jpg,data/bdd100k_sample/labels/detection/bd605431-86ad04a8.json,0
+c0be0e03-063c7cf7,2,2,2,0,0,1.0,1.0,undefined,city street,daytime,data/bdd100k_sample/images/val/c0be0e03-063c7cf7.jpg,data/bdd100k_sample/labels/detection/c0be0e03-063c7cf7.json,0
+c422771c-1619481d,3,3,3,0,0,1.0,1.0,clear,city street,daytime,data/bdd100k_sample/images/val/c422771c-1619481d.jpg,data/bdd100k_sample/labels/detection/c422771c-1619481d.json,0
+ca679a1e-cee7f0bc,2,2,2,0,0,1.0,1.0,clear,city street,dawn/dusk,data/bdd100k_sample/images/val/ca679a1e-cee7f0bc.jpg,data/bdd100k_sample/labels/detection/ca679a1e-cee7f0bc.json,0

@@ -1,0 +1,27 @@
+Sample ID: bcf55067-920ad457
+Scene: residential
+Weather: clear
+Time of day: daytime
+
+Overall:
+  GT objects: 45
+  YOLO predictions: 19
+  True positives: 11
+  False positives: 8
+  False negatives: 34
+  Precision: 0.579
+  Recall: 0.244
+
+True positives by class:
+  person: 8
+  car: 3
+
+False negatives (missed objects) by class:
+  person: 17
+  traffic light: 10
+  car: 7
+
+False positives by class:
+  traffic light: 4
+  car: 2
+  person: 2

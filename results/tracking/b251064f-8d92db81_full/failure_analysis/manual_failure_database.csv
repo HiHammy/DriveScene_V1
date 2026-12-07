@@ -1,0 +1,3 @@
+rank,frame_number,false_negative_count,primary_failure_mode,secondary_failure_mode,small_distant,pedestrian,occlusion,dense_traffic,edge_truncation,class_confusion,localization_error,notes
+1,51,22,small_distant,dense_traffic,1,1,0,1,0,0,0,"Majority of missed objects are tiny distant vehicles; several small pedestrians also missed."
+2,52,22,small_distant,dense_traffic,1,1,0,1,0,0,0,"Nearly identical to Frame 51. Most missed detections are tiny vehicles near the horizon with a few distant pedestrians."

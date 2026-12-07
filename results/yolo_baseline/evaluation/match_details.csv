@@ -1,0 +1,3468 @@
+sample_id,class_name,match_type,confidence,iou
+b1ceb32e-3f481b43,car,true_positive,0.7790359854698181,0.7151942084015747
+b1ceb32e-3f481b43,car,true_positive,0.7628318071365356,0.8363308904164969
+b1ceb32e-3f481b43,car,true_positive,0.7140738368034363,0.9271591547314441
+b1ceb32e-3f481b43,car,true_positive,0.6913716793060303,0.6974708045690419
+b1ceb32e-3f481b43,car,true_positive,0.4949336647987366,0.8914406713156617
+b1ceb32e-3f481b43,car,false_negative,,
+b1ceb32e-3f481b43,car,false_negative,,
+b1ceb32e-3f481b43,car,false_negative,,
+b1ceb32e-3f481b43,person,false_negative,,
+b1ceb32e-3f481b43,person,false_negative,,
+b1ceb32e-3f481b43,truck,false_positive,0.3235971927642822,0.0
+b1dce572-c6a8cb5e,car,true_positive,0.827842652797699,0.9336683608238925
+b1dce572-c6a8cb5e,car,true_positive,0.5787283778190613,0.8067098087435512
+b1dce572-c6a8cb5e,car,true_positive,0.4632220268249511,0.7154198853185679
+b1dce572-c6a8cb5e,car,true_positive,0.4255598187446594,0.7339498872484315
+b1dce572-c6a8cb5e,car,false_positive,0.3602596521377563,0.0
+b1dce572-c6a8cb5e,car,false_negative,,
+b1dce572-c6a8cb5e,car,false_negative,,
+b1dce572-c6a8cb5e,car,false_negative,,
+b1dce572-c6a8cb5e,car,false_negative,,
+b1dce572-c6a8cb5e,car,false_negative,,
+b1dce572-c6a8cb5e,car,false_negative,,
+b1dce572-c6a8cb5e,car,false_negative,,
+b1dce572-c6a8cb5e,car,false_negative,,
+b1dce572-c6a8cb5e,car,false_negative,,
+b1dce572-c6a8cb5e,car,false_negative,,
+b1dce572-c6a8cb5e,car,false_negative,,
+b1dce572-c6a8cb5e,person,false_negative,,
+b1dce572-c6a8cb5e,person,false_negative,,
+b1dce572-c6a8cb5e,traffic light,false_negative,,
+b1dce572-c6a8cb5e,traffic light,false_negative,,
+b1dce572-c6a8cb5e,traffic light,false_negative,,
+b1dce572-c6a8cb5e,traffic light,false_negative,,
+b1dce572-c6a8cb5e,truck,false_positive,0.6265618801116943,0.0
+b1ff4656-ebcfeb35,car,false_positive,0.5712249279022217,0.0
+b1ff4656-ebcfeb35,car,true_positive,0.4629516899585724,0.9254737878220196
+b1ff4656-ebcfeb35,car,false_negative,,
+b1ff4656-ebcfeb35,car,false_negative,,
+b1ff4656-ebcfeb35,car,false_negative,,
+b1ff4656-ebcfeb35,car,false_negative,,
+b1ff4656-ebcfeb35,car,false_negative,,
+b1ff4656-ebcfeb35,car,false_negative,,
+b1ff4656-ebcfeb35,motorcycle,true_positive,0.3503966927528381,0.6754437736137348
+b1ff4656-ebcfeb35,motorcycle,false_positive,0.3181097507476806,0.0
+b1ff4656-ebcfeb35,person,false_positive,0.4165598154067993,0.0
+b1ff4656-ebcfeb35,traffic light,false_negative,,
+b1ff4656-ebcfeb35,traffic light,false_negative,,
+b1ff4656-ebcfeb35,traffic light,false_negative,,
+b1ff4656-ebcfeb35,traffic light,false_negative,,
+b1ff4656-ebcfeb35,traffic light,false_negative,,
+b1ff4656-ebcfeb35,traffic light,false_negative,,
+b1ff4656-ebcfeb35,traffic light,false_negative,,
+b1ff4656-ebcfeb35,traffic light,false_negative,,
+b1ff4656-ebcfeb35,traffic light,false_negative,,
+b1ff4656-ebcfeb35,truck,false_positive,0.3729943335056305,0.0
+b1ff4656-ebcfeb35,truck,false_negative,,
+b1ff4656-ebcfeb35,truck,false_negative,,
+b205eb4d-f84aaa1a,car,true_positive,0.7324009537696838,0.9443046834146402
+b205eb4d-f84aaa1a,car,true_positive,0.6774745583534241,0.9112030569274211
+b205eb4d-f84aaa1a,car,true_positive,0.5084359645843506,0.8098934803133742
+b205eb4d-f84aaa1a,car,true_positive,0.4910853505134582,0.7818465352642427
+b205eb4d-f84aaa1a,car,true_positive,0.4193249940872192,0.9216427272957161
+b205eb4d-f84aaa1a,car,true_positive,0.3447614908218384,0.5657318881687812
+b205eb4d-f84aaa1a,car,false_positive,0.3320941627025604,0.0
+b205eb4d-f84aaa1a,car,false_positive,0.3200049698352813,0.0
+b205eb4d-f84aaa1a,car,false_positive,0.2994994819164276,0.4795868140502755
+b205eb4d-f84aaa1a,car,false_positive,0.2715131640434265,0.0
+b205eb4d-f84aaa1a,car,false_positive,0.2500579059123993,0.2904983255657982
+b205eb4d-f84aaa1a,car,false_negative,,
+b205eb4d-f84aaa1a,car,false_negative,,
+b205eb4d-f84aaa1a,car,false_negative,,
+b205eb4d-f84aaa1a,car,false_negative,,
+b205eb4d-f84aaa1a,car,false_negative,,
+b205eb4d-f84aaa1a,car,false_negative,,
+b205eb4d-f84aaa1a,car,false_negative,,
+b205eb4d-f84aaa1a,car,false_negative,,
+b205eb4d-f84aaa1a,car,false_negative,,
+b205eb4d-f84aaa1a,car,false_negative,,
+b205eb4d-f84aaa1a,car,false_negative,,
+b205eb4d-f84aaa1a,traffic light,false_negative,,
+b205eb4d-f84aaa1a,truck,false_negative,,
+b23f7012-32d284ce,car,true_positive,0.8543033003807068,0.9752750153295577
+b23f7012-32d284ce,car,false_positive,0.4963846206665039,0.23881283788489996
+b23f7012-32d284ce,car,false_positive,0.4167653024196625,0.471944875169461
+b23f7012-32d284ce,car,true_positive,0.3037936985492706,0.8086750592925659
+b23f7012-32d284ce,car,false_negative,,
+b23f7012-32d284ce,car,false_negative,,
+b23f7012-32d284ce,car,false_negative,,
+b23f7012-32d284ce,car,false_negative,,
+b23f7012-32d284ce,car,false_negative,,
+b23f7012-32d284ce,car,false_negative,,
+b23f7012-32d284ce,car,false_negative,,
+b23f7012-32d284ce,traffic light,false_negative,,
+b23f7012-32d284ce,traffic light,false_negative,,
+b23f7012-32d284ce,traffic light,false_negative,,
+b2778280-4179c4af,car,true_positive,0.7385061979293823,0.9014507286574104
+b2778280-4179c4af,car,true_positive,0.6503474712371826,0.8121479050064291
+b2778280-4179c4af,car,true_positive,0.6284092664718628,0.8114135661171265
+b2778280-4179c4af,car,true_positive,0.6258717775344849,0.7463005412776207
+b2778280-4179c4af,car,true_positive,0.4557412266731262,0.5807716944797365
+b2778280-4179c4af,car,false_negative,,
+b2778280-4179c4af,truck,false_negative,,
+b2778280-4179c4af,truck,false_negative,,
+b284c0e8-b813f3cf,car,true_positive,0.8424656987190247,0.9576235704780892
+b284c0e8-b813f3cf,car,true_positive,0.8248743414878845,0.9548752500746334
+b284c0e8-b813f3cf,car,true_positive,0.3941200077533722,0.9219626493652829
+b284c0e8-b813f3cf,car,true_positive,0.2861541509628296,0.8176892608906291
+b284c0e8-b813f3cf,car,false_negative,,
+b284c0e8-b813f3cf,car,false_negative,,
+b284c0e8-b813f3cf,person,true_positive,0.3802488148212433,0.7387828730026321
+b284c0e8-b813f3cf,person,false_negative,,
+b284c0e8-b813f3cf,person,false_negative,,
+b284c0e8-b813f3cf,person,false_negative,,
+b284c0e8-b813f3cf,person,false_negative,,
+b284c0e8-b813f3cf,traffic light,false_negative,,
+b284c0e8-b813f3cf,traffic light,false_negative,,
+b284c0e8-b813f3cf,traffic light,false_negative,,
+b284c0e8-b813f3cf,traffic light,false_negative,,
+b284c0e8-b813f3cf,traffic light,false_negative,,
+b284c0e8-b813f3cf,traffic light,false_negative,,
+b284c0e8-b813f3cf,traffic light,false_negative,,
+b284c0e8-b813f3cf,traffic light,false_negative,,
+b284c0e8-b813f3cf,traffic light,false_negative,,
+b284c0e8-b813f3cf,traffic light,false_negative,,
+b284c0e8-b813f3cf,traffic light,false_negative,,
+b284c0e8-b813f3cf,traffic light,false_negative,,
+b284c0e8-b813f3cf,traffic light,false_negative,,
+b284c0e8-b813f3cf,traffic light,false_negative,,
+b284c0e8-b813f3cf,truck,false_positive,0.3822470605373382,0.0
+b2b70230-bad4ff6e,car,true_positive,0.5386237502098083,0.8846603838082127
+b2b70230-bad4ff6e,car,true_positive,0.4761708080768585,0.6291896793731097
+b2b70230-bad4ff6e,car,true_positive,0.4050288796424866,0.7822675769788481
+b2b70230-bad4ff6e,car,true_positive,0.3737081885337829,0.5170709805767102
+b2b70230-bad4ff6e,car,true_positive,0.3327667415142059,0.7407679597998302
+b2b70230-bad4ff6e,car,true_positive,0.2896411716938019,0.8293905101390773
+b2b70230-bad4ff6e,car,false_positive,0.2792752683162689,0.21418339316578192
+b2b70230-bad4ff6e,car,false_negative,,
+b2b70230-bad4ff6e,car,false_negative,,
+b2b70230-bad4ff6e,car,false_negative,,
+b2b70230-bad4ff6e,car,false_negative,,
+b2b70230-bad4ff6e,car,false_negative,,
+b2b70230-bad4ff6e,car,false_negative,,
+b2b70230-bad4ff6e,car,false_negative,,
+b2b70230-bad4ff6e,car,false_negative,,
+b2b70230-bad4ff6e,car,false_negative,,
+b2b70230-bad4ff6e,car,false_negative,,
+b2b70230-bad4ff6e,car,false_negative,,
+b2b70230-bad4ff6e,car,false_negative,,
+b2b70230-bad4ff6e,car,false_negative,,
+b2b70230-bad4ff6e,car,false_negative,,
+b2b70230-bad4ff6e,car,false_negative,,
+b2b70230-bad4ff6e,person,false_negative,,
+b2b70230-bad4ff6e,traffic light,false_negative,,
+b2b70230-bad4ff6e,traffic light,false_negative,,
+b2b70230-bad4ff6e,traffic light,false_negative,,
+b2b70230-bad4ff6e,traffic light,false_negative,,
+b2b70230-bad4ff6e,traffic light,false_negative,,
+b2b70230-bad4ff6e,traffic light,false_negative,,
+b2b70230-bad4ff6e,traffic light,false_negative,,
+b2b70230-bad4ff6e,traffic light,false_negative,,
+b2b70230-bad4ff6e,traffic light,false_negative,,
+b2b70230-bad4ff6e,traffic light,false_negative,,
+b2b70230-bad4ff6e,truck,false_positive,0.3989952206611633,0.0
+b2c88d3b-1c1ad881,bus,true_positive,0.8887124061584473,0.9065447425721604
+b2c88d3b-1c1ad881,car,true_positive,0.5390962958335876,0.8013720461602609
+b2c88d3b-1c1ad881,car,false_negative,,
+b2c88d3b-1c1ad881,car,false_negative,,
+b2c88d3b-1c1ad881,car,false_negative,,
+b2c88d3b-1c1ad881,car,false_negative,,
+b2c88d3b-1c1ad881,car,false_negative,,
+b2c88d3b-1c1ad881,car,false_negative,,
+b2c88d3b-1c1ad881,person,false_negative,,
+b2c88d3b-1c1ad881,traffic light,false_negative,,
+b2c88d3b-1c1ad881,traffic light,false_negative,,
+b2c88d3b-1c1ad881,traffic light,false_negative,,
+b2c88d3b-1c1ad881,truck,false_negative,,
+b2edfbf5-e0fc7810,car,true_positive,0.7209696173667908,0.9159685820767073
+b2edfbf5-e0fc7810,car,false_negative,,
+b2edfbf5-e0fc7810,car,false_negative,,
+b2edfbf5-e0fc7810,car,false_negative,,
+b2edfbf5-e0fc7810,car,false_negative,,
+b2edfbf5-e0fc7810,person,true_positive,0.6746025085449219,0.7874803988458378
+b2edfbf5-e0fc7810,person,true_positive,0.542304277420044,0.7913619027785829
+b2edfbf5-e0fc7810,person,true_positive,0.4512264430522918,0.7411645137947763
+b2edfbf5-e0fc7810,person,false_positive,0.4421919584274292,0.0
+b2edfbf5-e0fc7810,truck,false_positive,0.7429243326187134,0.0
+b3079ec6-df7b2d92,car,true_positive,0.9120330214500428,0.9654341133892812
+b3079ec6-df7b2d92,car,true_positive,0.8785809278488159,0.9593130793489898
+b3079ec6-df7b2d92,car,true_positive,0.5073679685592651,0.6714174259654262
+b3079ec6-df7b2d92,motorcycle,false_negative,,
+b30b460d-73d12a29,car,false_positive,0.5532474517822266,0.4344002024612854
+b30b460d-73d12a29,car,true_positive,0.4400301575660705,0.8622084682079386
+b30b460d-73d12a29,car,true_positive,0.4123371243476867,0.7637213438120922
+b30b460d-73d12a29,car,true_positive,0.3332279622554779,0.8395241129755137
+b30b460d-73d12a29,car,true_positive,0.2936487197875976,0.5054595598439559
+b30b460d-73d12a29,car,false_negative,,
+b30b460d-73d12a29,car,false_negative,,
+b30b460d-73d12a29,car,false_negative,,
+b30b460d-73d12a29,car,false_negative,,
+b30b460d-73d12a29,car,false_negative,,
+b30b460d-73d12a29,car,false_negative,,
+b30b460d-73d12a29,car,false_negative,,
+b30b460d-73d12a29,car,false_negative,,
+b394dd7a-db2b62a1,bus,true_positive,0.8653216361999512,0.9068306294372994
+b394dd7a-db2b62a1,bus,false_negative,,
+b394dd7a-db2b62a1,bus,false_negative,,
+b394dd7a-db2b62a1,car,true_positive,0.6388787627220154,0.8397855718140543
+b394dd7a-db2b62a1,car,true_positive,0.6038929224014282,0.8037150888310456
+b394dd7a-db2b62a1,car,false_positive,0.4536380767822265,0.0
+b394dd7a-db2b62a1,car,false_negative,,
+b394dd7a-db2b62a1,car,false_negative,,
+b394dd7a-db2b62a1,car,false_negative,,
+b394dd7a-db2b62a1,car,false_negative,,
+b394dd7a-db2b62a1,car,false_negative,,
+b394dd7a-db2b62a1,car,false_negative,,
+b394dd7a-db2b62a1,car,false_negative,,
+b394dd7a-db2b62a1,person,false_negative,,
+b394dd7a-db2b62a1,person,false_negative,,
+b394dd7a-db2b62a1,traffic light,false_negative,,
+b394dd7a-db2b62a1,traffic light,false_negative,,
+b394dd7a-db2b62a1,traffic light,false_negative,,
+b39ffdda-eec0cc38,bus,false_positive,0.2679203748703003,0.0
+b39ffdda-eec0cc38,car,true_positive,0.8852022886276245,0.9402193931575819
+b39ffdda-eec0cc38,car,false_positive,0.707547664642334,0.4058924327522796
+b39ffdda-eec0cc38,car,true_positive,0.5380491614341736,0.7963020672158589
+b39ffdda-eec0cc38,car,true_positive,0.3645816147327423,0.8129995677821124
+b39ffdda-eec0cc38,car,true_positive,0.2887096703052521,0.6675637088872209
+b39ffdda-eec0cc38,car,false_positive,0.2702455818653106,0.3696891560183784
+b39ffdda-eec0cc38,car,false_positive,0.2542584538459778,0.32109208389397287
+b39ffdda-eec0cc38,car,false_negative,,
+b39ffdda-eec0cc38,car,false_negative,,
+b39ffdda-eec0cc38,car,false_negative,,
+b39ffdda-eec0cc38,car,false_negative,,
+b39ffdda-eec0cc38,car,false_negative,,
+b39ffdda-eec0cc38,car,false_negative,,
+b39ffdda-eec0cc38,car,false_negative,,
+b39ffdda-eec0cc38,car,false_negative,,
+b39ffdda-eec0cc38,car,false_negative,,
+b39ffdda-eec0cc38,car,false_negative,,
+b39ffdda-eec0cc38,car,false_negative,,
+b39ffdda-eec0cc38,car,false_negative,,
+b39ffdda-eec0cc38,car,false_negative,,
+b39ffdda-eec0cc38,car,false_negative,,
+b39ffdda-eec0cc38,car,false_negative,,
+b39ffdda-eec0cc38,car,false_negative,,
+b39ffdda-eec0cc38,car,false_negative,,
+b39ffdda-eec0cc38,car,false_negative,,
+b39ffdda-eec0cc38,traffic light,false_positive,0.3096542954444885,0.0
+b39ffdda-eec0cc38,traffic light,false_positive,0.2809002697467804,0.27547229472545115
+b39ffdda-eec0cc38,traffic light,false_negative,,
+b39ffdda-eec0cc38,traffic light,false_negative,,
+b39ffdda-eec0cc38,traffic light,false_negative,,
+b39ffdda-eec0cc38,truck,false_positive,0.4670475721359253,0.0
+b3a9281a-74ae5b60,car,true_positive,0.6864274740219116,0.8346076673105787
+b3a9281a-74ae5b60,car,true_positive,0.5993028879165649,0.9604387947357313
+b3a9281a-74ae5b60,car,true_positive,0.5259496569633484,0.6601902666573423
+b3a9281a-74ae5b60,car,true_positive,0.3703059256076813,0.872610841720324
+b3a9281a-74ae5b60,car,true_positive,0.3681631088256836,0.5580904329816543
+b3a9281a-74ae5b60,car,false_positive,0.3343055248260498,0.007251333458146537
+b3a9281a-74ae5b60,car,true_positive,0.2737895250320434,0.6384228849799032
+b3a9281a-74ae5b60,car,false_negative,,
+b3a9281a-74ae5b60,car,false_negative,,
+b3a9281a-74ae5b60,car,false_negative,,
+b3a9281a-74ae5b60,car,false_negative,,
+b3a9281a-74ae5b60,car,false_negative,,
+b3a9281a-74ae5b60,car,false_negative,,
+b3a9281a-74ae5b60,car,false_negative,,
+b3a9281a-74ae5b60,car,false_negative,,
+b3a9281a-74ae5b60,car,false_negative,,
+b3a9281a-74ae5b60,traffic light,true_positive,0.3385676443576813,0.6736773636717522
+b3a9281a-74ae5b60,traffic light,true_positive,0.2858002185821533,0.5860030399419176
+b3a9281a-74ae5b60,traffic light,true_positive,0.264433354139328,0.7348356502244308
+b3a9281a-74ae5b60,traffic light,false_positive,0.2621525526046753,0.0
+b3a9281a-74ae5b60,traffic light,false_negative,,
+b3a9281a-74ae5b60,traffic light,false_negative,,
+b3a9281a-74ae5b60,traffic light,false_negative,,
+b3a9281a-74ae5b60,traffic light,false_negative,,
+b3a9281a-74ae5b60,truck,false_positive,0.8095676302909851,0.0
+b41ace08-c8468690,car,true_positive,0.8858557939529419,0.9249171212985725
+b41ace08-c8468690,car,true_positive,0.7055843472480774,0.8350268573087792
+b41ace08-c8468690,car,true_positive,0.5157402753829956,0.5809964334246545
+b41ace08-c8468690,car,true_positive,0.4102836549282074,0.6264405645099744
+b41ace08-c8468690,car,true_positive,0.3284337222576141,0.7536741344686975
+b41ace08-c8468690,car,false_positive,0.3208996951580047,0.0
+b41ace08-c8468690,car,false_negative,,
+b41ace08-c8468690,traffic light,false_negative,,
+b41ace08-c8468690,traffic light,false_negative,,
+b41ace08-c8468690,truck,true_positive,0.8801089525222778,0.9391721418207511
+b42df626-3c4d9bfd,bus,false_negative,,
+b42df626-3c4d9bfd,car,true_positive,0.873286247253418,0.9689996623788119
+b42df626-3c4d9bfd,car,true_positive,0.8198179602622986,0.9214535864520361
+b42df626-3c4d9bfd,car,true_positive,0.6220716834068298,0.8583261071830847
+b42df626-3c4d9bfd,car,true_positive,0.5614824295043945,0.8803047944281375
+b42df626-3c4d9bfd,car,true_positive,0.4275812208652496,0.8214095948989544
+b42df626-3c4d9bfd,car,false_positive,0.417633444070816,0.3760363658671672
+b42df626-3c4d9bfd,car,true_positive,0.3873136639595032,0.5920823869303631
+b42df626-3c4d9bfd,car,true_positive,0.3768271505832672,0.5690414588806751
+b42df626-3c4d9bfd,car,false_positive,0.3564891815185547,0.0
+b42df626-3c4d9bfd,car,false_positive,0.2695692479610443,0.0
+b42df626-3c4d9bfd,car,false_positive,0.2649348974227905,0.1891566559806699
+b42df626-3c4d9bfd,car,false_negative,,
+b42df626-3c4d9bfd,car,false_negative,,
+b42df626-3c4d9bfd,car,false_negative,,
+b42df626-3c4d9bfd,person,true_positive,0.4784579575061798,0.8519469596745967
+b42df626-3c4d9bfd,person,false_negative,,
+b42df626-3c4d9bfd,traffic light,true_positive,0.5196701288223267,0.8708398940208796
+b42df626-3c4d9bfd,traffic light,true_positive,0.4654858410358429,0.7980314874195766
+b42df626-3c4d9bfd,traffic light,false_positive,0.3010789155960083,0.47618486133132526
+b42df626-3c4d9bfd,traffic light,false_positive,0.2917536795139313,0.31178137067745115
+b42df626-3c4d9bfd,traffic light,false_negative,,
+b42df626-3c4d9bfd,traffic light,false_negative,,
+b42df626-3c4d9bfd,traffic light,false_negative,,
+b42df626-3c4d9bfd,traffic light,false_negative,,
+b43bcc83-c97d569e,bus,false_negative,,
+b43bcc83-c97d569e,car,true_positive,0.8679951429367065,0.9732100670095906
+b43bcc83-c97d569e,car,true_positive,0.7348405122756958,0.8665763168420582
+b43bcc83-c97d569e,car,true_positive,0.6785107254981995,0.606499828335871
+b43bcc83-c97d569e,car,true_positive,0.3106347024440765,0.6072310619133606
+b43bcc83-c97d569e,car,false_negative,,
+b43bcc83-c97d569e,car,false_negative,,
+b43bcc83-c97d569e,car,false_negative,,
+b43bcc83-c97d569e,person,true_positive,0.740111768245697,0.8042873418853328
+b43bcc83-c97d569e,person,false_positive,0.4515877366065979,0.4122885950745251
+b43bcc83-c97d569e,person,false_negative,,
+b43bcc83-c97d569e,person,false_negative,,
+b43bcc83-c97d569e,person,false_negative,,
+b43bcc83-c97d569e,person,false_negative,,
+b43bcc83-c97d569e,person,false_negative,,
+b43bcc83-c97d569e,person,false_negative,,
+b43bcc83-c97d569e,person,false_negative,,
+b43bcc83-c97d569e,person,false_negative,,
+b43bcc83-c97d569e,person,false_negative,,
+b43bcc83-c97d569e,person,false_negative,,
+b43bcc83-c97d569e,person,false_negative,,
+b43bcc83-c97d569e,person,false_negative,,
+b43bcc83-c97d569e,person,false_negative,,
+b43bcc83-c97d569e,traffic light,false_positive,0.3492095172405243,0.40163071660406
+b43bcc83-c97d569e,traffic light,false_negative,,
+b43bcc83-c97d569e,traffic light,false_negative,,
+b43bcc83-c97d569e,traffic light,false_negative,,
+b43bcc83-c97d569e,traffic light,false_negative,,
+b43bcc83-c97d569e,traffic light,false_negative,,
+b43bcc83-c97d569e,traffic light,false_negative,,
+b43bcc83-c97d569e,traffic light,false_negative,,
+b43bcc83-c97d569e,traffic light,false_negative,,
+b43bcc83-c97d569e,traffic light,false_negative,,
+b43bcc83-c97d569e,truck,true_positive,0.2754315137863159,0.8023401275129168
+b46d2f57-82953e7a,car,true_positive,0.8732042908668518,0.8572771290215243
+b46d2f57-82953e7a,car,true_positive,0.851783275604248,0.9524523094365659
+b46d2f57-82953e7a,car,true_positive,0.7564288973808289,0.8731545554206105
+b46d2f57-82953e7a,car,true_positive,0.7163870334625244,0.7870978819815403
+b46d2f57-82953e7a,car,true_positive,0.6904335021972656,0.9034767832667936
+b46d2f57-82953e7a,car,true_positive,0.6750844120979309,0.6039447280541067
+b46d2f57-82953e7a,car,false_negative,,
+b46d2f57-82953e7a,car,false_negative,,
+b46d2f57-82953e7a,car,false_negative,,
+b46d2f57-82953e7a,person,true_positive,0.8517035245895386,0.932217229388626
+b46d2f57-82953e7a,traffic light,false_negative,,
+b46d2f57-82953e7a,traffic light,false_negative,,
+b46d2f57-82953e7a,traffic light,false_negative,,
+b4715825-7c265849,car,false_negative,,
+b4715825-7c265849,car,false_negative,,
+b4715825-7c265849,car,false_negative,,
+b4715825-7c265849,car,false_negative,,
+b4715825-7c265849,car,false_negative,,
+b4888487-83bb5db4,car,true_positive,0.8871601223945618,0.9065193296360479
+b4888487-83bb5db4,car,true_positive,0.7703834176063538,0.869224223941212
+b4888487-83bb5db4,car,true_positive,0.3875234127044678,0.7478051280488198
+b4888487-83bb5db4,car,false_negative,,
+b4888487-83bb5db4,car,false_negative,,
+b4888487-83bb5db4,car,false_negative,,
+b4888487-83bb5db4,car,false_negative,,
+b4888487-83bb5db4,traffic light,false_negative,,
+b4888487-83bb5db4,traffic light,false_negative,,
+b4888487-83bb5db4,traffic light,false_negative,,
+b4888487-83bb5db4,traffic light,false_negative,,
+b4a2565f-3fc0ab61,bus,true_positive,0.882978081703186,0.9652269932091074
+b4a2565f-3fc0ab61,car,true_positive,0.867567777633667,0.8879846434091877
+b4a2565f-3fc0ab61,car,false_negative,,
+b4a2565f-3fc0ab61,car,false_negative,,
+b4a2565f-3fc0ab61,car,false_negative,,
+b4a2565f-3fc0ab61,car,false_negative,,
+b4a2565f-3fc0ab61,person,false_negative,,
+b4a2565f-3fc0ab61,person,false_negative,,
+b4a2565f-3fc0ab61,person,false_negative,,
+b4a2565f-3fc0ab61,truck,false_negative,,
+b4a8ec73-0c39599d,bus,true_positive,0.9173182249069214,0.9573914678895212
+b4a8ec73-0c39599d,car,true_positive,0.8488113284111023,0.900258533765682
+b4a8ec73-0c39599d,car,true_positive,0.7965040802955627,0.9488531901607845
+b4a8ec73-0c39599d,person,true_positive,0.7778595089912415,0.918521964893045
+b4a8ec73-0c39599d,person,false_positive,0.3115069568157196,0.3715209672543805
+b4a8ec73-0c39599d,person,true_positive,0.2700247168540954,0.5328647994273451
+b4a8ec73-0c39599d,person,true_positive,0.2613338828086853,0.8551230734440992
+b4a8ec73-0c39599d,person,false_negative,,
+b4a8ec73-0c39599d,person,false_negative,,
+b4a8ec73-0c39599d,person,false_negative,,
+b4a8ec73-0c39599d,person,false_negative,,
+b4a8ec73-0c39599d,person,false_negative,,
+b4a8ec73-0c39599d,person,false_negative,,
+b4a8ec73-0c39599d,person,false_negative,,
+b4a8ec73-0c39599d,traffic light,false_negative,,
+b4a8ec73-0c39599d,truck,false_negative,,
+b4aefa17-2444bcc7,car,true_positive,0.926832377910614,0.9556772791273903
+b4aefa17-2444bcc7,car,true_positive,0.917408287525177,0.9755878426802719
+b4aefa17-2444bcc7,car,false_positive,0.525976300239563,0.3885101823251878
+b4aefa17-2444bcc7,car,false_positive,0.3887540102005005,0.3924186784878746
+b4aefa17-2444bcc7,car,true_positive,0.3775362968444824,0.8945830487796264
+b4aefa17-2444bcc7,car,false_positive,0.2503264844417572,0.008110418960890571
+b4aefa17-2444bcc7,car,false_negative,,
+b4aefa17-2444bcc7,car,false_negative,,
+b4aefa17-2444bcc7,car,false_negative,,
+b4aefa17-2444bcc7,car,false_negative,,
+b4aefa17-2444bcc7,person,true_positive,0.784339427947998,0.862512795235041
+b4aefa17-2444bcc7,person,true_positive,0.7205714583396912,0.5850545174747396
+b4aefa17-2444bcc7,person,true_positive,0.6743237972259521,0.8158209201031628
+b4aefa17-2444bcc7,person,true_positive,0.6554521322250366,0.8409749305690283
+b4aefa17-2444bcc7,person,true_positive,0.4861593842506408,0.7608170969360396
+b4aefa17-2444bcc7,person,true_positive,0.4052000939846039,0.7792819267304681
+b4aefa17-2444bcc7,person,false_positive,0.379990816116333,0.0
+b4aefa17-2444bcc7,person,true_positive,0.3714135289192199,0.6081404348861464
+b4aefa17-2444bcc7,person,true_positive,0.3151230216026306,0.6736959605279776
+b4aefa17-2444bcc7,person,true_positive,0.2600255608558655,0.7386761939430457
+b4aefa17-2444bcc7,person,false_negative,,
+b4aefa17-2444bcc7,person,false_negative,,
+b4aefa17-2444bcc7,person,false_negative,,
+b4aefa17-2444bcc7,person,false_negative,,
+b4aefa17-2444bcc7,person,false_negative,,
+b4aefa17-2444bcc7,person,false_negative,,
+b4aefa17-2444bcc7,person,false_negative,,
+b4aefa17-2444bcc7,person,false_negative,,
+b4aefa17-2444bcc7,person,false_negative,,
+b4aefa17-2444bcc7,person,false_negative,,
+b4aefa17-2444bcc7,person,false_negative,,
+b4aefa17-2444bcc7,traffic light,false_positive,0.5065809488296509,0.41252006703095895
+b4aefa17-2444bcc7,traffic light,false_negative,,
+b4aefa17-2444bcc7,traffic light,false_negative,,
+b4aefa17-2444bcc7,traffic light,false_negative,,
+b4aefa17-2444bcc7,traffic light,false_negative,,
+b4aefa17-2444bcc7,traffic light,false_negative,,
+b4aefa17-2444bcc7,traffic light,false_negative,,
+b4aefa17-2444bcc7,traffic light,false_negative,,
+b4aefa17-2444bcc7,traffic light,false_negative,,
+b4aefa17-2444bcc7,traffic light,false_negative,,
+b4aefa17-2444bcc7,truck,false_negative,,
+b4b09f5b-11633a17,car,true_positive,0.8675229549407959,0.895934731060894
+b4b09f5b-11633a17,car,true_positive,0.811718761920929,0.9678300695787365
+b4b09f5b-11633a17,car,true_positive,0.3662274181842804,0.8000333614606865
+b4b09f5b-11633a17,car,false_positive,0.3481199145317077,0.0
+b4b09f5b-11633a17,car,true_positive,0.2560839653015136,0.6073533833188701
+b4b09f5b-11633a17,person,false_negative,,
+b4b09f5b-11633a17,person,false_negative,,
+b4b09f5b-11633a17,traffic light,true_positive,0.3566876351833343,0.6190718822076098
+b4b09f5b-11633a17,traffic light,false_negative,,
+b4b09f5b-11633a17,traffic light,false_negative,,
+b4b09f5b-11633a17,traffic light,false_negative,,
+b4b09f5b-11633a17,traffic light,false_negative,,
+b4b09f5b-11633a17,traffic light,false_negative,,
+b4b09f5b-11633a17,traffic light,false_negative,,
+b4b09f5b-11633a17,traffic light,false_negative,,
+b4b09f5b-11633a17,traffic light,false_negative,,
+b4b09f5b-11633a17,traffic light,false_negative,,
+b4b09f5b-11633a17,traffic light,false_negative,,
+b4b09f5b-11633a17,traffic light,false_negative,,
+b4b09f5b-11633a17,truck,false_negative,,
+b4f9f50c-35823e7c,car,false_positive,0.5479639768600464,0.4877623093160548
+b4f9f50c-35823e7c,car,true_positive,0.4656022787094116,0.9236208104497957
+b4f9f50c-35823e7c,car,true_positive,0.4501873850822449,0.8441204463723022
+b4f9f50c-35823e7c,car,true_positive,0.3417722880840301,0.7684352307978293
+b4f9f50c-35823e7c,car,false_negative,,
+b4f9f50c-35823e7c,car,false_negative,,
+b4f9f50c-35823e7c,car,false_negative,,
+b4f9f50c-35823e7c,car,false_negative,,
+b4f9f50c-35823e7c,car,false_negative,,
+b4fa53bd-ca8d0317,bus,false_negative,,
+b4fa53bd-ca8d0317,car,true_positive,0.8568062782287598,0.8276722697820066
+b4fa53bd-ca8d0317,car,true_positive,0.8553212881088257,0.8535241836550962
+b4fa53bd-ca8d0317,car,true_positive,0.8308179974555969,0.9293531891841365
+b4fa53bd-ca8d0317,car,true_positive,0.5788930058479309,0.5257778385248948
+b4fa53bd-ca8d0317,car,true_positive,0.4661949872970581,0.8921210105535745
+b4fa53bd-ca8d0317,car,true_positive,0.3799741566181183,0.5272018986151827
+b4fa53bd-ca8d0317,car,false_negative,,
+b4fa53bd-ca8d0317,person,true_positive,0.6578652262687683,0.9028163491608396
+b4fa53bd-ca8d0317,person,true_positive,0.3667658865451813,0.5872082721777986
+b4fa53bd-ca8d0317,person,false_negative,,
+b4fa53bd-ca8d0317,person,false_negative,,
+b4fa53bd-ca8d0317,person,false_negative,,
+b4fa53bd-ca8d0317,person,false_negative,,
+b4fa53bd-ca8d0317,traffic light,false_negative,,
+b4fa53bd-ca8d0317,traffic light,false_negative,,
+b5032e1d-d2f24352,bus,false_positive,0.6340522766113281,0.0
+b5032e1d-d2f24352,bus,false_negative,,
+b5032e1d-d2f24352,bus,false_negative,,
+b5032e1d-d2f24352,car,true_positive,0.8681209683418274,0.9236518574202418
+b5032e1d-d2f24352,car,true_positive,0.8497485518455505,0.9524338545329258
+b5032e1d-d2f24352,car,true_positive,0.8044140338897705,0.9832213777014892
+b5032e1d-d2f24352,car,true_positive,0.7676244378089905,0.8103759698574196
+b5032e1d-d2f24352,car,true_positive,0.4984139502048492,0.7983315751175974
+b5032e1d-d2f24352,car,true_positive,0.4972271621227264,0.7470569913558096
+b5032e1d-d2f24352,car,true_positive,0.42946457862854,0.6016053799572061
+b5032e1d-d2f24352,car,true_positive,0.3814826309680938,0.5384685653682687
+b5032e1d-d2f24352,car,false_positive,0.3300707042217254,0.07193873125357006
+b5032e1d-d2f24352,car,false_positive,0.3280776739120483,0.00016543854917106982
+b5032e1d-d2f24352,car,false_positive,0.3261784017086029,0.03976534065303083
+b5032e1d-d2f24352,car,true_positive,0.2510556876659393,0.761285178566569
+b5032e1d-d2f24352,car,false_negative,,
+b5032e1d-d2f24352,car,false_negative,,
+b5032e1d-d2f24352,car,false_negative,,
+b5032e1d-d2f24352,car,false_negative,,
+b5032e1d-d2f24352,car,false_negative,,
+b5032e1d-d2f24352,car,false_negative,,
+b5032e1d-d2f24352,car,false_negative,,
+b5032e1d-d2f24352,car,false_negative,,
+b5465c6e-0aad0ec3,bus,false_positive,0.4298943877220154,0.0
+b5465c6e-0aad0ec3,bus,false_negative,,
+b5465c6e-0aad0ec3,car,true_positive,0.8334463238716125,0.9054076020031743
+b5465c6e-0aad0ec3,car,true_positive,0.6830555200576782,0.8647699732911578
+b5465c6e-0aad0ec3,car,true_positive,0.4587170481681824,0.6529019107446624
+b5465c6e-0aad0ec3,car,false_negative,,
+b5465c6e-0aad0ec3,car,false_negative,,
+b5465c6e-0aad0ec3,car,false_negative,,
+b5465c6e-0aad0ec3,car,false_negative,,
+b5465c6e-0aad0ec3,car,false_negative,,
+b5465c6e-0aad0ec3,traffic light,false_negative,,
+b5465c6e-0aad0ec3,traffic light,false_negative,,
+b5465c6e-0aad0ec3,traffic light,false_negative,,
+b5465c6e-0aad0ec3,traffic light,false_negative,,
+b5465c6e-0aad0ec3,traffic light,false_negative,,
+b5465c6e-0aad0ec3,traffic light,false_negative,,
+b5465c6e-0aad0ec3,traffic light,false_negative,,
+b5465c6e-0aad0ec3,traffic light,false_negative,,
+b5465c6e-0aad0ec3,truck,false_negative,,
+b5479087-2e92b8f5,car,true_positive,0.6388797163963318,0.7555249079258723
+b5479087-2e92b8f5,car,true_positive,0.6108545660972595,0.8498488837129589
+b5479087-2e92b8f5,car,true_positive,0.2940768599510193,0.9522515446605321
+b5479087-2e92b8f5,car,false_positive,0.2544070184230804,0.040812674988554676
+b5479087-2e92b8f5,car,false_negative,,
+b5479087-2e92b8f5,car,false_negative,,
+b5479087-2e92b8f5,car,false_negative,,
+b5479087-2e92b8f5,car,false_negative,,
+b5479087-2e92b8f5,car,false_negative,,
+b5479087-2e92b8f5,car,false_negative,,
+b5479087-2e92b8f5,car,false_negative,,
+b5479087-2e92b8f5,car,false_negative,,
+b5479087-2e92b8f5,car,false_negative,,
+b5479087-2e92b8f5,car,false_negative,,
+b5479087-2e92b8f5,traffic light,false_negative,,
+b5479087-2e92b8f5,traffic light,false_negative,,
+b5479087-2e92b8f5,traffic light,false_negative,,
+b5479087-2e92b8f5,truck,false_positive,0.5286981463432312,0.0
+b56edcfa-49d5dd9e,car,true_positive,0.8756977319717407,0.7205702326351907
+b56edcfa-49d5dd9e,car,true_positive,0.8696144819259644,0.9400463291717658
+b56edcfa-49d5dd9e,car,true_positive,0.4003027975559234,0.6861267678028674
+b56edcfa-49d5dd9e,car,true_positive,0.3238752484321594,0.5956975660593747
+b56edcfa-49d5dd9e,car,false_positive,0.2880183160305023,0.05526864418952318
+b56edcfa-49d5dd9e,car,false_positive,0.2690096497535705,0.3796846343287093
+b56edcfa-49d5dd9e,car,false_negative,,
+b56edcfa-49d5dd9e,car,false_negative,,
+b56edcfa-49d5dd9e,car,false_negative,,
+b56edcfa-49d5dd9e,car,false_negative,,
+b56edcfa-49d5dd9e,car,false_negative,,
+b56edcfa-49d5dd9e,car,false_negative,,
+b56edcfa-49d5dd9e,car,false_negative,,
+b56edcfa-49d5dd9e,car,false_negative,,
+b56edcfa-49d5dd9e,car,false_negative,,
+b56edcfa-49d5dd9e,car,false_negative,,
+b56edcfa-49d5dd9e,car,false_negative,,
+b56edcfa-49d5dd9e,car,false_negative,,
+b56edcfa-49d5dd9e,car,false_negative,,
+b56edcfa-49d5dd9e,car,false_negative,,
+b57b9ee8-3e089c95,bus,false_negative,,
+b57b9ee8-3e089c95,car,true_positive,0.8441889882087708,0.9362174553240441
+b57b9ee8-3e089c95,car,false_positive,0.5344170331954956,0.0
+b57b9ee8-3e089c95,car,false_positive,0.4772076904773712,0.0
+b57b9ee8-3e089c95,car,true_positive,0.3499307036399841,0.6701222669271061
+b57b9ee8-3e089c95,car,false_negative,,
+b57b9ee8-3e089c95,car,false_negative,,
+b57b9ee8-3e089c95,car,false_negative,,
+b57b9ee8-3e089c95,car,false_negative,,
+b585f637-93030b36,car,true_positive,0.9225909113883972,0.960004073376797
+b585f637-93030b36,car,true_positive,0.8511798977851868,0.9111272913920377
+b585f637-93030b36,car,true_positive,0.831244170665741,0.9271162398499183
+b585f637-93030b36,car,true_positive,0.8149725794792175,0.9125872625950919
+b585f637-93030b36,car,true_positive,0.6998744606971741,0.9506916917898895
+b585f637-93030b36,car,true_positive,0.6959248185157776,0.8123541886418931
+b585f637-93030b36,car,true_positive,0.5802638530731201,0.8586695598257825
+b585f637-93030b36,car,true_positive,0.5360543727874756,0.7730410060893973
+b585f637-93030b36,car,true_positive,0.4907430112361908,0.814190606257281
+b585f637-93030b36,car,true_positive,0.3083329200744629,0.6036756739050467
+b585f637-93030b36,car,false_positive,0.2896904349327087,0.20992899555195374
+b585f637-93030b36,car,false_negative,,
+b585f637-93030b36,car,false_negative,,
+b585f637-93030b36,car,false_negative,,
+b585f637-93030b36,car,false_negative,,
+b585f637-93030b36,car,false_negative,,
+b585f637-93030b36,car,false_negative,,
+b585f637-93030b36,car,false_negative,,
+b585f637-93030b36,car,false_negative,,
+b585f637-93030b36,car,false_negative,,
+b585f637-93030b36,car,false_negative,,
+b5a4b486-dde596cb,car,true_positive,0.8357714414596558,0.8031619881417286
+b5a4b486-dde596cb,car,true_positive,0.6075718402862549,0.8027846203121707
+b5a4b486-dde596cb,car,true_positive,0.4826462566852569,0.8044458960587797
+b5a4b486-dde596cb,car,false_negative,,
+b5a4b486-dde596cb,car,false_negative,,
+b5a4b486-dde596cb,car,false_negative,,
+b5a4b486-dde596cb,car,false_negative,,
+b5a4b486-dde596cb,car,false_negative,,
+b5a4b486-dde596cb,truck,false_negative,,
+b5a4b486-dde596cb,truck,false_negative,,
+b5cd3939-4a911068,car,true_positive,0.9044721126556396,0.9792071321093218
+b5cd3939-4a911068,car,true_positive,0.8821796178817749,0.9424883488522988
+b5cd3939-4a911068,car,true_positive,0.7411869168281555,0.8566781411759169
+b5cd3939-4a911068,car,false_positive,0.6332526803016663,0.23640102341419697
+b5cd3939-4a911068,car,true_positive,0.4700694680213928,0.7517592822713327
+b5cd3939-4a911068,car,false_positive,0.3050200045108795,0.4361621069290508
+b5cd3939-4a911068,car,false_negative,,
+b5cd3939-4a911068,car,false_negative,,
+b5cd3939-4a911068,car,false_negative,,
+b5cd3939-4a911068,car,false_negative,,
+b5cd3939-4a911068,car,false_negative,,
+b5cd3939-4a911068,car,false_negative,,
+b5cd3939-4a911068,car,false_negative,,
+b5cd3939-4a911068,car,false_negative,,
+b5cd3939-4a911068,car,false_negative,,
+b5cd3939-4a911068,car,false_negative,,
+b5cd3939-4a911068,person,false_positive,0.4893502295017242,0.0
+b5dd20c5-250725fa,car,false_negative,,
+b5dd20c5-250725fa,car,false_negative,,
+b5dd20c5-250725fa,car,false_negative,,
+b5dd20c5-250725fa,car,false_negative,,
+b5dd20c5-ed2da652,car,false_positive,0.3462550044059753,0.0
+b605d5d8-aec799ca,bus,true_positive,0.8327726721763611,0.8781460564570789
+b605d5d8-aec799ca,car,true_positive,0.917419135570526,0.9608569925527157
+b605d5d8-aec799ca,car,true_positive,0.9022604823112488,0.937764508490056
+b605d5d8-aec799ca,car,true_positive,0.901582419872284,0.9615071916939177
+b605d5d8-aec799ca,car,false_negative,,
+b605d5d8-aec799ca,car,false_negative,,
+b605d5d8-aec799ca,car,false_negative,,
+b605d5d8-aec799ca,car,false_negative,,
+b605d5d8-aec799ca,traffic light,false_negative,,
+b605d5d8-aec799ca,traffic light,false_negative,,
+b605d5d8-aec799ca,traffic light,false_negative,,
+b605d5d8-aec799ca,traffic light,false_negative,,
+b605d5d8-aec799ca,traffic light,false_negative,,
+b605d5d8-aec799ca,traffic light,false_negative,,
+b605d5d8-aec799ca,traffic light,false_negative,,
+b605d5d8-aec799ca,traffic light,false_negative,,
+b605d5d8-aec799ca,traffic light,false_negative,,
+b605d5d8-aec799ca,traffic light,false_negative,,
+b62279e2-257b5cc0,car,true_positive,0.8445563912391663,0.9699340510090316
+b62279e2-257b5cc0,car,true_positive,0.6908093094825745,0.8557868743314675
+b62279e2-257b5cc0,car,true_positive,0.6219021677970886,0.9188749588797659
+b62279e2-257b5cc0,car,false_positive,0.3493738174438476,0.0
+b62279e2-257b5cc0,car,false_negative,,
+b62279e2-257b5cc0,car,false_negative,,
+b62279e2-257b5cc0,truck,false_negative,,
+b63b1c14-f01a2f6b,car,true_positive,0.8715940117835999,0.9307907532749953
+b63b1c14-f01a2f6b,car,true_positive,0.769531786441803,0.9319760661147672
+b63b1c14-f01a2f6b,car,true_positive,0.7451349496841431,0.8889912112671243
+b63b1c14-f01a2f6b,car,false_positive,0.5203909277915955,0.0
+b63b1c14-f01a2f6b,truck,false_negative,,
+b641595b-a1ea9ccc,bus,false_negative,,
+b641595b-a1ea9ccc,car,true_positive,0.9236903190612792,0.9929785677736124
+b641595b-a1ea9ccc,car,true_positive,0.8396066427230835,0.8977081897534303
+b641595b-a1ea9ccc,car,true_positive,0.644750714302063,0.8147841662655221
+b641595b-a1ea9ccc,car,true_positive,0.6011696457862854,0.8646002848853263
+b641595b-a1ea9ccc,car,true_positive,0.4972508549690246,0.7306018549411811
+b641595b-a1ea9ccc,car,false_positive,0.4497039318084717,0.0
+b641595b-a1ea9ccc,car,true_positive,0.2912886142730713,0.6248737666700243
+b641595b-a1ea9ccc,car,false_negative,,
+b641595b-a1ea9ccc,car,false_negative,,
+b641595b-a1ea9ccc,car,false_negative,,
+b641595b-a1ea9ccc,car,false_negative,,
+b641595b-a1ea9ccc,car,false_negative,,
+b641595b-a1ea9ccc,car,false_negative,,
+b641595b-a1ea9ccc,car,false_negative,,
+b641595b-a1ea9ccc,car,false_negative,,
+b641595b-a1ea9ccc,car,false_negative,,
+b641595b-a1ea9ccc,car,false_negative,,
+b641595b-a1ea9ccc,car,false_negative,,
+b641595b-a1ea9ccc,car,false_negative,,
+b641595b-a1ea9ccc,car,false_negative,,
+b641595b-a1ea9ccc,car,false_negative,,
+b645271a-42c7ec52,car,true_positive,0.8842171430587769,0.9151671605475048
+b645271a-42c7ec52,car,true_positive,0.6772339344024658,0.8715169923557815
+b645271a-42c7ec52,car,true_positive,0.3452973961830139,0.8138209563593775
+b645271a-42c7ec52,car,false_positive,0.3209839463233948,0.0
+b645271a-42c7ec52,car,false_positive,0.3174013495445251,0.49998450056544286
+b645271a-42c7ec52,car,false_negative,,
+b645271a-42c7ec52,car,false_negative,,
+b645271a-42c7ec52,car,false_negative,,
+b645271a-42c7ec52,car,false_negative,,
+b645271a-42c7ec52,car,false_negative,,
+b645271a-42c7ec52,person,false_positive,0.3132500052452087,0.3667629811318762
+b645271a-42c7ec52,person,false_positive,0.3025796115398407,0.45923119804358165
+b645271a-42c7ec52,person,false_negative,,
+b645271a-42c7ec52,person,false_negative,,
+b645271a-42c7ec52,person,false_negative,,
+b645271a-42c7ec52,person,false_negative,,
+b645271a-42c7ec52,person,false_negative,,
+b645271a-42c7ec52,person,false_negative,,
+b645271a-42c7ec52,person,false_negative,,
+b645271a-42c7ec52,traffic light,true_positive,0.4751238524913788,0.963650129586686
+b645271a-42c7ec52,traffic light,true_positive,0.3462449312210083,0.7640805670781228
+b645271a-42c7ec52,traffic light,false_positive,0.2972089648246765,0.0
+b645271a-42c7ec52,traffic light,false_negative,,
+b645271a-42c7ec52,traffic light,false_negative,,
+b645271a-42c7ec52,traffic light,false_negative,,
+b645271a-42c7ec52,traffic light,false_negative,,
+b645271a-42c7ec52,traffic light,false_negative,,
+b645271a-42c7ec52,traffic light,false_negative,,
+b645271a-42c7ec52,traffic light,false_negative,,
+b6658d33-fe2d18f8,car,true_positive,0.7530497312545776,0.9225352528679316
+b6658d33-fe2d18f8,car,false_negative,,
+b6658d33-fe2d18f8,car,false_negative,,
+b6658d33-fe2d18f8,car,false_negative,,
+b6658d33-fe2d18f8,car,false_negative,,
+b6658d33-fe2d18f8,traffic light,false_negative,,
+b6658d33-fe2d18f8,traffic light,false_negative,,
+b6aeb288-6615a6dc,car,true_positive,0.6644414067268372,0.8685861651456118
+b6aeb288-6615a6dc,car,true_positive,0.6222550868988037,0.8174479991743028
+b6aeb288-6615a6dc,car,true_positive,0.5819717049598694,0.7773696783035171
+b6aeb288-6615a6dc,car,false_negative,,
+b6aeb288-6615a6dc,car,false_negative,,
+b6aeb288-6615a6dc,car,false_negative,,
+b6aeb288-6615a6dc,traffic light,false_positive,0.3639680743217468,0.0
+b6aeb288-6615a6dc,traffic light,false_positive,0.2797225713729858,0.0
+b6aeb288-6615a6dc,traffic light,false_negative,,
+b6aeb288-6615a6dc,traffic light,false_negative,,
+b6aeb288-6615a6dc,traffic light,false_negative,,
+b6aeb288-6615a6dc,traffic light,false_negative,,
+b6d82c09-389f4f78,car,true_positive,0.8772017955780029,0.9146376591495381
+b6d82c09-389f4f78,car,true_positive,0.684440016746521,0.6805046802190846
+b6d82c09-389f4f78,car,true_positive,0.6838462352752686,0.7436743389196625
+b6d82c09-389f4f78,car,true_positive,0.5380632281303406,0.5328434181033438
+b6d82c09-389f4f78,car,false_positive,0.3039594888687134,0.0
+b6d82c09-389f4f78,car,false_positive,0.2897811830043793,0.0
+b6d82c09-389f4f78,car,false_positive,0.2895214855670929,0.40488206044616376
+b6d82c09-389f4f78,car,false_positive,0.2751160860061645,0.0
+b6d82c09-389f4f78,car,false_negative,,
+b6d82c09-389f4f78,car,false_negative,,
+b6d82c09-389f4f78,car,false_negative,,
+b6d82c09-389f4f78,car,false_negative,,
+b6d82c09-389f4f78,car,false_negative,,
+b6d82c09-389f4f78,person,true_positive,0.6605326533317566,0.758753092723957
+b6d82c09-389f4f78,person,true_positive,0.2888085842132568,0.8020578471697747
+b6d82c09-389f4f78,person,false_positive,0.282164067029953,0.1972243645203617
+b6d82c09-389f4f78,person,true_positive,0.2720432579517364,0.5076516084812209
+b6d82c09-389f4f78,person,false_negative,,
+b6d82c09-389f4f78,person,false_negative,,
+b6d82c09-389f4f78,person,false_negative,,
+b6d82c09-389f4f78,person,false_negative,,
+b6d82c09-389f4f78,person,false_negative,,
+b6d82c09-389f4f78,person,false_negative,,
+b6d82c09-389f4f78,person,false_negative,,
+b6d82c09-389f4f78,person,false_negative,,
+b6d82c09-389f4f78,traffic light,false_negative,,
+b6d82c09-389f4f78,traffic light,false_negative,,
+b6d82c09-389f4f78,traffic light,false_negative,,
+b6d82c09-389f4f78,traffic light,false_negative,,
+b6d82c09-389f4f78,traffic light,false_negative,,
+b6d82c09-389f4f78,truck,true_positive,0.6906165480613708,0.9318879030088336
+b6d82c09-389f4f78,truck,false_negative,,
+b6d82c09-389f4f78,truck,false_negative,,
+b6d82c09-389f4f78,truck,false_negative,,
+b6decb24-3f0404d4,car,false_negative,,
+b6decb24-3f0404d4,car,false_negative,,
+b6decb24-3f0404d4,car,false_negative,,
+b6decb24-3f0404d4,car,false_negative,,
+b6decb24-3f0404d4,car,false_negative,,
+b6decb24-3f0404d4,car,false_negative,,
+b6decb24-3f0404d4,car,false_negative,,
+b6decb24-3f0404d4,car,false_negative,,
+b6decb24-3f0404d4,person,true_positive,0.7781202793121338,0.7743374819343178
+b6decb24-3f0404d4,person,true_positive,0.7081573605537415,0.8666879140903719
+b6decb24-3f0404d4,person,true_positive,0.4197210073471069,0.8391333571174286
+b6decb24-3f0404d4,person,false_positive,0.418498158454895,0.1440536306941382
+b6decb24-3f0404d4,person,true_positive,0.3968425095081329,0.8559864932205323
+b6decb24-3f0404d4,person,false_negative,,
+b6decb24-3f0404d4,traffic light,true_positive,0.446163535118103,0.6684048532352821
+b6decb24-3f0404d4,traffic light,true_positive,0.275586187839508,0.6075014760444981
+b6decb24-3f0404d4,traffic light,false_negative,,
+b6decb24-3f0404d4,traffic light,false_negative,,
+b6decb24-3f0404d4,traffic light,false_negative,,
+b6ff1331-f6d3fba8,bus,false_negative,,
+b6ff1331-f6d3fba8,bus,false_negative,,
+b6ff1331-f6d3fba8,car,true_positive,0.8666232228279114,0.8944646649242199
+b6ff1331-f6d3fba8,car,true_positive,0.8286482691764832,0.9839103560117732
+b6ff1331-f6d3fba8,car,true_positive,0.8032577633857727,0.9201978772814059
+b6ff1331-f6d3fba8,car,true_positive,0.7022104263305664,0.8472144254336758
+b6ff1331-f6d3fba8,car,true_positive,0.6576299667358398,0.8436100287082964
+b6ff1331-f6d3fba8,car,true_positive,0.5385106801986694,0.9212815782620278
+b6ff1331-f6d3fba8,car,true_positive,0.5141974091529846,0.8507369911996422
+b6ff1331-f6d3fba8,car,true_positive,0.4518346190452575,0.8505368032043675
+b6ff1331-f6d3fba8,car,false_positive,0.401347666978836,0.0
+b6ff1331-f6d3fba8,car,false_positive,0.2841125130653381,0.0
+b6ff1331-f6d3fba8,car,true_positive,0.2783040106296539,0.8643710277439426
+b6ff1331-f6d3fba8,car,false_positive,0.274427056312561,0.0
+b6ff1331-f6d3fba8,car,false_positive,0.2694922387599945,0.31752792578408
+b6ff1331-f6d3fba8,car,false_positive,0.2503900229930877,0.3721610796224018
+b6ff1331-f6d3fba8,car,false_negative,,
+b6ff1331-f6d3fba8,car,false_negative,,
+b6ff1331-f6d3fba8,car,false_negative,,
+b6ff1331-f6d3fba8,car,false_negative,,
+b6ff1331-f6d3fba8,car,false_negative,,
+b6ff1331-f6d3fba8,car,false_negative,,
+b6ff1331-f6d3fba8,person,false_negative,,
+b6ff1331-f6d3fba8,person,false_negative,,
+b6ff1331-f6d3fba8,traffic light,false_negative,,
+b6ff1331-f6d3fba8,traffic light,false_negative,,
+b6ff1331-f6d3fba8,traffic light,false_negative,,
+b6ff1331-f6d3fba8,traffic light,false_negative,,
+b6ff1331-f6d3fba8,traffic light,false_negative,,
+b6ff1331-f6d3fba8,traffic light,false_negative,,
+b6ff1331-f6d3fba8,truck,false_positive,0.6929492354393005,0.0
+b75da19e-a1d997ec,car,true_positive,0.903077244758606,0.9348827353664628
+b75da19e-a1d997ec,car,true_positive,0.8956875205039978,0.9246480163730821
+b75da19e-a1d997ec,car,true_positive,0.8829544186592102,0.9381563140007468
+b75da19e-a1d997ec,car,true_positive,0.8614975214004517,0.9474935386814135
+b75da19e-a1d997ec,car,true_positive,0.7864852547645569,0.8946496657554074
+b75da19e-a1d997ec,car,false_positive,0.6570903062820435,0.03907236918231218
+b75da19e-a1d997ec,car,true_positive,0.6005673408508301,0.8786417620921803
+b75da19e-a1d997ec,car,false_positive,0.4573523700237274,0.0
+b75da19e-a1d997ec,car,true_positive,0.3378950357437134,0.7891019075505534
+b75da19e-a1d997ec,car,false_positive,0.3061390817165375,0.0
+b75da19e-a1d997ec,car,false_negative,,
+b75da19e-a1d997ec,person,false_negative,,
+b75da19e-a1d997ec,person,false_negative,,
+b75da19e-a1d997ec,person,false_negative,,
+b75da19e-a1d997ec,traffic light,false_negative,,
+b75da19e-a1d997ec,traffic light,false_negative,,
+b75da19e-a1d997ec,traffic light,false_negative,,
+b75da19e-a1d997ec,truck,true_positive,0.7247267961502075,0.9682031336222362
+b75da19e-a1d997ec,truck,true_positive,0.4021846950054168,0.7070736419311892
+b75da19e-a1d997ec,truck,false_positive,0.3792654871940613,0.0
+b75da19e-a1d997ec,truck,false_negative,,
+b75da19e-a1d997ec,truck,false_negative,,
+b764f1b2-7ce1c79f,car,true_positive,0.8262338042259216,0.8825303478678113
+b764f1b2-7ce1c79f,car,true_positive,0.8222254514694214,0.9486600957728122
+b764f1b2-7ce1c79f,car,true_positive,0.6207787394523621,0.8028622106220615
+b764f1b2-7ce1c79f,car,false_negative,,
+b764f1b2-7ce1c79f,car,false_negative,,
+b764f1b2-7ce1c79f,car,false_negative,,
+b764f1b2-7ce1c79f,car,false_negative,,
+b764f1b2-7ce1c79f,traffic light,false_positive,0.5294892191886902,0.3344712940774296
+b764f1b2-7ce1c79f,traffic light,false_positive,0.3076212704181671,0.23202238040138437
+b764f1b2-7ce1c79f,traffic light,false_negative,,
+b764f1b2-7ce1c79f,traffic light,false_negative,,
+b764f1b2-7ce1c79f,traffic light,false_negative,,
+b764f1b2-7ce1c79f,traffic light,false_negative,,
+b764f1b2-7ce1c79f,traffic light,false_negative,,
+b764f1b2-7ce1c79f,traffic light,false_negative,,
+b766079c-62ff02f3,car,true_positive,0.9290130734443665,0.8840828684029108
+b766079c-62ff02f3,car,true_positive,0.8637813329696655,0.9244776773404808
+b766079c-62ff02f3,car,true_positive,0.829330563545227,0.9320192875465619
+b766079c-62ff02f3,car,true_positive,0.5999407768249512,0.8167701679318276
+b766079c-62ff02f3,car,true_positive,0.5819544792175293,0.6925071526856399
+b766079c-62ff02f3,motorcycle,true_positive,0.6943185329437256,0.8744218271873513
+b766079c-62ff02f3,person,false_positive,0.3229192495346069,0.0
+b766079c-62ff02f3,traffic light,false_negative,,
+b766079c-62ff02f3,traffic light,false_negative,,
+b766079c-62ff02f3,traffic light,false_negative,,
+b766079c-62ff02f3,traffic light,false_negative,,
+b766079c-62ff02f3,traffic light,false_negative,,
+b766079c-62ff02f3,traffic light,false_negative,,
+b766079c-62ff02f3,traffic light,false_negative,,
+b766079c-62ff02f3,traffic light,false_negative,,
+b766079c-62ff02f3,traffic light,false_negative,,
+b7872bf3-ddf64f77,bus,false_negative,,
+b7872bf3-ddf64f77,car,false_positive,0.8180372714996338,0.3792190534772676
+b7872bf3-ddf64f77,car,false_positive,0.6169872283935547,0.0
+b7872bf3-ddf64f77,car,false_positive,0.5382637977600098,0.0
+b7872bf3-ddf64f77,car,true_positive,0.4958361685276031,0.7549300419949742
+b7872bf3-ddf64f77,car,true_positive,0.4230062067508697,0.8684559878107457
+b7872bf3-ddf64f77,car,true_positive,0.2681188583374023,0.677296246956537
+b7872bf3-ddf64f77,car,false_negative,,
+b7872bf3-ddf64f77,car,false_negative,,
+b7872bf3-ddf64f77,car,false_negative,,
+b7872bf3-ddf64f77,car,false_negative,,
+b7872bf3-ddf64f77,car,false_negative,,
+b7872bf3-ddf64f77,car,false_negative,,
+b7872bf3-ddf64f77,traffic light,false_negative,,
+b7872bf3-ddf64f77,traffic light,false_negative,,
+b7872bf3-ddf64f77,traffic light,false_negative,,
+b7872bf3-ddf64f77,traffic light,false_negative,,
+b7872bf3-ddf64f77,traffic light,false_negative,,
+b7872bf3-ddf64f77,traffic light,false_negative,,
+b7872bf3-ddf64f77,truck,false_positive,0.3895675837993622,0.0
+b7e98aaf-df117cd8,car,true_positive,0.654071569442749,0.8814290970945079
+b7e98aaf-df117cd8,car,true_positive,0.6172741651535034,0.5237756731177734
+b7e98aaf-df117cd8,car,true_positive,0.5962895750999451,0.9049955294021225
+b7e98aaf-df117cd8,car,false_positive,0.434077113866806,0.0
+b7e98aaf-df117cd8,car,true_positive,0.3798594772815704,0.530039968897266
+b7e98aaf-df117cd8,car,false_positive,0.3522555530071258,0.0
+b7e98aaf-df117cd8,car,true_positive,0.2719595730304718,0.8593805616071772
+b7e98aaf-df117cd8,car,false_positive,0.2681260406970978,0.33341532673569213
+b7e98aaf-df117cd8,car,true_positive,0.2621096670627594,0.5763435417212451
+b7e98aaf-df117cd8,car,false_negative,,
+b7e98aaf-df117cd8,car,false_negative,,
+b7e98aaf-df117cd8,car,false_negative,,
+b7e98aaf-df117cd8,car,false_negative,,
+b7e98aaf-df117cd8,car,false_negative,,
+b7e98aaf-df117cd8,car,false_negative,,
+b7e98aaf-df117cd8,car,false_negative,,
+b7e98aaf-df117cd8,car,false_negative,,
+b7e98aaf-df117cd8,car,false_negative,,
+b7e98aaf-df117cd8,car,false_negative,,
+b7e98aaf-df117cd8,car,false_negative,,
+b7e98aaf-df117cd8,car,false_negative,,
+b7e98aaf-df117cd8,car,false_negative,,
+b7e98aaf-df117cd8,car,false_negative,,
+b7e98aaf-df117cd8,car,false_negative,,
+b7e98aaf-df117cd8,car,false_negative,,
+b7e98aaf-df117cd8,car,false_negative,,
+b7e98aaf-df117cd8,car,false_negative,,
+b7e98aaf-df117cd8,traffic light,false_negative,,
+b7e98aaf-df117cd8,traffic light,false_negative,,
+b7e98aaf-df117cd8,traffic light,false_negative,,
+b7e98aaf-df117cd8,traffic light,false_negative,,
+b7e98aaf-df117cd8,traffic light,false_negative,,
+b7e98aaf-df117cd8,traffic light,false_negative,,
+b803d91d-17b149ce,bus,false_negative,,
+b803d91d-17b149ce,car,true_positive,0.9014452695846558,0.9456312380744302
+b803d91d-17b149ce,car,true_positive,0.7626873850822449,0.853202038175745
+b803d91d-17b149ce,car,true_positive,0.5585513710975647,0.6462257283826496
+b803d91d-17b149ce,car,true_positive,0.4524355828762054,0.7211677027370536
+b803d91d-17b149ce,car,true_positive,0.3991981446743011,0.7197880352004525
+b803d91d-17b149ce,car,true_positive,0.3492722809314728,0.7214827847312153
+b803d91d-17b149ce,car,false_negative,,
+b803d91d-17b149ce,car,false_negative,,
+b803d91d-17b149ce,car,false_negative,,
+b803d91d-17b149ce,car,false_negative,,
+b803d91d-17b149ce,car,false_negative,,
+b803d91d-17b149ce,car,false_negative,,
+b803d91d-17b149ce,car,false_negative,,
+b803d91d-17b149ce,car,false_negative,,
+b803d91d-17b149ce,car,false_negative,,
+b803d91d-17b149ce,car,false_negative,,
+b803d91d-17b149ce,person,true_positive,0.5700112581253052,0.7392134860523755
+b803d91d-17b149ce,person,true_positive,0.4558771252632141,0.6069284179557672
+b803d91d-17b149ce,person,true_positive,0.4436131715774536,0.8151003138084133
+b803d91d-17b149ce,person,true_positive,0.3056823313236236,0.5085070574479696
+b803d91d-17b149ce,person,false_positive,0.2705428004264831,0.36039605696799376
+b803d91d-17b149ce,person,false_negative,,
+b803d91d-17b149ce,person,false_negative,,
+b803d91d-17b149ce,person,false_negative,,
+b803d91d-17b149ce,person,false_negative,,
+b803d91d-17b149ce,person,false_negative,,
+b803d91d-17b149ce,traffic light,true_positive,0.3697557151317596,0.5916519094224296
+b803d91d-17b149ce,traffic light,true_positive,0.2795730233192444,0.5485218565446347
+b803d91d-17b149ce,traffic light,false_negative,,
+b803d91d-17b149ce,traffic light,false_negative,,
+b803d91d-17b149ce,traffic light,false_negative,,
+b803d91d-17b149ce,traffic light,false_negative,,
+b803d91d-17b149ce,traffic light,false_negative,,
+b803d91d-17b149ce,traffic light,false_negative,,
+b803d91d-17b149ce,traffic light,false_negative,,
+b803d91d-17b149ce,traffic light,false_negative,,
+b803d91d-17b149ce,traffic light,false_negative,,
+b803d91d-17b149ce,traffic light,false_negative,,
+b803d91d-17b149ce,traffic light,false_negative,,
+b803d91d-17b149ce,truck,false_negative,,
+b82f91d7-7c84fdc5,car,true_positive,0.7268829941749573,0.594136710206214
+b82f91d7-7c84fdc5,car,false_positive,0.3067627847194671,0.0
+b82f91d7-7c84fdc5,car,false_negative,,
+b82f91d7-7c84fdc5,car,false_negative,,
+b82f91d7-7c84fdc5,car,false_negative,,
+b83ec6be-953a634b,car,true_positive,0.8656883835792542,0.9356375797206683
+b83ec6be-953a634b,car,true_positive,0.8274216055870056,0.7623866994003407
+b83ec6be-953a634b,car,true_positive,0.6225894093513489,0.8901189885094585
+b83ec6be-953a634b,car,true_positive,0.2587437629699707,0.7401939096666379
+b83ec6be-953a634b,car,false_negative,,
+b83ec6be-953a634b,car,false_negative,,
+b83ec6be-953a634b,car,false_negative,,
+b83ec6be-953a634b,car,false_negative,,
+b83ec6be-953a634b,car,false_negative,,
+b83ec6be-953a634b,car,false_negative,,
+b83ec6be-953a634b,car,false_negative,,
+b83ec6be-953a634b,person,false_negative,,
+b83ec6be-953a634b,traffic light,false_positive,0.4721898734569549,0.0
+b83ec6be-953a634b,traffic light,false_positive,0.3292752504348755,0.0
+b83ec6be-953a634b,traffic light,false_positive,0.2687129378318786,0.0
+b83ec6be-953a634b,traffic light,false_negative,,
+b83ec6be-953a634b,traffic light,false_negative,,
+b84146a1-a5f588ef,car,true_positive,0.9230597019195556,0.9661728182288244
+b84146a1-a5f588ef,car,true_positive,0.8929591178894043,0.9670282889069721
+b84146a1-a5f588ef,car,true_positive,0.8108814358711243,0.9230284929115651
+b84146a1-a5f588ef,car,true_positive,0.7530582547187805,0.8638500488455599
+b84146a1-a5f588ef,car,true_positive,0.7342664003372192,0.8326433429045215
+b84146a1-a5f588ef,car,true_positive,0.7276696562767029,0.814982884315258
+b84146a1-a5f588ef,car,true_positive,0.5729029774665833,0.7081469046234001
+b84146a1-a5f588ef,car,false_positive,0.5295637249946594,0.0
+b84146a1-a5f588ef,car,false_negative,,
+b84146a1-a5f588ef,car,false_negative,,
+b84146a1-a5f588ef,car,false_negative,,
+b84146a1-a5f588ef,car,false_negative,,
+b84146a1-a5f588ef,car,false_negative,,
+b84146a1-a5f588ef,car,false_negative,,
+b84146a1-a5f588ef,car,false_negative,,
+b84146a1-a5f588ef,car,false_negative,,
+b84146a1-a5f588ef,person,false_negative,,
+b84146a1-a5f588ef,person,false_negative,,
+b84146a1-a5f588ef,person,false_negative,,
+b84146a1-a5f588ef,person,false_negative,,
+b84146a1-a5f588ef,traffic light,false_negative,,
+b84146a1-a5f588ef,traffic light,false_negative,,
+b84146a1-a5f588ef,traffic light,false_negative,,
+b84146a1-a5f588ef,traffic light,false_negative,,
+b851c0af-7345afd1,car,false_negative,,
+b851c0af-7345afd1,car,false_negative,,
+b851c0af-7345afd1,car,false_negative,,
+b851c0af-7345afd1,car,false_negative,,
+b851c0af-7345afd1,car,false_negative,,
+b85d7504-1eef8eea,car,true_positive,0.6051220297813416,0.7255369254074935
+b85d7504-1eef8eea,car,true_positive,0.4238980412483215,0.7858862838658955
+b85d7504-1eef8eea,car,false_negative,,
+b85d7504-1eef8eea,car,false_negative,,
+b85d7504-1eef8eea,car,false_negative,,
+b85d7504-1eef8eea,car,false_negative,,
+b85d7504-1eef8eea,car,false_negative,,
+b85d7504-1eef8eea,car,false_negative,,
+b869965a-88ad8b77,car,true_positive,0.8912936449050903,0.9259634656492441
+b869965a-88ad8b77,car,false_positive,0.327890396118164,0.0
+b869965a-88ad8b77,car,false_negative,,
+b869965a-88ad8b77,car,false_negative,,
+b869965a-88ad8b77,person,false_positive,0.4069258868694305,0.0
+b869965a-88ad8b77,person,false_negative,,
+b87ca2c5-c3c18e68,bus,false_negative,,
+b87ca2c5-c3c18e68,car,true_positive,0.8416443467140198,0.9161299878023526
+b87ca2c5-c3c18e68,car,true_positive,0.7915748953819275,0.8696402795456959
+b87ca2c5-c3c18e68,car,true_positive,0.7141305804252625,0.643719353738789
+b87ca2c5-c3c18e68,car,false_negative,,
+b87ca2c5-c3c18e68,car,false_negative,,
+b87ca2c5-c3c18e68,car,false_negative,,
+b87ca2c5-c3c18e68,person,true_positive,0.4529258012771606,0.8668189148824157
+b87ca2c5-c3c18e68,person,false_positive,0.3443468511104584,0.473903536046685
+b87ca2c5-c3c18e68,person,false_negative,,
+b87ca2c5-c3c18e68,person,false_negative,,
+b87ca2c5-c3c18e68,person,false_negative,,
+b87ca2c5-c3c18e68,person,false_negative,,
+b87ca2c5-c3c18e68,person,false_negative,,
+b87ca2c5-c3c18e68,person,false_negative,,
+b87ca2c5-c3c18e68,person,false_negative,,
+b87ca2c5-c3c18e68,person,false_negative,,
+b87ca2c5-c3c18e68,person,false_negative,,
+b87ca2c5-c3c18e68,person,false_negative,,
+b87ca2c5-c3c18e68,traffic light,false_negative,,
+b87ca2c5-c3c18e68,traffic light,false_negative,,
+b87ca2c5-c3c18e68,traffic light,false_negative,,
+b87ca2c5-c3c18e68,traffic light,false_negative,,
+b87ca2c5-c3c18e68,traffic light,false_negative,,
+b87ca2c5-c3c18e68,traffic light,false_negative,,
+b87ca2c5-c3c18e68,traffic light,false_negative,,
+b87ca2c5-c3c18e68,traffic light,false_negative,,
+b87ca2c5-c3c18e68,traffic light,false_negative,,
+b87ca2c5-c3c18e68,traffic light,false_negative,,
+b87ca2c5-c3c18e68,truck,true_positive,0.5146716833114624,0.7729327657696129
+b87ca2c5-c3c18e68,truck,true_positive,0.3882764279842376,0.6415920437269912
+b87ca2c5-c3c18e68,truck,false_positive,0.3836835920810699,0.0
+b87ca2c5-c3c18e68,truck,false_positive,0.3279489576816559,0.0
+b8c0d4a5-0b8ec726,car,true_positive,0.7728820443153381,0.8970951112448512
+b8c0d4a5-0b8ec726,car,true_positive,0.5580325126647949,0.9345628343371551
+b8c0d4a5-0b8ec726,car,true_positive,0.440341055393219,0.6757436470546664
+b8c0d4a5-0b8ec726,car,false_positive,0.3403947651386261,0.0
+b8c0d4a5-0b8ec726,car,false_positive,0.2935197055339813,0.0
+b8c0d4a5-0b8ec726,car,false_positive,0.2718317210674286,0.3585013816221439
+b8c0d4a5-0b8ec726,car,false_negative,,
+b8c0d4a5-0b8ec726,car,false_negative,,
+b8c0d4a5-0b8ec726,car,false_negative,,
+b8c0d4a5-0b8ec726,car,false_negative,,
+b928271b-fe5cc5d1,car,true_positive,0.5607888698577881,0.926067582551415
+b928271b-fe5cc5d1,car,true_positive,0.4895365238189697,0.6596335738939928
+b928271b-fe5cc5d1,car,true_positive,0.3113732039928436,0.6712358341462801
+b928271b-fe5cc5d1,car,false_negative,,
+b928271b-fe5cc5d1,car,false_negative,,
+b928271b-fe5cc5d1,car,false_negative,,
+b928271b-fe5cc5d1,car,false_negative,,
+b928271b-fe5cc5d1,car,false_negative,,
+b928271b-fe5cc5d1,car,false_negative,,
+b928271b-fe5cc5d1,car,false_negative,,
+b928271b-fe5cc5d1,car,false_negative,,
+b928271b-fe5cc5d1,traffic light,false_negative,,
+b928271b-fe5cc5d1,traffic light,false_negative,,
+b928271b-fe5cc5d1,traffic light,false_negative,,
+b928271b-fe5cc5d1,traffic light,false_negative,,
+b928271b-fe5cc5d1,traffic light,false_negative,,
+b928271b-fe5cc5d1,traffic light,false_negative,,
+b928271b-fe5cc5d1,traffic light,false_negative,,
+b928271b-fe5cc5d1,truck,true_positive,0.6563823819160461,0.8356497857301788
+b928271b-fe5cc5d1,truck,false_negative,,
+b928271b-fe5cc5d1,truck,false_negative,,
+b9ca94a2-7f349303,bus,true_positive,0.6133424639701843,0.855283472446538
+b9ca94a2-7f349303,car,true_positive,0.8654197454452515,0.6876932844683353
+b9ca94a2-7f349303,car,true_positive,0.7816908359527588,0.8057856157017949
+b9ca94a2-7f349303,car,true_positive,0.723972499370575,0.912122972348054
+b9ca94a2-7f349303,car,true_positive,0.7232652902603149,0.726624326099488
+b9ca94a2-7f349303,car,false_positive,0.4795457124710083,0.0
+b9ca94a2-7f349303,car,false_positive,0.339315116405487,0.0
+b9ca94a2-7f349303,car,false_negative,,
+b9ca94a2-7f349303,car,false_negative,,
+b9ca94a2-7f349303,person,false_negative,,
+b9ca94a2-7f349303,traffic light,false_negative,,
+b9ca94a2-7f349303,traffic light,false_negative,,
+b9ca94a2-7f349303,traffic light,false_negative,,
+b9ca94a2-7f349303,traffic light,false_negative,,
+b9ca94a2-7f349303,truck,false_negative,,
+ba122c97-69a4038b,car,true_positive,0.7342043519020081,0.754098396485459
+ba122c97-69a4038b,car,true_positive,0.4867604672908783,0.8878757683009083
+ba122c97-69a4038b,car,true_positive,0.43660968542099,0.8472237939196134
+ba122c97-69a4038b,car,false_positive,0.2995911836624145,0.0
+ba122c97-69a4038b,car,false_negative,,
+ba122c97-69a4038b,car,false_negative,,
+ba122c97-69a4038b,car,false_negative,,
+ba122c97-69a4038b,car,false_negative,,
+ba147ca3-583de3f4,car,true_positive,0.842400074005127,0.8744258740043771
+ba147ca3-583de3f4,car,true_positive,0.8398580551147461,0.9075383983769422
+ba147ca3-583de3f4,car,true_positive,0.5559384822845459,0.8917558380994389
+ba147ca3-583de3f4,car,true_positive,0.5302390456199646,0.6154261183739465
+ba147ca3-583de3f4,car,true_positive,0.4410347938537597,0.7323675884841956
+ba147ca3-583de3f4,car,false_positive,0.3724717795848846,0.2123534428290019
+ba147ca3-583de3f4,car,false_positive,0.2750689685344696,0.0
+ba147ca3-583de3f4,car,false_negative,,
+ba147ca3-583de3f4,car,false_negative,,
+ba147ca3-583de3f4,car,false_negative,,
+ba147ca3-583de3f4,car,false_negative,,
+ba147ca3-583de3f4,car,false_negative,,
+ba147ca3-583de3f4,car,false_negative,,
+ba147ca3-583de3f4,car,false_negative,,
+ba147ca3-583de3f4,traffic light,false_positive,0.2856869995594024,0.0
+ba36b0a9-6c380330,bus,false_negative,,
+ba36b0a9-6c380330,car,false_negative,,
+ba36b0a9-6c380330,car,false_negative,,
+ba36b0a9-6c380330,car,false_negative,,
+ba36b0a9-6c380330,car,false_negative,,
+ba36b0a9-6c380330,car,false_negative,,
+ba36b0a9-6c380330,car,false_negative,,
+ba9e2861-004544a0,car,true_positive,0.8028743863105774,0.8585385524003832
+ba9e2861-004544a0,car,true_positive,0.3510845899581909,0.6402532475479699
+ba9e2861-004544a0,car,false_positive,0.2594327330589294,0.0
+ba9e2861-004544a0,car,false_positive,0.2511266469955444,0.17731756469358273
+ba9e2861-004544a0,car,false_negative,,
+ba9e2861-004544a0,car,false_negative,,
+ba9e2861-004544a0,car,false_negative,,
+ba9e2861-004544a0,car,false_negative,,
+ba9e2861-004544a0,car,false_negative,,
+ba9e2861-004544a0,car,false_negative,,
+ba9e2861-004544a0,car,false_negative,,
+ba9e2861-004544a0,car,false_negative,,
+ba9e2861-004544a0,car,false_negative,,
+ba9e2861-004544a0,car,false_negative,,
+ba9e2861-004544a0,car,false_negative,,
+ba9e2861-004544a0,car,false_negative,,
+ba9e2861-004544a0,car,false_negative,,
+ba9e2861-004544a0,car,false_negative,,
+bab0332c-a7074812,car,false_negative,,
+bab0332c-a7074812,car,false_negative,,
+bab0332c-a7074812,car,false_negative,,
+bab0332c-a7074812,car,false_negative,,
+bab0332c-a7074812,car,false_negative,,
+bab0332c-a7074812,car,false_negative,,
+bab692c9-35904fdb,car,false_positive,0.8615963459014893,0.0
+bab692c9-35904fdb,car,true_positive,0.7880343794822693,0.9070188784673924
+bab692c9-35904fdb,car,false_positive,0.7543808817863464,0.11614615036447087
+bab692c9-35904fdb,car,true_positive,0.7027114033699036,0.9387039375111443
+bab692c9-35904fdb,car,true_positive,0.6802908778190613,0.7952335507021783
+bab692c9-35904fdb,car,true_positive,0.6596003174781799,0.8739152398966324
+bab692c9-35904fdb,car,false_positive,0.6061702966690063,0.0
+bab692c9-35904fdb,car,true_positive,0.5284023880958557,0.8875756242266231
+bab692c9-35904fdb,car,true_positive,0.5118933916091919,0.8109153153562686
+bab692c9-35904fdb,car,true_positive,0.4449890553951263,0.5948638440067301
+bab692c9-35904fdb,car,true_positive,0.3503656983375549,0.7108126320863543
+bab692c9-35904fdb,car,false_positive,0.3436493277549743,0.0
+bab692c9-35904fdb,car,false_positive,0.263437271118164,0.05394656178462328
+bab692c9-35904fdb,car,false_positive,0.2563932538032532,0.0
+bab692c9-35904fdb,car,false_negative,,
+bab692c9-35904fdb,car,false_negative,,
+bab692c9-35904fdb,truck,false_negative,,
+bab692c9-35904fdb,truck,false_negative,,
+bab692c9-35904fdb,truck,false_negative,,
+bab9f7f7-1cc4e542,car,false_negative,,
+bab9f7f7-1cc4e542,car,false_negative,,
+bab9f7f7-1cc4e542,car,false_negative,,
+bab9f7f7-1cc4e542,car,false_negative,,
+bab9f7f7-1cc4e542,car,false_negative,,
+bab9f7f7-1cc4e542,car,false_negative,,
+bab9f7f7-1cc4e542,car,false_negative,,
+bab9f7f7-1cc4e542,car,false_negative,,
+bab9f7f7-1cc4e542,traffic light,false_positive,0.4101549386978149,0.0
+bab9f7f7-1cc4e542,traffic light,false_positive,0.2905111908912658,0.0
+bab9f7f7-1cc4e542,truck,false_negative,,
+bab9f7f7-1cc4e542,truck,false_negative,,
+bae47c98-102dd98e,car,true_positive,0.91383296251297,0.9652954001613281
+bae47c98-102dd98e,car,true_positive,0.8593097925186157,0.921855249636954
+bae47c98-102dd98e,car,true_positive,0.8329730033874512,0.9737036293667602
+bae47c98-102dd98e,car,true_positive,0.8102496862411499,0.8864534337456778
+bae47c98-102dd98e,car,true_positive,0.7897852063179016,0.9372331698284303
+bae47c98-102dd98e,car,true_positive,0.7835504412651062,0.9692243947457503
+bae47c98-102dd98e,car,true_positive,0.6986960768699646,0.5486251793696074
+bae47c98-102dd98e,car,true_positive,0.4684272408485412,0.79917192345338
+bae47c98-102dd98e,car,false_positive,0.2908630967140198,0.0
+bae47c98-102dd98e,car,false_negative,,
+bae47c98-102dd98e,car,false_negative,,
+bae47c98-102dd98e,car,false_negative,,
+bae47c98-102dd98e,traffic light,false_negative,,
+bae47c98-102dd98e,traffic light,false_negative,,
+bafad57f-2e29ac87,car,true_positive,0.8625974059104919,0.9176739082206729
+bafad57f-2e29ac87,car,true_positive,0.593603253364563,0.9507072145045259
+bafad57f-2e29ac87,car,true_positive,0.5078608989715576,0.5662314138016057
+bafad57f-2e29ac87,car,true_positive,0.468576580286026,0.7146774645985562
+bafad57f-2e29ac87,car,true_positive,0.3875386416912079,0.8938688668403354
+bafad57f-2e29ac87,car,true_positive,0.31224125623703,0.8709523868488492
+bafad57f-2e29ac87,car,false_negative,,
+bafad57f-2e29ac87,car,false_negative,,
+bafad57f-2e29ac87,car,false_negative,,
+bafad57f-2e29ac87,car,false_negative,,
+bafad57f-2e29ac87,car,false_negative,,
+bafad57f-2e29ac87,car,false_negative,,
+bafad57f-2e29ac87,truck,false_positive,0.4049547016620636,0.0
+bb0479a0-b3c8e0ea,car,true_positive,0.7840443849563599,0.8364524043466733
+bb0479a0-b3c8e0ea,person,true_positive,0.8496781587600708,0.9490574243087204
+bb0479a0-b3c8e0ea,person,true_positive,0.7019835710525513,0.9081993223601229
+bb0c13d5-3a2adbe3,car,true_positive,0.528653085231781,0.8458612003952976
+bb0c13d5-3a2adbe3,car,true_positive,0.4341580271720886,0.7602474691791105
+bb0c13d5-3a2adbe3,car,false_positive,0.4119796752929687,0.42823363709324824
+bb0c13d5-3a2adbe3,car,false_positive,0.3707489967346191,0.0
+bb0c13d5-3a2adbe3,car,false_positive,0.3372517228126526,0.03657002217224255
+bb0c13d5-3a2adbe3,car,true_positive,0.2624700665473938,0.7307663405524438
+bb0c13d5-3a2adbe3,car,false_negative,,
+bb0c13d5-3a2adbe3,car,false_negative,,
+bb0c13d5-3a2adbe3,traffic light,false_negative,,
+bb0c13d5-3a2adbe3,traffic light,false_negative,,
+bb0c13d5-3a2adbe3,traffic light,false_negative,,
+bb0c13d5-3a2adbe3,traffic light,false_negative,,
+bb0c13d5-3a2adbe3,traffic light,false_negative,,
+bb0c13d5-3a2adbe3,truck,false_positive,0.3160204589366913,0.0
+bb123691-777cee95,car,true_positive,0.8330028057098389,0.8479545188555878
+bb123691-777cee95,car,true_positive,0.8222703337669373,0.9128282866724434
+bb123691-777cee95,car,true_positive,0.8113666772842407,0.9547343558717727
+bb123691-777cee95,car,true_positive,0.6464329361915588,0.9093437400058947
+bb123691-777cee95,car,true_positive,0.4770638048648834,0.5460887844323445
+bb123691-777cee95,car,true_positive,0.4041084349155426,0.8154609530242143
+bb123691-777cee95,car,false_positive,0.3666169047355652,0.0259238735698936
+bb123691-777cee95,car,false_negative,,
+bb123691-777cee95,person,false_negative,,
+bb123691-777cee95,person,false_negative,,
+bb123691-777cee95,traffic light,false_negative,,
+bb123691-777cee95,traffic light,false_negative,,
+bb123691-777cee95,traffic light,false_negative,,
+bb123691-777cee95,truck,false_positive,0.6917313933372498,0.3386683671476539
+bb123691-777cee95,truck,true_positive,0.5580176115036011,0.6583141083347521
+bb123691-777cee95,truck,true_positive,0.2760722637176513,0.6385339686780076
+bb160b7f-0553000b,car,true_positive,0.8597730398178101,0.9362481185034108
+bb160b7f-0553000b,car,true_positive,0.8261809945106506,0.9422305683074751
+bb160b7f-0553000b,car,true_positive,0.623805582523346,0.7516730613545702
+bb160b7f-0553000b,car,false_positive,0.3963804841041565,0.0
+bb160b7f-0553000b,car,false_positive,0.3937748670578003,0.45943690702366036
+bb160b7f-0553000b,car,true_positive,0.3655926287174225,0.7833492269084721
+bb160b7f-0553000b,car,true_positive,0.362246036529541,0.9076283276675411
+bb160b7f-0553000b,car,false_negative,,
+bb160b7f-0553000b,person,false_negative,,
+bb160b7f-0553000b,person,false_negative,,
+bb160b7f-0553000b,traffic light,false_negative,,
+bb160b7f-0553000b,traffic light,false_negative,,
+bb160b7f-0553000b,traffic light,false_negative,,
+bb160b7f-0553000b,traffic light,false_negative,,
+bb160b7f-0553000b,traffic light,false_negative,,
+bb160b7f-0553000b,traffic light,false_negative,,
+bb160b7f-0553000b,truck,false_negative,,
+bb160b7f-0553000b,truck,false_negative,,
+bb2f678a-af43ed71,car,true_positive,0.8786566257476807,0.888491577263837
+bb2f678a-af43ed71,car,true_positive,0.7179561257362366,0.9718025815093977
+bb2f678a-af43ed71,car,true_positive,0.6046435236930847,0.7515214099577626
+bb2f678a-af43ed71,car,true_positive,0.488112062215805,0.6628661311792704
+bb2f678a-af43ed71,car,false_positive,0.4712444245815277,0.0
+bb2f678a-af43ed71,car,true_positive,0.3170594871044159,0.7438851879763507
+bb2f678a-af43ed71,car,true_positive,0.3149965703487396,0.8313547639011497
+bb2f678a-af43ed71,traffic light,false_negative,,
+bb2f678a-af43ed71,traffic light,false_negative,,
+bb2f678a-af43ed71,truck,false_negative,,
+bb2f678a-af43ed71,truck,false_negative,,
+bb2f678a-af43ed71,truck,false_negative,,
+bb3d0123-3c8183bd,car,false_negative,,
+bb69d2b0-fc67c3d9,bus,false_negative,,
+bb69d2b0-fc67c3d9,car,true_positive,0.8915234208106995,0.9672623219427146
+bb69d2b0-fc67c3d9,car,true_positive,0.8449345827102661,0.9057174889283665
+bb69d2b0-fc67c3d9,car,true_positive,0.7712128758430481,0.8508739075060072
+bb69d2b0-fc67c3d9,car,true_positive,0.7541834712028503,0.9266825235144523
+bb69d2b0-fc67c3d9,car,true_positive,0.583844780921936,0.8365196571082654
+bb69d2b0-fc67c3d9,car,true_positive,0.523984432220459,0.6650697743245093
+bb69d2b0-fc67c3d9,car,false_positive,0.500299870967865,0.49594683868501777
+bb69d2b0-fc67c3d9,car,true_positive,0.4807019233703613,0.8505422249696953
+bb69d2b0-fc67c3d9,car,false_positive,0.4707967638969421,0.4656646873416633
+bb69d2b0-fc67c3d9,car,false_positive,0.3424744606018066,0.0455793035246075
+bb69d2b0-fc67c3d9,car,true_positive,0.2509826421737671,0.7717606680204768
+bb69d2b0-fc67c3d9,car,false_negative,,
+bb69d2b0-fc67c3d9,car,false_negative,,
+bb69d2b0-fc67c3d9,car,false_negative,,
+bb69d2b0-fc67c3d9,car,false_negative,,
+bb69d2b0-fc67c3d9,car,false_negative,,
+bb69d2b0-fc67c3d9,car,false_negative,,
+bb69d2b0-fc67c3d9,car,false_negative,,
+bb69d2b0-fc67c3d9,car,false_negative,,
+bb69d2b0-fc67c3d9,car,false_negative,,
+bb69d2b0-fc67c3d9,car,false_negative,,
+bb69d2b0-fc67c3d9,car,false_negative,,
+bb69d2b0-fc67c3d9,car,false_negative,,
+bb69d2b0-fc67c3d9,car,false_negative,,
+bb69d2b0-fc67c3d9,car,false_negative,,
+bb69d2b0-fc67c3d9,car,false_negative,,
+bb69d2b0-fc67c3d9,traffic light,false_negative,,
+bb69d2b0-fc67c3d9,traffic light,false_negative,,
+bb69d2b0-fc67c3d9,traffic light,false_negative,,
+bb69d2b0-fc67c3d9,truck,true_positive,0.6042637228965759,0.8179340353313876
+bb69d2b0-fc67c3d9,truck,false_negative,,
+bb76c63a-f232154d,car,true_positive,0.8321576714515686,0.9757499058337606
+bb76c63a-f232154d,car,true_positive,0.8144619464874268,0.9291936463370055
+bb76c63a-f232154d,car,true_positive,0.6931402683258057,0.7994496272699239
+bb76c63a-f232154d,car,false_positive,0.4177166223526001,0.3167591093641012
+bb76c63a-f232154d,car,false_negative,,
+bb76c63a-f232154d,car,false_negative,,
+bb76c63a-f232154d,car,false_negative,,
+bb76c63a-f232154d,car,false_negative,,
+bb76c63a-f232154d,car,false_negative,,
+bb76c63a-f232154d,car,false_negative,,
+bb76c63a-f232154d,person,true_positive,0.3091067969799042,0.5877310779327715
+bb76c63a-f232154d,person,false_positive,0.3086321055889129,0.0
+bb76c63a-f232154d,traffic light,false_negative,,
+bb76c63a-f232154d,traffic light,false_negative,,
+bb76c63a-f232154d,traffic light,false_negative,,
+bb76c63a-f232154d,traffic light,false_negative,,
+bb76c63a-f232154d,truck,true_positive,0.9276185035705566,0.9383461872558979
+bb7792f1-e7ef3677,bicycle,false_negative,,
+bb7792f1-e7ef3677,bicycle,false_negative,,
+bb7792f1-e7ef3677,bicycle,false_negative,,
+bb7792f1-e7ef3677,car,true_positive,0.47795569896698,0.6177210658340786
+bb7792f1-e7ef3677,car,true_positive,0.4584902822971344,0.9361777290191179
+bb7792f1-e7ef3677,car,false_negative,,
+bb7792f1-e7ef3677,car,false_negative,,
+bb7792f1-e7ef3677,car,false_negative,,
+bb7792f1-e7ef3677,car,false_negative,,
+bb7792f1-e7ef3677,car,false_negative,,
+bb7792f1-e7ef3677,car,false_negative,,
+bb7792f1-e7ef3677,car,false_negative,,
+bb7792f1-e7ef3677,motorcycle,true_positive,0.7317920327186584,0.826938083307195
+bb7792f1-e7ef3677,person,true_positive,0.756060779094696,0.8548634768723798
+bb7792f1-e7ef3677,person,true_positive,0.7379586100578308,0.9423754839493291
+bb7792f1-e7ef3677,person,true_positive,0.703157365322113,0.8986809027965208
+bb7792f1-e7ef3677,person,false_positive,0.6534503698348999,0.0
+bb7792f1-e7ef3677,person,true_positive,0.6127281188964844,0.7691901838790746
+bb7792f1-e7ef3677,person,false_positive,0.5845942497253418,0.0
+bb7792f1-e7ef3677,person,true_positive,0.5677803158760071,0.7941139085872688
+bb7792f1-e7ef3677,person,true_positive,0.5356742143630981,0.7255573979255998
+bb7792f1-e7ef3677,person,false_positive,0.5141046047210693,0.0
+bb7792f1-e7ef3677,person,false_positive,0.38363116979599,0.0
+bb7792f1-e7ef3677,person,true_positive,0.3785490393638611,0.5778183008114263
+bb7792f1-e7ef3677,person,false_positive,0.3194476962089538,0.0
+bb7792f1-e7ef3677,person,false_positive,0.2996950447559356,0.0
+bb7792f1-e7ef3677,person,false_positive,0.2621561288833618,0.24739632329919015
+bb7792f1-e7ef3677,person,false_negative,,
+bb7792f1-e7ef3677,person,false_negative,,
+bb7792f1-e7ef3677,person,false_negative,,
+bb7792f1-e7ef3677,person,false_negative,,
+bb7792f1-e7ef3677,traffic light,true_positive,0.3646290004253387,0.8666041485339818
+bb856696-8aa6a20a,car,true_positive,0.8414627909660339,0.9434339295830548
+bb856696-8aa6a20a,car,true_positive,0.7244743704795837,0.8615097797022422
+bb856696-8aa6a20a,car,true_positive,0.6341924071311951,0.963541450298045
+bb856696-8aa6a20a,car,true_positive,0.6249385476112366,0.8658123985468961
+bb856696-8aa6a20a,car,true_positive,0.5727165937423706,0.7780062886837884
+bb856696-8aa6a20a,car,true_positive,0.4861231446266174,0.907198561243928
+bb856696-8aa6a20a,car,true_positive,0.4074477255344391,0.5986347662885249
+bb856696-8aa6a20a,car,false_negative,,
+bb856696-8aa6a20a,car,false_negative,,
+bb856696-8aa6a20a,car,false_negative,,
+bb856696-8aa6a20a,person,false_negative,,
+bb856696-8aa6a20a,traffic light,false_negative,,
+bb856696-8aa6a20a,traffic light,false_negative,,
+bb856696-8aa6a20a,truck,true_positive,0.8340641260147095,0.9181455512542045
+bb856696-8aa6a20a,truck,false_positive,0.3092772662639618,0.0
+bb9712ba-8ec90d89,car,true_positive,0.8988068103790283,0.9325014084373985
+bb9712ba-8ec90d89,car,true_positive,0.8513651490211487,0.8073326359676907
+bb9712ba-8ec90d89,car,true_positive,0.6738694310188293,0.6856758266465932
+bb9712ba-8ec90d89,car,true_positive,0.2936672866344452,0.6059606119816469
+bb9712ba-8ec90d89,car,true_positive,0.2820426821708679,0.7043681109323788
+bb9712ba-8ec90d89,car,false_positive,0.2659255564212799,0.0
+bb9712ba-8ec90d89,car,false_negative,,
+bb9712ba-8ec90d89,car,false_negative,,
+bb9712ba-8ec90d89,car,false_negative,,
+bb9712ba-8ec90d89,car,false_negative,,
+bb9712ba-8ec90d89,traffic light,false_negative,,
+bb9712ba-8ec90d89,traffic light,false_negative,,
+bb9712ba-8ec90d89,traffic light,false_negative,,
+bb9712ba-8ec90d89,traffic light,false_negative,,
+bb97c366-2adf3cdc,bicycle,false_negative,,
+bb97c366-2adf3cdc,bicycle,false_negative,,
+bb97c366-2adf3cdc,bicycle,false_negative,,
+bb97c366-2adf3cdc,bicycle,false_negative,,
+bb97c366-2adf3cdc,car,true_positive,0.5427555441856384,0.8460485937150541
+bb97c366-2adf3cdc,car,true_positive,0.4687162935733795,0.8159141011850362
+bb97c366-2adf3cdc,car,true_positive,0.4683321416378021,0.5830058108353773
+bb97c366-2adf3cdc,car,false_positive,0.4548913538455963,0.08273975643444421
+bb97c366-2adf3cdc,car,false_positive,0.3970902562141418,0.0
+bb97c366-2adf3cdc,car,false_positive,0.3394589126110077,0.26680233270460546
+bb97c366-2adf3cdc,car,true_positive,0.3141299188137054,0.6546350945396213
+bb97c366-2adf3cdc,car,false_negative,,
+bb97c366-2adf3cdc,car,false_negative,,
+bb97c366-2adf3cdc,car,false_negative,,
+bb97c366-2adf3cdc,car,false_negative,,
+bb97c366-2adf3cdc,car,false_negative,,
+bb97c366-2adf3cdc,car,false_negative,,
+bb97c366-2adf3cdc,car,false_negative,,
+bb97c366-2adf3cdc,person,true_positive,0.8041805028915405,0.7461626641291054
+bb97c366-2adf3cdc,person,true_positive,0.8040131330490112,0.6985579844216299
+bb97c366-2adf3cdc,person,false_positive,0.5096502900123596,0.44899633266838423
+bb97c366-2adf3cdc,person,true_positive,0.4631388485431671,0.7553800382391043
+bb97c366-2adf3cdc,person,true_positive,0.4169870615005493,0.7082041941514673
+bb97c366-2adf3cdc,person,true_positive,0.3490268886089325,0.5970929994477197
+bb97c366-2adf3cdc,person,true_positive,0.3165328502655029,0.8609691314889353
+bb97c366-2adf3cdc,person,true_positive,0.2700862288475036,0.603568310688761
+bb97c366-2adf3cdc,person,true_positive,0.253203809261322,0.7214040549094392
+bb97c366-2adf3cdc,person,false_negative,,
+bb97c366-2adf3cdc,person,false_negative,,
+bb97c366-2adf3cdc,person,false_negative,,
+bb97c366-2adf3cdc,person,false_negative,,
+bb97c366-2adf3cdc,person,false_negative,,
+bb97c366-2adf3cdc,person,false_negative,,
+bb97c366-2adf3cdc,person,false_negative,,
+bb97c366-2adf3cdc,person,false_negative,,
+bb97c366-2adf3cdc,person,false_negative,,
+bb97c366-2adf3cdc,traffic light,false_negative,,
+bb97c366-2adf3cdc,traffic light,false_negative,,
+bb97c366-2adf3cdc,traffic light,false_negative,,
+bbd20d96-3f8c363a,car,true_positive,0.8701523542404175,0.9609975400041029
+bbd20d96-3f8c363a,car,true_positive,0.8437308073043823,0.8503866380028755
+bbd20d96-3f8c363a,car,true_positive,0.7306609749794006,0.8796000064652916
+bbd20d96-3f8c363a,car,true_positive,0.6118993759155273,0.7211807512470338
+bbd20d96-3f8c363a,car,false_positive,0.2725997269153595,0.0
+bbd20d96-3f8c363a,car,true_positive,0.2672843337059021,0.9037187883107098
+bbe7c596-88457d26,car,true_positive,0.7244541049003601,0.9455826041764853
+bbe7c596-88457d26,car,true_positive,0.6768957376480103,0.7592528374722135
+bbe7c596-88457d26,car,true_positive,0.4200245141983032,0.8790449571029888
+bbe7c596-88457d26,car,false_positive,0.2693557441234588,0.3916777802260566
+bbe7c596-88457d26,car,true_positive,0.2635498642921448,0.6196987834510413
+bbe7c596-88457d26,car,false_negative,,
+bbe7c596-88457d26,car,false_negative,,
+bbe7c596-88457d26,car,false_negative,,
+bbe7c596-88457d26,car,false_negative,,
+bbe7c596-88457d26,car,false_negative,,
+bbe7c596-88457d26,car,false_negative,,
+bbe7c596-88457d26,car,false_negative,,
+bbe7c596-88457d26,person,false_negative,,
+bc07bbae-a3783fe4,car,true_positive,0.929228663444519,0.9715136416202451
+bc07bbae-a3783fe4,car,true_positive,0.8973627686500549,0.9020075847595616
+bc07bbae-a3783fe4,car,true_positive,0.7663693428039551,0.9299113495343151
+bc07bbae-a3783fe4,car,true_positive,0.7367731928825378,0.9397483465176599
+bc07bbae-a3783fe4,car,true_positive,0.6293982863426208,0.5771987374641794
+bc07bbae-a3783fe4,car,true_positive,0.4396840929985046,0.864703130594895
+bc07bbae-a3783fe4,car,true_positive,0.3049879372119903,0.8744744510281363
+bc07bbae-a3783fe4,car,false_positive,0.2887426912784576,0.3931543516703586
+bc07bbae-a3783fe4,car,false_positive,0.2857955992221832,0.44728083012700093
+bc07bbae-a3783fe4,car,true_positive,0.272594153881073,0.5118653001376684
+bc07bbae-a3783fe4,car,false_positive,0.2523066103458404,0.0
+bc07bbae-a3783fe4,car,false_negative,,
+bc07bbae-a3783fe4,car,false_negative,,
+bc07bbae-a3783fe4,car,false_negative,,
+bc07bbae-a3783fe4,car,false_negative,,
+bc07bbae-a3783fe4,car,false_negative,,
+bc07bbae-a3783fe4,car,false_negative,,
+bc07bbae-a3783fe4,car,false_negative,,
+bc07d865-b2971089,car,true_positive,0.7503284811973572,0.8141029732868931
+bc07d865-b2971089,car,false_negative,,
+bc07d865-b2971089,car,false_negative,,
+bc07d865-b2971089,car,false_negative,,
+bc07d865-b2971089,car,false_negative,,
+bc07d865-b2971089,car,false_negative,,
+bc07d865-b2971089,car,false_negative,,
+bc07d865-b2971089,car,false_negative,,
+bc07d865-b2971089,car,false_negative,,
+bc07d865-b2971089,car,false_negative,,
+bc07d865-b2971089,car,false_negative,,
+bc07d865-b2971089,car,false_negative,,
+bc07d865-b2971089,car,false_negative,,
+bc07d865-b2971089,car,false_negative,,
+bc07d865-b2971089,car,false_negative,,
+bc07d865-b2971089,car,false_negative,,
+bc07d865-b2971089,car,false_negative,,
+bc07d865-b2971089,car,false_negative,,
+bc07d865-b2971089,traffic light,false_negative,,
+bc07d865-b2971089,traffic light,false_negative,,
+bc07d865-b2971089,traffic light,false_negative,,
+bc07d865-b2971089,traffic light,false_negative,,
+bc07d865-b2971089,truck,true_positive,0.6484165787696838,0.9784123321713537
+bc07d865-b2971089,truck,false_negative,,
+bc19c993-c0a0f85f,bus,false_negative,,
+bc19c993-c0a0f85f,bus,false_negative,,
+bc19c993-c0a0f85f,car,true_positive,0.9008642435073853,0.9596100924919299
+bc19c993-c0a0f85f,car,true_positive,0.7946828007698059,0.9118688632951333
+bc19c993-c0a0f85f,car,true_positive,0.7702136635780334,0.7274382575958919
+bc19c993-c0a0f85f,car,true_positive,0.7483025193214417,0.9097494343078236
+bc19c993-c0a0f85f,car,true_positive,0.7357102036476135,0.9668545236804778
+bc19c993-c0a0f85f,car,false_positive,0.6556413173675537,0.0
+bc19c993-c0a0f85f,car,true_positive,0.3480198085308075,0.9509007324786208
+bc19c993-c0a0f85f,car,false_negative,,
+bc19c993-c0a0f85f,car,false_negative,,
+bc19c993-c0a0f85f,car,false_negative,,
+bc19c993-c0a0f85f,car,false_negative,,
+bc19c993-c0a0f85f,car,false_negative,,
+bc19c993-c0a0f85f,car,false_negative,,
+bc19c993-c0a0f85f,traffic light,false_negative,,
+bc19c993-c0a0f85f,traffic light,false_negative,,
+bc19c993-c0a0f85f,traffic light,false_negative,,
+bc19c993-c0a0f85f,traffic light,false_negative,,
+bc19c993-c0a0f85f,truck,false_positive,0.7952144742012024,0.0
+bc19c993-c0a0f85f,truck,false_positive,0.4672611057758331,0.0
+bc19c993-c0a0f85f,truck,false_positive,0.2734051942825317,0.0
+bc2552ff-c72260e0,car,true_positive,0.819533109664917,0.9351518591204094
+bc2552ff-c72260e0,car,true_positive,0.7076416611671448,0.8295689036882834
+bc2552ff-c72260e0,car,true_positive,0.7069979906082153,0.8806581726093448
+bc2552ff-c72260e0,car,true_positive,0.5824949741363525,0.7814165462761362
+bc2552ff-c72260e0,car,true_positive,0.3893387913703918,0.5810449845026585
+bc2552ff-c72260e0,car,false_positive,0.367681622505188,0.0
+bc2552ff-c72260e0,car,false_positive,0.335522711277008,0.0
+bc2552ff-c72260e0,car,true_positive,0.2847589552402496,0.6064096397940947
+bc2552ff-c72260e0,car,false_positive,0.2689805924892425,0.49631657444404365
+bc2552ff-c72260e0,car,false_negative,,
+bc2552ff-c72260e0,car,false_negative,,
+bc2552ff-c72260e0,car,false_negative,,
+bc2552ff-c72260e0,car,false_negative,,
+bc2552ff-c72260e0,car,false_negative,,
+bc2552ff-c72260e0,car,false_negative,,
+bc2552ff-c72260e0,car,false_negative,,
+bc2552ff-c72260e0,car,false_negative,,
+bc2552ff-c72260e0,car,false_negative,,
+bc2552ff-c72260e0,car,false_negative,,
+bc2552ff-c72260e0,car,false_negative,,
+bc2552ff-c72260e0,traffic light,false_negative,,
+bc2552ff-c72260e0,traffic light,false_negative,,
+bc2552ff-c72260e0,traffic light,false_negative,,
+bc2552ff-c72260e0,traffic light,false_negative,,
+bc2552ff-c72260e0,traffic light,false_negative,,
+bc2552ff-c72260e0,traffic light,false_negative,,
+bc2552ff-c72260e0,traffic light,false_negative,,
+bc2552ff-c72260e0,traffic light,false_negative,,
+bc2552ff-c72260e0,traffic light,false_negative,,
+bc2552ff-c72260e0,traffic light,false_negative,,
+bc2552ff-c72260e0,traffic light,false_negative,,
+bc2552ff-c72260e0,traffic light,false_negative,,
+bc2552ff-c72260e0,traffic light,false_negative,,
+bc2552ff-c72260e0,traffic light,false_negative,,
+bc2552ff-c72260e0,truck,false_positive,0.2808278501033783,0.03368594244453356
+bc2552ff-c72260e0,truck,false_negative,,
+bc2552ff-c72260e0,truck,false_negative,,
+bc5e32e9-f71674c4,bus,false_positive,0.6819576025009155,0.0
+bc5e32e9-f71674c4,car,true_positive,0.9240564703941344,0.9708852399470561
+bc5e32e9-f71674c4,car,true_positive,0.7351904511451721,0.8820040866153207
+bc5e32e9-f71674c4,car,true_positive,0.6949852108955383,0.9175929679190147
+bc5e32e9-f71674c4,car,true_positive,0.2943353354930877,0.7586619490750977
+bc5e32e9-f71674c4,car,false_negative,,
+bc5e32e9-f71674c4,car,false_negative,,
+bc5e32e9-f71674c4,car,false_negative,,
+bc5e32e9-f71674c4,car,false_negative,,
+bc5e32e9-f71674c4,car,false_negative,,
+bc5e32e9-f71674c4,person,false_negative,,
+bc5e32e9-f71674c4,person,false_negative,,
+bc5e32e9-f71674c4,person,false_negative,,
+bc5e32e9-f71674c4,person,false_negative,,
+bc5e32e9-f71674c4,traffic light,false_negative,,
+bc5e32e9-f71674c4,traffic light,false_negative,,
+bc5e32e9-f71674c4,traffic light,false_negative,,
+bc5e32e9-f71674c4,traffic light,false_negative,,
+bc5e32e9-f71674c4,traffic light,false_negative,,
+bc5e32e9-f71674c4,traffic light,false_negative,,
+bc5e32e9-f71674c4,traffic light,false_negative,,
+bc5e32e9-f71674c4,traffic light,false_negative,,
+bc5e32e9-f71674c4,traffic light,false_negative,,
+bcbc98a8-5f8e6e4f,car,true_positive,0.7799181938171387,0.9313723323941149
+bcbc98a8-5f8e6e4f,car,true_positive,0.7713613510131836,0.7443692148611079
+bcbc98a8-5f8e6e4f,car,false_positive,0.3319569826126098,0.16484209255020513
+bcbc98a8-5f8e6e4f,car,false_negative,,
+bcbc98a8-5f8e6e4f,car,false_negative,,
+bcbc98a8-5f8e6e4f,car,false_negative,,
+bcbc98a8-5f8e6e4f,car,false_negative,,
+bcbc98a8-5f8e6e4f,car,false_negative,,
+bcbc98a8-5f8e6e4f,car,false_negative,,
+bcbc98a8-5f8e6e4f,car,false_negative,,
+bcbc98a8-5f8e6e4f,car,false_negative,,
+bcbc98a8-5f8e6e4f,car,false_negative,,
+bcbc98a8-5f8e6e4f,car,false_negative,,
+bcbc98a8-5f8e6e4f,car,false_negative,,
+bcbc98a8-5f8e6e4f,car,false_negative,,
+bcbc98a8-5f8e6e4f,car,false_negative,,
+bcbc98a8-5f8e6e4f,car,false_negative,,
+bcbc98a8-5f8e6e4f,car,false_negative,,
+bcbc98a8-5f8e6e4f,traffic light,false_negative,,
+bcbc98a8-5f8e6e4f,traffic light,false_negative,,
+bcbfbfb8-297deca0,bus,true_positive,0.6154753565788269,0.9147548983836041
+bcbfbfb8-297deca0,bus,false_positive,0.5151428580284119,0.0
+bcbfbfb8-297deca0,car,true_positive,0.600045382976532,0.6673800641125838
+bcbfbfb8-297deca0,car,true_positive,0.5347703099250793,0.7524168044539258
+bcbfbfb8-297deca0,car,true_positive,0.5177896618843079,0.7179888400777867
+bcbfbfb8-297deca0,car,true_positive,0.2717934548854828,0.6437676430167065
+bcbfbfb8-297deca0,car,true_positive,0.2615707516670227,0.787140105328933
+bcbfbfb8-297deca0,car,true_positive,0.2587808072566986,0.587848520388833
+bcbfbfb8-297deca0,car,false_positive,0.2526656687259674,0.013976789396167004
+bcbfbfb8-297deca0,car,false_negative,,
+bcbfbfb8-297deca0,car,false_negative,,
+bcbfbfb8-297deca0,car,false_negative,,
+bcbfbfb8-297deca0,car,false_negative,,
+bcbfbfb8-297deca0,car,false_negative,,
+bcbfbfb8-297deca0,car,false_negative,,
+bcbfbfb8-297deca0,truck,false_negative,,
+bcd37eef-1b958ae3,bus,false_negative,,
+bcd37eef-1b958ae3,car,true_positive,0.4555407464504242,0.9045576392466993
+bcd37eef-1b958ae3,car,true_positive,0.4205954372882843,0.7783620398331518
+bcd37eef-1b958ae3,car,true_positive,0.3490811586380005,0.5331457961536663
+bcd37eef-1b958ae3,car,true_positive,0.3041986227035522,0.7900654340574729
+bcd37eef-1b958ae3,car,true_positive,0.2937982082366943,0.6342576281619664
+bcd37eef-1b958ae3,car,false_positive,0.2707433104515075,0.0
+bcd37eef-1b958ae3,car,false_positive,0.2529548406600952,0.1745547073530476
+bcd37eef-1b958ae3,car,false_negative,,
+bcd37eef-1b958ae3,car,false_negative,,
+bcd37eef-1b958ae3,car,false_negative,,
+bcd37eef-1b958ae3,car,false_negative,,
+bcd37eef-1b958ae3,car,false_negative,,
+bcd37eef-1b958ae3,car,false_negative,,
+bcd37eef-1b958ae3,car,false_negative,,
+bcd37eef-1b958ae3,car,false_negative,,
+bcd37eef-1b958ae3,car,false_negative,,
+bcd37eef-1b958ae3,car,false_negative,,
+bcd37eef-1b958ae3,car,false_negative,,
+bcd37eef-1b958ae3,car,false_negative,,
+bcd37eef-1b958ae3,car,false_negative,,
+bcd37eef-1b958ae3,car,false_negative,,
+bcd37eef-1b958ae3,car,false_negative,,
+bcd37eef-1b958ae3,car,false_negative,,
+bcd37eef-1b958ae3,car,false_negative,,
+bcd37eef-1b958ae3,car,false_negative,,
+bcd37eef-1b958ae3,traffic light,false_negative,,
+bcd37eef-1b958ae3,traffic light,false_negative,,
+bcd37eef-1b958ae3,traffic light,false_negative,,
+bcd37eef-1b958ae3,traffic light,false_negative,,
+bcd37eef-1b958ae3,traffic light,false_negative,,
+bcd900a7-02adf687,bus,false_negative,,
+bcd900a7-02adf687,car,true_positive,0.7804583311080933,0.8959790185046376
+bcd900a7-02adf687,car,false_positive,0.7403193116188049,0.09170530990544594
+bcd900a7-02adf687,car,true_positive,0.4376650154590606,0.6808550991988316
+bcd900a7-02adf687,car,true_positive,0.3061610460281372,0.8353031191511981
+bcd900a7-02adf687,car,true_positive,0.2898018956184387,0.7299748051433869
+bcd900a7-02adf687,car,false_positive,0.2619526982307434,0.40737168712119237
+bcd900a7-02adf687,car,false_negative,,
+bcd900a7-02adf687,car,false_negative,,
+bcd900a7-02adf687,car,false_negative,,
+bcd900a7-02adf687,car,false_negative,,
+bcd900a7-02adf687,car,false_negative,,
+bcd900a7-02adf687,car,false_negative,,
+bcd900a7-02adf687,car,false_negative,,
+bcd900a7-02adf687,car,false_negative,,
+bcd900a7-02adf687,car,false_negative,,
+bcd900a7-02adf687,car,false_negative,,
+bcd900a7-02adf687,car,false_negative,,
+bcd900a7-02adf687,car,false_negative,,
+bcd900a7-02adf687,car,false_negative,,
+bcd900a7-02adf687,car,false_negative,,
+bcd900a7-02adf687,person,false_negative,,
+bcd900a7-02adf687,person,false_negative,,
+bcd900a7-02adf687,traffic light,false_negative,,
+bcd900a7-02adf687,traffic light,false_negative,,
+bcd900a7-02adf687,traffic light,false_negative,,
+bcd900a7-02adf687,traffic light,false_negative,,
+bcd900a7-02adf687,truck,false_positive,0.8122871518135071,0.0
+bcd900a7-02adf687,truck,false_positive,0.4998522102832794,0.0
+bcde71de-1bf86b19,car,true_positive,0.6051877737045288,0.8483436758204899
+bcde71de-1bf86b19,car,true_positive,0.3702668249607086,0.9219900862913598
+bcde71de-1bf86b19,car,false_negative,,
+bcde71de-1bf86b19,car,false_negative,,
+bcde71de-1bf86b19,car,false_negative,,
+bcde71de-1bf86b19,car,false_negative,,
+bcde71de-1bf86b19,person,true_positive,0.2913271784782409,0.7791454026270702
+bcde71de-1bf86b19,person,false_positive,0.2603771984577179,0.0
+bcde71de-1bf86b19,truck,false_negative,,
+bcef7536-5c2e5a49,car,true_positive,0.4198182821273803,0.6352590040663791
+bcef7536-5c2e5a49,car,false_positive,0.3973196446895599,0.4610689435775548
+bcef7536-5c2e5a49,car,false_positive,0.2505352795124054,0.4943758540125946
+bcef7536-5c2e5a49,car,false_negative,,
+bcef7536-5c2e5a49,car,false_negative,,
+bcef7536-5c2e5a49,car,false_negative,,
+bcef7536-5c2e5a49,car,false_negative,,
+bcef7536-5c2e5a49,car,false_negative,,
+bcef7536-5c2e5a49,car,false_negative,,
+bcef7536-5c2e5a49,car,false_negative,,
+bcef7536-5c2e5a49,car,false_negative,,
+bcef7536-5c2e5a49,car,false_negative,,
+bcef7536-5c2e5a49,car,false_negative,,
+bcef7536-5c2e5a49,car,false_negative,,
+bcef7536-5c2e5a49,car,false_negative,,
+bcef7536-5c2e5a49,car,false_negative,,
+bcef7536-5c2e5a49,car,false_negative,,
+bcef7536-5c2e5a49,car,false_negative,,
+bcef7536-5c2e5a49,car,false_negative,,
+bcef7536-5c2e5a49,car,false_negative,,
+bcef7536-5c2e5a49,car,false_negative,,
+bcef7536-5c2e5a49,traffic light,false_positive,0.3158614635467529,0.0
+bcef7536-5c2e5a49,traffic light,false_positive,0.2899492084980011,0.0
+bcef7536-5c2e5a49,traffic light,false_negative,,
+bcef7536-5c2e5a49,traffic light,false_negative,,
+bcf55067-920ad457,car,true_positive,0.6849569082260132,0.9130429931385553
+bcf55067-920ad457,car,true_positive,0.5578488707542419,0.8631412885822646
+bcf55067-920ad457,car,true_positive,0.4725845456123352,0.6108988369697134
+bcf55067-920ad457,car,false_positive,0.3978835642337799,0.2361389842242558
+bcf55067-920ad457,car,false_positive,0.2905912697315216,0.043339079325927184
+bcf55067-920ad457,car,false_positive,0.2501238882541656,0.0
+bcf55067-920ad457,car,false_negative,,
+bcf55067-920ad457,car,false_negative,,
+bcf55067-920ad457,car,false_negative,,
+bcf55067-920ad457,car,false_negative,,
+bcf55067-920ad457,car,false_negative,,
+bcf55067-920ad457,car,false_negative,,
+bcf55067-920ad457,car,false_negative,,
+bcf55067-920ad457,person,false_positive,0.4694139659404754,0.4229698108195799
+bcf55067-920ad457,person,true_positive,0.4575496315956116,0.7113013607902116
+bcf55067-920ad457,person,true_positive,0.2822374999523163,0.7414435894732522
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,person,false_negative,,
+bcf55067-920ad457,traffic light,false_negative,,
+bcf55067-920ad457,traffic light,false_negative,,
+bcf55067-920ad457,traffic light,false_negative,,
+bcf55067-920ad457,traffic light,false_negative,,
+bcf55067-920ad457,traffic light,false_negative,,
+bcf55067-920ad457,traffic light,false_negative,,
+bcf55067-920ad457,traffic light,false_negative,,
+bcf55067-920ad457,traffic light,false_negative,,
+bcf55067-920ad457,traffic light,false_negative,,
+bcf55067-920ad457,traffic light,false_negative,,
+bcfdd6af-698c03e3,car,true_positive,0.7796170711517334,0.9546863072679282
+bcfdd6af-698c03e3,car,true_positive,0.680607259273529,0.9086364540032281
+bcfdd6af-698c03e3,car,true_positive,0.6736888289451599,0.935614706345256
+bcfdd6af-698c03e3,car,true_positive,0.5914478898048401,0.6198324570004621
+bcfdd6af-698c03e3,car,true_positive,0.514466404914856,0.803601141997106
+bcfdd6af-698c03e3,car,true_positive,0.4824778139591217,0.797644533607354
+bcfdd6af-698c03e3,car,true_positive,0.4796003997325897,0.5697905755757369
+bcfdd6af-698c03e3,car,true_positive,0.4373787641525268,0.7958001031308722
+bcfdd6af-698c03e3,car,true_positive,0.4095582962036133,0.6590962926333144
+bcfdd6af-698c03e3,car,false_positive,0.4086689949035644,0.4285654498573388
+bcfdd6af-698c03e3,car,true_positive,0.4056648910045624,0.537588873453544
+bcfdd6af-698c03e3,car,false_positive,0.3913297951221466,0.42683031148282224
+bcfdd6af-698c03e3,car,true_positive,0.3417921066284179,0.8685967979918009
+bcfdd6af-698c03e3,car,false_positive,0.3318035900592804,0.2540991782749365
+bcfdd6af-698c03e3,car,false_positive,0.2587451934814453,0.1599165796239817
+bcfdd6af-698c03e3,car,false_negative,,
+bcfdd6af-698c03e3,car,false_negative,,
+bcfdd6af-698c03e3,car,false_negative,,
+bcfdd6af-698c03e3,car,false_negative,,
+bcfdd6af-698c03e3,car,false_negative,,
+bcfdd6af-698c03e3,car,false_negative,,
+bcfdd6af-698c03e3,car,false_negative,,
+bcfdd6af-698c03e3,car,false_negative,,
+bcfdd6af-698c03e3,car,false_negative,,
+bcfdd6af-698c03e3,car,false_negative,,
+bcfdd6af-698c03e3,person,false_positive,0.3486022055149078,0.0
+bcfdd6af-698c03e3,person,false_negative,,
+bcfdd6af-698c03e3,traffic light,false_negative,,
+bcfdd6af-698c03e3,truck,false_negative,,
+bd1b8b79-16ecdafa,bicycle,true_positive,0.3675163388252258,0.6709767011952515
+bd1b8b79-16ecdafa,car,true_positive,0.8862556219100952,0.9396756772785455
+bd1b8b79-16ecdafa,car,true_positive,0.7107518315315247,0.810410507730151
+bd1b8b79-16ecdafa,car,true_positive,0.7011878490447998,0.7908350252578508
+bd1b8b79-16ecdafa,car,true_positive,0.6087160706520081,0.7685115491954636
+bd1b8b79-16ecdafa,car,true_positive,0.4460464715957641,0.7450977531292735
+bd1b8b79-16ecdafa,car,false_negative,,
+bd1b8b79-16ecdafa,car,false_negative,,
+bd1b8b79-16ecdafa,car,false_negative,,
+bd1b8b79-16ecdafa,car,false_negative,,
+bd1b8b79-16ecdafa,car,false_negative,,
+bd1b8b79-16ecdafa,car,false_negative,,
+bd1b8b79-16ecdafa,car,false_negative,,
+bd1b8b79-16ecdafa,car,false_negative,,
+bd1b8b79-16ecdafa,person,true_positive,0.7929821610450745,0.8805037756987529
+bd1b8b79-16ecdafa,person,true_positive,0.5611834526062012,0.7933005287839168
+bd1b8b79-16ecdafa,person,false_positive,0.3976356089115143,0.0
+bd1b8b79-16ecdafa,person,true_positive,0.2705661058425903,0.5772327967077737
+bd1b8b79-16ecdafa,person,false_negative,,
+bd1b8b79-16ecdafa,person,false_negative,,
+bd1b8b79-16ecdafa,person,false_negative,,
+bd1b8b79-16ecdafa,person,false_negative,,
+bd1b8b79-16ecdafa,traffic light,true_positive,0.5215885639190674,0.6144895957490099
+bd1b8b79-16ecdafa,traffic light,true_positive,0.4138120710849762,0.7834085908784475
+bd1b8b79-16ecdafa,traffic light,false_positive,0.2730112671852112,0.0
+bd1b8b79-16ecdafa,traffic light,false_positive,0.2617337703704834,0.0
+bd1b8b79-16ecdafa,traffic light,false_negative,,
+bd1b8b79-16ecdafa,traffic light,false_negative,,
+bd1b8b79-16ecdafa,traffic light,false_negative,,
+bd1b8b79-16ecdafa,traffic light,false_negative,,
+bd1b8b79-16ecdafa,traffic light,false_negative,,
+bd1b8b79-16ecdafa,traffic light,false_negative,,
+bd1b8b79-16ecdafa,traffic light,false_negative,,
+bd1b8b79-16ecdafa,traffic light,false_negative,,
+bd50478a-4eb79ba3,bicycle,false_negative,,
+bd50478a-4eb79ba3,car,true_positive,0.864235520362854,0.9293102766708083
+bd50478a-4eb79ba3,car,true_positive,0.7688106298446655,0.8456210910393891
+bd50478a-4eb79ba3,car,true_positive,0.3478139638900757,0.5353310641459014
+bd50478a-4eb79ba3,car,false_negative,,
+bd50478a-4eb79ba3,car,false_negative,,
+bd50478a-4eb79ba3,car,false_negative,,
+bd50478a-4eb79ba3,traffic light,true_positive,0.6682377457618713,0.5835152426872813
+bd50478a-4eb79ba3,traffic light,true_positive,0.4790606200695038,0.6314346468194811
+bd50478a-4eb79ba3,traffic light,true_positive,0.3685300648212433,0.6046395731461609
+bd50478a-4eb79ba3,traffic light,false_positive,0.2893928289413452,0.0
+bd50478a-4eb79ba3,traffic light,false_positive,0.2681755721569061,0.0
+bd50478a-4eb79ba3,traffic light,false_negative,,
+bd50478a-4eb79ba3,truck,false_positive,0.5701343417167664,0.0
+bd50478a-4eb79ba3,truck,true_positive,0.443924218416214,0.9352450670627114
+bd50478a-4eb79ba3,truck,false_positive,0.288276195526123,0.0
+bd626633-ad3626a7,car,true_positive,0.7258846163749695,0.6968123563166758
+bd626633-ad3626a7,car,true_positive,0.5514023900032043,0.7371584353747253
+bd626633-ad3626a7,car,false_negative,,
+bd626633-ad3626a7,car,false_negative,,
+bd626633-ad3626a7,car,false_negative,,
+bd626633-ad3626a7,car,false_negative,,
+bd626633-ad3626a7,car,false_negative,,
+bd626633-ad3626a7,car,false_negative,,
+bd626633-ad3626a7,car,false_negative,,
+bd626633-ad3626a7,car,false_negative,,
+bd626633-ad3626a7,car,false_negative,,
+bd626633-ad3626a7,car,false_negative,,
+bd626633-ad3626a7,car,false_negative,,
+bd626633-ad3626a7,car,false_negative,,
+bd626633-ad3626a7,car,false_negative,,
+bd626633-ad3626a7,car,false_negative,,
+bd626633-ad3626a7,car,false_negative,,
+bd626633-ad3626a7,person,true_positive,0.8654799461364746,0.8053092665403242
+bd626633-ad3626a7,person,false_positive,0.474344938993454,0.0
+bd626633-ad3626a7,person,true_positive,0.4288202226161957,0.8869501233595807
+bd626633-ad3626a7,person,true_positive,0.4139292538166046,0.9175135142437163
+bd626633-ad3626a7,person,false_positive,0.3567599952220917,0.0
+bd626633-ad3626a7,traffic light,true_positive,0.3737772405147552,0.6039317106510202
+bd626633-ad3626a7,traffic light,false_negative,,
+bd626633-ad3626a7,traffic light,false_negative,,
+bd626633-ad3626a7,traffic light,false_negative,,
+bd626633-ad3626a7,traffic light,false_negative,,
+bd626633-ad3626a7,traffic light,false_negative,,
+bd626633-ad3626a7,traffic light,false_negative,,
+bd626633-ad3626a7,traffic light,false_negative,,
+bd626633-ad3626a7,traffic light,false_negative,,
+bd626633-ad3626a7,traffic light,false_negative,,
+bd626633-ad3626a7,traffic light,false_negative,,
+bd626633-ad3626a7,traffic light,false_negative,,
+bd626633-ad3626a7,truck,false_negative,,
+bdd0049d-8c592c39,car,true_positive,0.9187801480293274,0.9625802317016319
+bdd0049d-8c592c39,car,true_positive,0.8729056119918823,0.9162061759069515
+bdd0049d-8c592c39,car,true_positive,0.4000736773014068,0.943990655874506
+bdd0049d-8c592c39,car,false_negative,,
+bdd0049d-8c592c39,car,false_negative,,
+bdd0049d-8c592c39,car,false_negative,,
+bdd0049d-8c592c39,car,false_negative,,
+bdd0049d-8c592c39,car,false_negative,,
+bdd0049d-8c592c39,car,false_negative,,
+bdd0049d-8c592c39,person,true_positive,0.7290306687355042,0.788768600548364
+bdd0049d-8c592c39,person,true_positive,0.7145535945892334,0.8677623644630585
+bdd0049d-8c592c39,person,true_positive,0.6330705881118774,0.7392157920031753
+bdd0049d-8c592c39,person,true_positive,0.5682602524757385,0.9368405953326483
+bdd0049d-8c592c39,person,true_positive,0.4738067388534546,0.7111387423883953
+bdd0049d-8c592c39,person,true_positive,0.450863629579544,0.7255542503185329
+bdd0049d-8c592c39,person,true_positive,0.4470801651477813,0.6357513570479534
+bdd0049d-8c592c39,person,false_positive,0.4123311340808868,0.0
+bdd0049d-8c592c39,person,false_positive,0.382880687713623,0.41883281496930697
+bdd0049d-8c592c39,person,false_positive,0.3097731471061706,0.0
+bdd0049d-8c592c39,person,false_positive,0.3055096864700317,0.4881152044178602
+bdd0049d-8c592c39,person,false_negative,,
+bdd0049d-8c592c39,person,false_negative,,
+bdd0049d-8c592c39,person,false_negative,,
+bdd0049d-8c592c39,person,false_negative,,
+bdd0049d-8c592c39,person,false_negative,,
+bdd0049d-8c592c39,person,false_negative,,
+bdd0049d-8c592c39,person,false_negative,,
+bdd0049d-8c592c39,person,false_negative,,
+bdd0049d-8c592c39,person,false_negative,,
+bdd0049d-8c592c39,person,false_negative,,
+bdd0049d-8c592c39,person,false_negative,,
+bdd0049d-8c592c39,person,false_negative,,
+bdd0049d-8c592c39,traffic light,true_positive,0.5636954307556152,0.746436069275645
+bdd0049d-8c592c39,traffic light,false_positive,0.4919891059398651,0.4207961925419595
+bdd0049d-8c592c39,traffic light,false_positive,0.3392966687679291,0.05288684590268239
+bdd0049d-8c592c39,traffic light,false_negative,,
+bdd0049d-8c592c39,traffic light,false_negative,,
+bdd0049d-8c592c39,traffic light,false_negative,,
+bdd0049d-8c592c39,traffic light,false_negative,,
+bdd0049d-8c592c39,traffic light,false_negative,,
+bdd0049d-8c592c39,traffic light,false_negative,,
+bdd0049d-8c592c39,traffic light,false_negative,,
+bdd0049d-8c592c39,traffic light,false_negative,,
+bdd0049d-8c592c39,traffic light,false_negative,,
+bdd0049d-8c592c39,traffic light,false_negative,,
+bdd0049d-8c592c39,traffic light,false_negative,,
+bdd0049d-8c592c39,traffic light,false_negative,,
+bdd0049d-8c592c39,truck,true_positive,0.4761269390583038,0.7071536088888223
+bdd0049d-8c592c39,truck,false_negative,,
+bdf8fcad-f9afb0af,car,true_positive,0.8690778613090515,0.9439411238156343
+bdf8fcad-f9afb0af,car,true_positive,0.7863723635673523,0.859346779638075
+bdf8fcad-f9afb0af,car,true_positive,0.681887149810791,0.931652616448591
+bdf8fcad-f9afb0af,car,true_positive,0.6173708438873291,0.9574413676654501
+bdf8fcad-f9afb0af,car,true_positive,0.5910030007362366,0.9068184502277576
+bdf8fcad-f9afb0af,car,false_positive,0.3976554274559021,0.169405510628153
+bdf8fcad-f9afb0af,car,true_positive,0.336381584405899,0.8535336140699142
+bdf8fcad-f9afb0af,car,true_positive,0.2957516610622406,0.7047719723629903
+bdf8fcad-f9afb0af,car,false_negative,,
+bdf8fcad-f9afb0af,car,false_negative,,
+bdf8fcad-f9afb0af,car,false_negative,,
+bdf8fcad-f9afb0af,car,false_negative,,
+bdf8fcad-f9afb0af,car,false_negative,,
+bdf8fcad-f9afb0af,car,false_negative,,
+bdf8fcad-f9afb0af,car,false_negative,,
+bdf8fcad-f9afb0af,person,false_positive,0.3342248499393463,0.16607822137439474
+bdf8fcad-f9afb0af,person,false_negative,,
+bdf8fcad-f9afb0af,person,false_negative,,
+bdf8fcad-f9afb0af,person,false_negative,,
+bdf8fcad-f9afb0af,person,false_negative,,
+bdf8fcad-f9afb0af,person,false_negative,,
+bdf8fcad-f9afb0af,person,false_negative,,
+bdf8fcad-f9afb0af,person,false_negative,,
+bdf8fcad-f9afb0af,person,false_negative,,
+bdf8fcad-f9afb0af,traffic light,false_negative,,
+bdf8fcad-f9afb0af,traffic light,false_negative,,
+bdf8fcad-f9afb0af,traffic light,false_negative,,
+bdf8fcad-f9afb0af,traffic light,false_negative,,
+bdfd3a09-7a86654b,car,true_positive,0.2822009623050689,0.5325280908570451
+bdfd3a09-7a86654b,car,false_negative,,
+bdfd3a09-7a86654b,car,false_negative,,
+bdfd3a09-7a86654b,car,false_negative,,
+be377d8f-7c22e445,car,true_positive,0.8934057950973511,0.9498279344235441
+be377d8f-7c22e445,car,true_positive,0.7468678951263428,0.9568869171038326
+be377d8f-7c22e445,car,true_positive,0.6858371496200562,0.8616295199115275
+be377d8f-7c22e445,car,true_positive,0.6245649456977844,0.8194971028698534
+be377d8f-7c22e445,car,true_positive,0.5853145122528076,0.8570917116886516
+be377d8f-7c22e445,car,true_positive,0.4007609486579895,0.6632057781884064
+be377d8f-7c22e445,car,false_negative,,
+be377d8f-7c22e445,car,false_negative,,
+be377d8f-7c22e445,car,false_negative,,
+be377d8f-7c22e445,traffic light,false_negative,,
+be8bceff-efda56f8,car,true_positive,0.6121469140052795,0.8297554838752522
+be8bceff-efda56f8,car,true_positive,0.3559759855270386,0.7614301943297649
+be8bceff-efda56f8,car,false_positive,0.2547756135463714,0.46805795200013034
+be8bceff-efda56f8,car,false_negative,,
+be8bceff-efda56f8,car,false_negative,,
+be8bceff-efda56f8,car,false_negative,,
+be8bceff-efda56f8,car,false_negative,,
+be8bceff-efda56f8,car,false_negative,,
+be8bceff-efda56f8,truck,false_negative,,
+beb53c44-f3619124,car,true_positive,0.3641287386417389,0.7419436881136486
+beb53c44-f3619124,car,false_negative,,
+beb53c44-f3619124,car,false_negative,,
+beb53c44-f3619124,car,false_negative,,
+beb53c44-f3619124,car,false_negative,,
+beb53c44-f3619124,car,false_negative,,
+beb53c44-f3619124,traffic light,false_negative,,
+beb53c44-f3619124,traffic light,false_negative,,
+beb53c44-f3619124,traffic light,false_negative,,
+beb53c44-f3619124,traffic light,false_negative,,
+beb53c44-f3619124,traffic light,false_negative,,
+beb53c44-f3619124,traffic light,false_negative,,
+beb53c44-f3619124,traffic light,false_negative,,
+bed3db3f-f0ce3c29,bicycle,false_negative,,
+bed3db3f-f0ce3c29,car,true_positive,0.5518336892127991,0.7352963485822516
+bed3db3f-f0ce3c29,car,true_positive,0.3159451484680176,0.6253647719976108
+bed3db3f-f0ce3c29,car,false_positive,0.3129406273365021,0.3508796235066531
+bed3db3f-f0ce3c29,car,true_positive,0.2507831156253814,0.8396660888725395
+bed3db3f-f0ce3c29,car,false_negative,,
+bed3db3f-f0ce3c29,car,false_negative,,
+bed3db3f-f0ce3c29,car,false_negative,,
+bed3db3f-f0ce3c29,car,false_negative,,
+bed3db3f-f0ce3c29,car,false_negative,,
+bed3db3f-f0ce3c29,car,false_negative,,
+bed3db3f-f0ce3c29,car,false_negative,,
+bed3db3f-f0ce3c29,car,false_negative,,
+bed3db3f-f0ce3c29,traffic light,false_negative,,
+bed3db3f-f0ce3c29,traffic light,false_negative,,
+bed3db3f-f0ce3c29,traffic light,false_negative,,
+bed3db3f-f0ce3c29,traffic light,false_negative,,
+bedd1376-090caeff,car,false_negative,,
+bedd1376-090caeff,car,false_negative,,
+bedd1376-090caeff,car,false_negative,,
+bedd1376-090caeff,car,false_negative,,
+bf293835-27fe9270,car,true_positive,0.92857027053833,0.9803298373233058
+bf293835-27fe9270,car,true_positive,0.900155246257782,0.9394524086740583
+bf293835-27fe9270,car,true_positive,0.7030147910118103,0.8270748150158007
+bf293835-27fe9270,car,true_positive,0.5933265686035156,0.7340828478018957
+bf293835-27fe9270,car,true_positive,0.5807703733444214,0.9346719537902183
+bf293835-27fe9270,car,true_positive,0.4580682814121246,0.8124942841493752
+bf293835-27fe9270,car,false_positive,0.4380599558353424,0.4706785590051789
+bf293835-27fe9270,car,false_negative,,
+bf293835-27fe9270,car,false_negative,,
+bf293835-27fe9270,car,false_negative,,
+bf293835-27fe9270,car,false_negative,,
+bf293835-27fe9270,car,false_negative,,
+bf293835-27fe9270,car,false_negative,,
+bf293835-27fe9270,car,false_negative,,
+bf293835-27fe9270,car,false_negative,,
+bf293835-27fe9270,traffic light,false_positive,0.7480615973472595,0.49509969337115617
+bf293835-27fe9270,traffic light,true_positive,0.6479321718215942,0.6459524143600814
+bf293835-27fe9270,traffic light,false_positive,0.4893897473812103,0.4531408799740907
+bf293835-27fe9270,traffic light,true_positive,0.4379166066646576,0.5412131175854524
+bf293835-27fe9270,traffic light,false_positive,0.2836176455020904,0.0
+bf293835-27fe9270,traffic light,false_positive,0.2786385715007782,0.0
+bf293835-27fe9270,traffic light,false_negative,,
+bf293835-27fe9270,traffic light,false_negative,,
+bf293835-27fe9270,traffic light,false_negative,,
+bf293835-27fe9270,traffic light,false_negative,,
+bf293835-27fe9270,traffic light,false_negative,,
+bf293835-27fe9270,traffic light,false_negative,,
+bf2c174a-547a550a,bicycle,false_negative,,
+bf2c174a-547a550a,car,true_positive,0.8943445086479187,0.9442926670516126
+bf2c174a-547a550a,car,true_positive,0.86066734790802,0.8945696786396056
+bf2c174a-547a550a,car,true_positive,0.8278109431266785,0.9520852326464946
+bf2c174a-547a550a,car,true_positive,0.7383403778076172,0.884418791048919
+bf2c174a-547a550a,car,true_positive,0.7037306427955627,0.790114702243866
+bf2c174a-547a550a,car,true_positive,0.6407569050788879,0.868797828347147
+bf2c174a-547a550a,car,true_positive,0.6009325981140137,0.8438463318975271
+bf2c174a-547a550a,car,false_positive,0.4985349178314209,0.4181992170410841
+bf2c174a-547a550a,car,false_positive,0.4001384973526001,0.48992243473178126
+bf2c174a-547a550a,car,false_positive,0.296123743057251,0.31562148042226396
+bf2c174a-547a550a,car,false_positive,0.2896058261394501,0.0
+bf2c174a-547a550a,car,false_negative,,
+bf2c174a-547a550a,car,false_negative,,
+bf2c174a-547a550a,car,false_negative,,
+bf2c174a-547a550a,car,false_negative,,
+bf2c174a-547a550a,car,false_negative,,
+bf2c174a-547a550a,car,false_negative,,
+bf2c174a-547a550a,car,false_negative,,
+bf2c174a-547a550a,car,false_negative,,
+bf2c174a-547a550a,car,false_negative,,
+bf2c174a-547a550a,person,false_positive,0.4406208395957947,0.0
+bf2c174a-547a550a,traffic light,false_negative,,
+bf2c174a-547a550a,traffic light,false_negative,,
+bfb4dfcd-2f987f2b,car,true_positive,0.8624569177627563,0.9277927323896514
+bfb4dfcd-2f987f2b,car,true_positive,0.7964345812797546,0.8840412878858671
+bfb4dfcd-2f987f2b,car,true_positive,0.7091138958930969,0.8462500039303938
+bfb4dfcd-2f987f2b,car,true_positive,0.625544011592865,0.8997781466573616
+bfb4dfcd-2f987f2b,car,true_positive,0.5672920942306519,0.9175803682166289
+bfb4dfcd-2f987f2b,car,true_positive,0.3338159918785095,0.8589695219795737
+bfb4dfcd-2f987f2b,car,true_positive,0.3247295916080475,0.5644804355262694
+bfb4dfcd-2f987f2b,car,false_positive,0.2932758629322052,0.08004689677999098
+bfb4dfcd-2f987f2b,car,false_positive,0.2549044787883758,0.16004320936911906
+bfb4dfcd-2f987f2b,car,false_negative,,
+bfb4dfcd-2f987f2b,car,false_negative,,
+bfb4dfcd-2f987f2b,car,false_negative,,
+bfb4dfcd-2f987f2b,car,false_negative,,
+bfb4dfcd-2f987f2b,car,false_negative,,
+bfb4dfcd-2f987f2b,truck,true_positive,0.908327043056488,0.924232057060535
+bfb4dfcd-2f987f2b,truck,false_positive,0.6886892914772034,0.0
+bfb4dfcd-2f987f2b,truck,false_negative,,
+bfc5dbe7-792c876f,car,true_positive,0.9251529574394226,0.9300709660651104
+bfc5dbe7-792c876f,car,true_positive,0.920608639717102,0.9419885755343098
+bfc5dbe7-792c876f,car,true_positive,0.7985643148422241,0.8017004354186987
+bfc5dbe7-792c876f,car,false_positive,0.257253348827362,0.0
+bfc5dbe7-792c876f,car,false_negative,,
+bfc5dbe7-792c876f,car,false_negative,,
+bfc5dbe7-792c876f,traffic light,false_positive,0.3336844444274902,0.39808111038146354
+bfc5dbe7-792c876f,traffic light,false_negative,,
+bfc5dbe7-792c876f,traffic light,false_negative,,
+bfc5dbe7-792c876f,traffic light,false_negative,,
+bfc5dbe7-792c876f,traffic light,false_negative,,
+bfc5dbe7-792c876f,traffic light,false_negative,,
+bfc5dbe7-792c876f,traffic light,false_negative,,
+bfc5dbe7-792c876f,traffic light,false_negative,,
+bfc5dbe7-792c876f,truck,false_negative,,
+bfe587eb-6335f4b3,car,true_positive,0.7969734072685242,0.8537846742002142
+bfe587eb-6335f4b3,car,false_negative,,
+bfe587eb-6335f4b3,car,false_negative,,
+bfe587eb-6335f4b3,person,false_negative,,
+bfe587eb-9394a16a,car,true_positive,0.8977031707763672,0.9697601232287679
+bfe587eb-9394a16a,car,true_positive,0.4389345943927765,0.5704832165177192
+bfe587eb-9394a16a,car,true_positive,0.2875480949878692,0.7145769991075982
+bfe587eb-9394a16a,car,false_positive,0.2664529681205749,0.0
+bfe587eb-9394a16a,car,false_negative,,
+bfe587eb-9394a16a,car,false_negative,,
+bfe587eb-9394a16a,car,false_negative,,
+c0035eda-6e1b34d6,car,true_positive,0.6715742349624634,0.8911864315864522
+c0035eda-6e1b34d6,car,true_positive,0.5394554138183594,0.8337566430499895
+c0035eda-6e1b34d6,car,true_positive,0.313669741153717,0.7895845830535403
+c0035eda-6e1b34d6,car,true_positive,0.2823770642280578,0.7031150662366662
+c0035eda-6e1b34d6,car,true_positive,0.2669017910957336,0.7890616691696924
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,car,false_negative,,
+c0035eda-6e1b34d6,truck,false_positive,0.2693101465702057,0.0
+c0035eda-6e1b34d6,truck,false_negative,,
+c07ceafc-344c73cd,car,true_positive,0.7805431485176086,0.9656701202535445
+c07ceafc-344c73cd,car,true_positive,0.7568985819816589,0.9211903852452812
+c07ceafc-344c73cd,car,true_positive,0.5158603191375732,0.9691147969930729
+c07ceafc-344c73cd,car,true_positive,0.3903396725654602,0.9565104200480429
+c07ceafc-344c73cd,car,false_positive,0.3066526055335998,0.0
+c07ceafc-344c73cd,car,true_positive,0.2937274873256683,0.6695670116068105
+c07ceafc-344c73cd,car,false_negative,,
+c07ceafc-344c73cd,car,false_negative,,
+c07ceafc-344c73cd,car,false_negative,,
+c07ceafc-344c73cd,car,false_negative,,
+c07ceafc-344c73cd,car,false_negative,,
+c07ceafc-344c73cd,car,false_negative,,
+c07ceafc-344c73cd,truck,false_positive,0.4963948428630829,0.0
+c07ceafc-344c73cd,truck,false_positive,0.3506102859973907,0.0
+c09f3c10-25c675f4,car,true_positive,0.2558715343475342,0.7309812241380422
+c09f3c10-25c675f4,car,false_negative,,
+c09f3c10-25c675f4,car,false_negative,,
+c0be0e03-063c7cf7,car,true_positive,0.8490592837333679,0.9590703247289555
+c0be0e03-063c7cf7,car,false_negative,,
+c0c23a94-d914f7ec,car,true_positive,0.7121317982673645,0.9386402014209966
+c0c23a94-d914f7ec,car,true_positive,0.6608926653862,0.852535712812319
+c0c23a94-d914f7ec,car,true_positive,0.5778827667236328,0.8038309867691834
+c0c23a94-d914f7ec,car,true_positive,0.52817302942276,0.7560964593442792
+c0c23a94-d914f7ec,car,false_positive,0.2846854925155639,0.47153725301998894
+c0c23a94-d914f7ec,car,false_positive,0.2733528912067413,0.0
+c0c23a94-d914f7ec,car,false_negative,,
+c0c23a94-d914f7ec,car,false_negative,,
+c0c23a94-d914f7ec,car,false_negative,,
+c0c23a94-d914f7ec,car,false_negative,,
+c0c23a94-d914f7ec,car,false_negative,,
+c0c23a94-d914f7ec,car,false_negative,,
+c0c23a94-d914f7ec,car,false_negative,,
+c0c23a94-d914f7ec,car,false_negative,,
+c0c23a94-d914f7ec,car,false_negative,,
+c0c23a94-d914f7ec,car,false_negative,,
+c0c9ec9a-ce2ae421,car,false_positive,0.5083323121070862,0.0
+c0c9ec9a-ce2ae421,car,true_positive,0.3816164433956146,0.8103157779359055
+c0c9ec9a-ce2ae421,car,false_negative,,
+c0c9ec9a-ce2ae421,car,false_negative,,
+c0c9ec9a-ce2ae421,car,false_negative,,
+c0c9ec9a-ce2ae421,car,false_negative,,
+c0c9ec9a-ce2ae421,car,false_negative,,
+c0c9ec9a-ce2ae421,car,false_negative,,
+c0c9ec9a-ce2ae421,traffic light,false_negative,,
+c0dc9cd3-ff30805f,bus,false_negative,,
+c0dc9cd3-ff30805f,car,true_positive,0.884375274181366,0.9497589349620764
+c0dc9cd3-ff30805f,car,true_positive,0.853151261806488,0.9613492063072707
+c0dc9cd3-ff30805f,car,true_positive,0.8482071161270142,0.8670174782339775
+c0dc9cd3-ff30805f,car,true_positive,0.3418661952018738,0.5728214931496814
+c0dc9cd3-ff30805f,car,false_negative,,
+c0dc9cd3-ff30805f,car,false_negative,,
+c0dc9cd3-ff30805f,car,false_negative,,
+c0dc9cd3-ff30805f,person,true_positive,0.7096040844917297,0.7950371725586208
+c0dc9cd3-ff30805f,traffic light,true_positive,0.2601127028465271,0.5777067840647806
+c0dc9cd3-ff30805f,traffic light,false_negative,,
+c0dc9cd3-ff30805f,traffic light,false_negative,,
+c0dc9cd3-ff30805f,traffic light,false_negative,,
+c0dc9cd3-ff30805f,truck,true_positive,0.9206078052520752,0.9379560418376751
+c0dc9cd3-ff30805f,truck,false_negative,,
+c0dc9cd3-ff30805f,truck,false_negative,,
+c1059f09-10ccdbd4,bus,false_positive,0.3404138088226318,0.0
+c1059f09-10ccdbd4,car,true_positive,0.452062040567398,0.7576459925840817
+c1059f09-10ccdbd4,car,true_positive,0.3960204422473907,0.6428950034277984
+c1059f09-10ccdbd4,car,false_negative,,
+c1059f09-10ccdbd4,car,false_negative,,
+c1059f09-10ccdbd4,car,false_negative,,
+c1059f09-10ccdbd4,traffic light,false_negative,,
+c1059f09-10ccdbd4,truck,false_negative,,
+c1059f09-10ccdbd4,truck,false_negative,,
+c12ea027-1f29fc11,car,true_positive,0.8665084838867188,0.9514014511641826
+c12ea027-1f29fc11,car,true_positive,0.7512779235839844,0.9447630853017701
+c12ea027-1f29fc11,car,true_positive,0.7127856612205505,0.8480777317980273
+c12ea027-1f29fc11,car,true_positive,0.6829025149345398,0.8310265219291786
+c12ea027-1f29fc11,car,true_positive,0.6268157958984375,0.8376631042071202
+c12ea027-1f29fc11,car,true_positive,0.5428012609481812,0.7262366617468813
+c12ea027-1f29fc11,car,false_positive,0.4783434569835663,0.43380476599706036
+c12ea027-1f29fc11,car,true_positive,0.4547386765480041,0.5583094035992023
+c12ea027-1f29fc11,car,true_positive,0.4119566082954407,0.6461931164420213
+c12ea027-1f29fc11,car,true_positive,0.405406653881073,0.7420339496630368
+c12ea027-1f29fc11,car,true_positive,0.4036740660667419,0.8125644958624503
+c12ea027-1f29fc11,car,true_positive,0.4028808176517486,0.5781219174958224
+c12ea027-1f29fc11,car,true_positive,0.3795449435710907,0.6793497090674494
+c12ea027-1f29fc11,car,true_positive,0.3792562782764435,0.5569967909077898
+c12ea027-1f29fc11,car,false_positive,0.3697244822978973,0.0
+c12ea027-1f29fc11,car,false_positive,0.3036504983901977,0.0
+c12ea027-1f29fc11,car,true_positive,0.3012313544750213,0.514132390403792
+c12ea027-1f29fc11,car,true_positive,0.2980252802371979,0.7964615059153896
+c12ea027-1f29fc11,car,false_positive,0.283414751291275,0.0
+c12ea027-1f29fc11,car,false_positive,0.2743045389652252,0.11856365730812017
+c12ea027-1f29fc11,car,false_positive,0.2623402178287506,0.0
+c12ea027-1f29fc11,car,false_positive,0.2596880197525024,0.4089547840861842
+c12ea027-1f29fc11,car,false_positive,0.2594449520111084,0.01638623062509029
+c12ea027-1f29fc11,car,false_positive,0.2593198716640472,0.0
+c12ea027-1f29fc11,car,false_positive,0.250674158334732,0.15485631029975463
+c12ea027-1f29fc11,car,false_negative,,
+c12ea027-1f29fc11,car,false_negative,,
+c12ea027-1f29fc11,car,false_negative,,
+c12ea027-1f29fc11,car,false_negative,,
+c12ea027-1f29fc11,car,false_negative,,
+c12ea027-1f29fc11,car,false_negative,,
+c12ea027-1f29fc11,car,false_negative,,
+c12ea027-1f29fc11,car,false_negative,,
+c12ea027-1f29fc11,car,false_negative,,
+c12ea027-1f29fc11,traffic light,false_negative,,
+c12ea027-1f29fc11,traffic light,false_negative,,
+c1362f73-3bafc956,car,true_positive,0.875320553779602,0.937422178454217
+c1362f73-3bafc956,car,false_negative,,
+c1362f73-3bafc956,car,false_negative,,
+c1362f73-3bafc956,car,false_negative,,
+c1362f73-3bafc956,traffic light,false_negative,,
+c1362f73-3bafc956,traffic light,false_negative,,
+c1362f73-3bafc956,traffic light,false_negative,,
+c1362f73-3bafc956,traffic light,false_negative,,
+c1362f73-3bafc956,traffic light,false_negative,,
+c1362f73-3bafc956,traffic light,false_negative,,
+c1362f73-3bafc956,traffic light,false_negative,,
+c1362f73-3bafc956,traffic light,false_negative,,
+c1557ff7-0103f652,car,true_positive,0.9063389897346495,0.9292809144728216
+c1557ff7-0103f652,car,true_positive,0.800511360168457,0.7899001335255569
+c1557ff7-0103f652,car,true_positive,0.6195996999740601,0.9285954829970184
+c1557ff7-0103f652,car,true_positive,0.583587110042572,0.9543278659224675
+c1557ff7-0103f652,car,false_positive,0.4247349500656128,0.4150117037614992
+c1557ff7-0103f652,car,false_positive,0.4208101630210876,0.0
+c1557ff7-0103f652,car,false_positive,0.3535431325435638,0.3261083243139594
+c1557ff7-0103f652,car,true_positive,0.2682110667228699,0.863624685978982
+c1557ff7-0103f652,car,false_negative,,
+c1557ff7-0103f652,car,false_negative,,
+c1557ff7-0103f652,car,false_negative,,
+c1557ff7-0103f652,car,false_negative,,
+c1557ff7-0103f652,car,false_negative,,
+c1557ff7-0103f652,car,false_negative,,
+c1557ff7-0103f652,car,false_negative,,
+c1557ff7-0103f652,car,false_negative,,
+c1557ff7-0103f652,car,false_negative,,
+c1557ff7-0103f652,car,false_negative,,
+c1557ff7-0103f652,car,false_negative,,
+c1557ff7-0103f652,car,false_negative,,
+c1557ff7-0103f652,car,false_negative,,
+c1557ff7-0103f652,car,false_negative,,
+c1557ff7-0103f652,car,false_negative,,
+c1557ff7-0103f652,car,false_negative,,
+c1557ff7-0103f652,car,false_negative,,
+c1557ff7-0103f652,car,false_negative,,
+c1557ff7-0103f652,traffic light,false_negative,,
+c1557ff7-0103f652,traffic light,false_negative,,
+c1557ff7-0103f652,traffic light,false_negative,,
+c1557ff7-0103f652,traffic light,false_negative,,
+c1557ff7-0103f652,traffic light,false_negative,,
+c1557ff7-0103f652,traffic light,false_negative,,
+c1557ff7-0103f652,traffic light,false_negative,,
+c1557ff7-0103f652,traffic light,false_negative,,
+c1557ff7-0103f652,traffic light,false_negative,,
+c1557ff7-0103f652,traffic light,false_negative,,
+c1557ff7-0103f652,traffic light,false_negative,,
+c1557ff7-0103f652,traffic light,false_negative,,
+c1557ff7-0103f652,traffic light,false_negative,,
+c1557ff7-0103f652,traffic light,false_negative,,
+c159a842-7a45f3d9,car,false_positive,0.4713070690631866,0.1502232578535837
+c159a842-7a45f3d9,car,false_negative,,
+c159a842-7a45f3d9,car,false_negative,,
+c159a842-7a45f3d9,car,false_negative,,
+c159a842-7a45f3d9,car,false_negative,,
+c159a842-7a45f3d9,car,false_negative,,
+c159a842-7a45f3d9,car,false_negative,,
+c159a842-7a45f3d9,car,false_negative,,
+c159a842-7a45f3d9,truck,false_negative,,
+c159a842-7a45f3d9,truck,false_negative,,
+c159a842-7a45f3d9,truck,false_negative,,
+c15c29a5-6881956e,bus,false_positive,0.524621307849884,0.0
+c15c29a5-6881956e,bus,false_negative,,
+c15c29a5-6881956e,car,true_positive,0.8567376732826233,0.8415636914260366
+c15c29a5-6881956e,car,false_negative,,
+c15c29a5-6881956e,car,false_negative,,
+c15c29a5-6881956e,car,false_negative,,
+c15c29a5-6881956e,car,false_negative,,
+c15c29a5-6881956e,car,false_negative,,
+c15c29a5-6881956e,person,true_positive,0.4997614622116089,0.7676693652490385
+c15c29a5-6881956e,person,false_negative,,
+c15c29a5-6881956e,person,false_negative,,
+c15c29a5-6881956e,traffic light,false_negative,,
+c15c29a5-6881956e,traffic light,false_negative,,
+c15c29a5-6881956e,traffic light,false_negative,,
+c15c29a5-6881956e,truck,true_positive,0.8242375254631042,0.9354006664574319
+c15c29a5-6881956e,truck,false_positive,0.5064795613288879,0.41353796214298255
+c15c29a5-6881956e,truck,false_negative,,
+c15c29a5-6881956e,truck,false_negative,,
+c15c29a5-b3da941e,bus,false_positive,0.5015554428100586,0.0
+c15c29a5-b3da941e,car,true_positive,0.9258649945259094,0.933767289997732
+c15c29a5-b3da941e,car,true_positive,0.8813652396202087,0.9099773087553762
+c15c29a5-b3da941e,car,true_positive,0.7538437843322754,0.8811214074071452
+c15c29a5-b3da941e,car,true_positive,0.6915289163589478,0.8197240951475695
+c15c29a5-b3da941e,car,true_positive,0.6182689666748047,0.7376887509520693
+c15c29a5-b3da941e,car,true_positive,0.4953983426094055,0.9290126914602922
+c15c29a5-b3da941e,car,true_positive,0.4326541125774383,0.516016619219484
+c15c29a5-b3da941e,car,true_positive,0.3326152563095093,0.7029756851604901
+c15c29a5-b3da941e,car,false_positive,0.2861113250255584,0.4888606618266942
+c15c29a5-b3da941e,car,true_positive,0.2672692835330963,0.8019017302818892
+c15c29a5-b3da941e,car,false_negative,,
+c15c29a5-b3da941e,car,false_negative,,
+c15c29a5-b3da941e,car,false_negative,,
+c15c29a5-b3da941e,car,false_negative,,
+c15c29a5-b3da941e,person,false_negative,,
+c15c29a5-b3da941e,truck,false_positive,0.6050397753715515,0.0
+c15c29a5-b3da941e,truck,true_positive,0.590839684009552,0.9536402577667304
+c15c29a5-b3da941e,truck,false_positive,0.4565688073635101,0.0
+c174a2be-b32a8285,car,true_positive,0.7373494505882263,0.8833017530436303
+c174a2be-b32a8285,car,true_positive,0.713283360004425,0.8618249281566002
+c174a2be-b32a8285,car,true_positive,0.6823442578315735,0.8870394513935018
+c174a2be-b32a8285,car,false_positive,0.3282135128974914,0.13986269112119404
+c174a2be-b32a8285,car,true_positive,0.2630561888217926,0.5317681047227921
+c174a2be-b32a8285,car,false_negative,,
+c174a2be-b32a8285,car,false_negative,,
+c174a2be-b32a8285,car,false_negative,,
+c174a2be-b32a8285,car,false_negative,,
+c174a2be-b32a8285,car,false_negative,,
+c174a2be-b32a8285,car,false_negative,,
+c174a2be-b32a8285,car,false_negative,,
+c174a2be-b32a8285,car,false_negative,,
+c174a2be-b32a8285,car,false_negative,,
+c174a2be-b32a8285,traffic light,false_negative,,
+c18b5a00-f7a987d8,car,true_positive,0.8567137122154236,0.9085188243029745
+c18b5a00-f7a987d8,car,true_positive,0.8312195539474487,0.9481515352511016
+c18b5a00-f7a987d8,car,true_positive,0.8135902881622314,0.8756571568050191
+c18b5a00-f7a987d8,car,true_positive,0.808759868144989,0.932200987216988
+c18b5a00-f7a987d8,car,true_positive,0.7925388813018799,0.8818379783655145
+c18b5a00-f7a987d8,car,true_positive,0.6805996298789978,0.8416893600273075
+c18b5a00-f7a987d8,car,true_positive,0.6713016033172607,0.8307016056154003
+c18b5a00-f7a987d8,car,true_positive,0.6267480850219727,0.792014249939054
+c18b5a00-f7a987d8,car,true_positive,0.5691967606544495,0.8407957064900126
+c18b5a00-f7a987d8,car,false_positive,0.4705467522144317,0.0
+c18b5a00-f7a987d8,car,true_positive,0.4409658908843994,0.5925990356232718
+c18b5a00-f7a987d8,car,false_positive,0.4054693877696991,0.48066343803814426
+c18b5a00-f7a987d8,car,true_positive,0.3488131761550903,0.6733261424982898
+c18b5a00-f7a987d8,car,false_positive,0.3442580103874206,0.22306839701930176
+c18b5a00-f7a987d8,car,true_positive,0.3408100306987762,0.5604971754082525
+c18b5a00-f7a987d8,car,true_positive,0.2895219326019287,0.6705346250511333
+c18b5a00-f7a987d8,car,false_negative,,
+c18b5a00-f7a987d8,car,false_negative,,
+c18b5a00-f7a987d8,car,false_negative,,
+c18b5a00-f7a987d8,traffic light,false_negative,,
+c1ed2bc1-883eb236,car,true_positive,0.9209125638008118,0.9778421057581778
+c1ed2bc1-883eb236,car,true_positive,0.7400779724121094,0.8525020358340322
+c1ed2bc1-883eb236,car,false_negative,,
+c1ed2bc1-883eb236,car,false_negative,,
+c1ed2bc1-883eb236,car,false_negative,,
+c1ed2bc1-883eb236,person,true_positive,0.3087663352489471,0.5240960956999431
+c1ed2bc1-883eb236,person,false_positive,0.2812431752681732,0.36534962405731436
+c1ed2bc1-883eb236,person,false_negative,,
+c1ed2bc1-883eb236,person,false_negative,,
+c1ed2bc1-883eb236,person,false_negative,,
+c1ed2bc1-883eb236,person,false_negative,,
+c1ed2bc1-883eb236,person,false_negative,,
+c1ed2bc1-883eb236,person,false_negative,,
+c1ed2bc1-883eb236,person,false_negative,,
+c1ed2bc1-883eb236,person,false_negative,,
+c1ed2bc1-883eb236,person,false_negative,,
+c1ed2bc1-883eb236,person,false_negative,,
+c1ed2bc1-883eb236,person,false_negative,,
+c1ed2bc1-883eb236,person,false_negative,,
+c1ed2bc1-883eb236,person,false_negative,,
+c1ed2bc1-883eb236,person,false_negative,,
+c1ed2bc1-883eb236,person,false_negative,,
+c1ed2bc1-883eb236,person,false_negative,,
+c1ed2bc1-883eb236,person,false_negative,,
+c1ed2bc1-883eb236,person,false_negative,,
+c1ed2bc1-883eb236,traffic light,false_positive,0.298044890165329,0.17035359912395456
+c1ed2bc1-883eb236,traffic light,false_negative,,
+c1ed2bc1-883eb236,traffic light,false_negative,,
+c1ed2bc1-883eb236,traffic light,false_negative,,
+c1ed2bc1-883eb236,traffic light,false_negative,,
+c1ed2bc1-883eb236,traffic light,false_negative,,
+c1ed2bc1-883eb236,truck,false_negative,,
+c1ed2bc1-883eb236,truck,false_negative,,
+c1f9f357-ab0da339,bus,false_negative,,
+c1f9f357-ab0da339,car,true_positive,0.855339765548706,0.952674757604494
+c1f9f357-ab0da339,car,true_positive,0.8409938812255859,0.9448927904578018
+c1f9f357-ab0da339,car,true_positive,0.7609550356864929,0.8786788896212258
+c1f9f357-ab0da339,car,false_positive,0.6934206485748291,0.0
+c1f9f357-ab0da339,car,false_negative,,
+c1f9f357-ab0da339,car,false_negative,,
+c1f9f357-ab0da339,car,false_negative,,
+c1f9f357-ab0da339,car,false_negative,,
+c1f9f357-ab0da339,car,false_negative,,
+c1f9f357-ab0da339,car,false_negative,,
+c1f9f357-ab0da339,car,false_negative,,
+c1f9f357-ab0da339,traffic light,false_negative,,
+c1fbed4d-18be096c,car,true_positive,0.9266270995140076,0.9092955823984791
+c1fbed4d-18be096c,car,true_positive,0.7972357869148254,0.9517918035344939
+c1fbed4d-18be096c,car,true_positive,0.5233649611473083,0.6238493209954077
+c1fbed4d-18be096c,car,false_positive,0.2626855373382568,0.0
+c1fbed4d-18be096c,car,false_negative,,
+c20ae70f-0e43133b,car,true_positive,0.6292750239372253,0.9288412739127571
+c2f06deb-e3f1630a,car,true_positive,0.8662617206573486,0.9080251621466503
+c2f06deb-e3f1630a,car,true_positive,0.8537313342094421,0.9730599924478368
+c2f06deb-e3f1630a,car,true_positive,0.765597403049469,0.6420805421617543
+c2f06deb-e3f1630a,car,true_positive,0.7310267686843872,0.7941222669400503
+c2f06deb-e3f1630a,car,true_positive,0.6193186044692993,0.5268925644852211
+c2f06deb-e3f1630a,car,true_positive,0.6152010560035706,0.8238791661767894
+c2f06deb-e3f1630a,car,true_positive,0.594209611415863,0.9221403879657081
+c2f06deb-e3f1630a,car,true_positive,0.5892589688301086,0.8548575308045506
+c2f06deb-e3f1630a,car,true_positive,0.3075345754623413,0.543744915065127
+c2f06deb-e3f1630a,car,false_positive,0.2680891752243042,0.0
+c2f06deb-e3f1630a,car,false_negative,,
+c2f06deb-e3f1630a,car,false_negative,,
+c2f06deb-e3f1630a,car,false_negative,,
+c2f06deb-e3f1630a,car,false_negative,,
+c2f06deb-e3f1630a,car,false_negative,,
+c2f06deb-e3f1630a,truck,false_positive,0.4409502744674682,0.0
+c308561a-7b825f0b,car,true_positive,0.8128151893615723,0.8059976873594734
+c308561a-7b825f0b,car,true_positive,0.7332154512405396,0.9346767638968572
+c308561a-7b825f0b,car,true_positive,0.3664295971393585,0.8488939711704889
+c308561a-7b825f0b,car,false_negative,,
+c308561a-7b825f0b,car,false_negative,,
+c308561a-7b825f0b,car,false_negative,,
+c308561a-7b825f0b,car,false_negative,,
+c308561a-7b825f0b,car,false_negative,,
+c308561a-7b825f0b,car,false_negative,,
+c308561a-7b825f0b,car,false_negative,,
+c308561a-7b825f0b,car,false_negative,,
+c308561a-7b825f0b,person,true_positive,0.8753484487533569,0.9176435888011928
+c308561a-7b825f0b,person,false_positive,0.3181372284889221,0.0
+c308561a-7b825f0b,person,false_negative,,
+c308561a-7b825f0b,person,false_negative,,
+c308561a-7b825f0b,traffic light,true_positive,0.918143391609192,0.7334265997912129
+c308561a-7b825f0b,traffic light,false_positive,0.3892970979213714,0.47409182563496444
+c308561a-7b825f0b,traffic light,false_negative,,
+c308561a-7b825f0b,traffic light,false_negative,,
+c308561a-7b825f0b,traffic light,false_negative,,
+c308561a-7b825f0b,traffic light,false_negative,,
+c308561a-7b825f0b,truck,false_positive,0.5430539846420288,0.0
+c30f013a-9e9fe3ce,bus,false_negative,,
+c30f013a-9e9fe3ce,car,true_positive,0.9063965678215028,0.9745015065005213
+c30f013a-9e9fe3ce,car,true_positive,0.8869278430938721,0.9224863329915857
+c30f013a-9e9fe3ce,car,true_positive,0.7303943037986755,0.8619775342798055
+c30f013a-9e9fe3ce,car,true_positive,0.6151740550994873,0.9053300597634723
+c30f013a-9e9fe3ce,car,false_positive,0.5340545177459717,0.4792309074647306
+c30f013a-9e9fe3ce,car,true_positive,0.4847767651081085,0.5371195828004197
+c30f013a-9e9fe3ce,car,false_positive,0.395244300365448,0.0035179154641878973
+c30f013a-9e9fe3ce,car,false_negative,,
+c30f013a-9e9fe3ce,car,false_negative,,
+c30f013a-9e9fe3ce,car,false_negative,,
+c30f013a-9e9fe3ce,car,false_negative,,
+c30f013a-9e9fe3ce,car,false_negative,,
+c30f013a-9e9fe3ce,car,false_negative,,
+c30f013a-9e9fe3ce,car,false_negative,,
+c30f013a-9e9fe3ce,car,false_negative,,
+c30f013a-9e9fe3ce,car,false_negative,,
+c30f013a-9e9fe3ce,car,false_negative,,
+c30f013a-9e9fe3ce,car,false_negative,,
+c30f013a-9e9fe3ce,car,false_negative,,
+c30f013a-9e9fe3ce,car,false_negative,,
+c30f013a-9e9fe3ce,person,true_positive,0.5538018941879272,0.8263054678262667
+c30f013a-9e9fe3ce,person,true_positive,0.4628762006759643,0.6218403053241282
+c30f013a-9e9fe3ce,person,true_positive,0.3759748637676239,0.5466102081790463
+c30f013a-9e9fe3ce,person,false_positive,0.3077245354652405,0.2226379495237978
+c30f013a-9e9fe3ce,person,false_negative,,
+c30f013a-9e9fe3ce,person,false_negative,,
+c30f013a-9e9fe3ce,traffic light,false_negative,,
+c30f013a-9e9fe3ce,traffic light,false_negative,,
+c30f013a-9e9fe3ce,traffic light,false_negative,,
+c315b14e-429b1108,bus,false_negative,,
+c315b14e-429b1108,car,true_positive,0.9117679595947266,0.9730328383283047
+c315b14e-429b1108,car,true_positive,0.8013520240783691,0.9342777519315595
+c315b14e-429b1108,car,true_positive,0.4572547376155853,0.726872404895009
+c315b14e-429b1108,car,true_positive,0.3986794650554657,0.8422752530708011
+c315b14e-429b1108,car,false_negative,,
+c315b14e-429b1108,car,false_negative,,
+c315b14e-429b1108,car,false_negative,,
+c315b14e-429b1108,car,false_negative,,
+c315b14e-429b1108,car,false_negative,,
+c315b14e-429b1108,car,false_negative,,
+c315b14e-429b1108,car,false_negative,,
+c315b14e-429b1108,car,false_negative,,
+c315b14e-429b1108,car,false_negative,,
+c315b14e-429b1108,car,false_negative,,
+c315b14e-429b1108,person,false_negative,,
+c315b14e-429b1108,traffic light,false_negative,,
+c315b14e-429b1108,traffic light,false_negative,,
+c315b14e-429b1108,traffic light,false_negative,,
+c315b14e-429b1108,traffic light,false_negative,,
+c315b14e-429b1108,traffic light,false_negative,,
+c315b14e-429b1108,traffic light,false_negative,,
+c315b14e-429b1108,traffic light,false_negative,,
+c315b14e-429b1108,truck,false_negative,,
+c31aa396-beb4f81b,bus,true_positive,0.86960768699646,0.9568132504481658
+c31aa396-beb4f81b,person,true_positive,0.8362250328063965,0.9105904176661379
+c31aa396-beb4f81b,person,true_positive,0.8136022090911865,0.7253075485834364
+c31aa396-beb4f81b,person,true_positive,0.6774316430091858,0.9047840310107423
+c31aa396-beb4f81b,person,true_positive,0.5800285339355469,0.5822709573422982
+c31aa396-beb4f81b,person,true_positive,0.4829775989055633,0.7465028592452291
+c31aa396-beb4f81b,person,true_positive,0.4742867946624756,0.7988386055023342
+c31aa396-beb4f81b,person,true_positive,0.3917318284511566,0.6905147410253067
+c31aa396-beb4f81b,person,true_positive,0.3482070565223694,0.8554672797161237
+c31aa396-beb4f81b,person,false_negative,,
+c31aa396-beb4f81b,person,false_negative,,
+c31aa396-beb4f81b,person,false_negative,,
+c31aa396-beb4f81b,person,false_negative,,
+c31aa396-beb4f81b,person,false_negative,,
+c31aa396-beb4f81b,person,false_negative,,
+c31aa396-beb4f81b,person,false_negative,,
+c31aa396-beb4f81b,person,false_negative,,
+c31aa396-beb4f81b,person,false_negative,,
+c31aa396-beb4f81b,person,false_negative,,
+c31aa396-beb4f81b,traffic light,true_positive,0.7591778039932251,0.5325118067841385
+c31aa396-beb4f81b,traffic light,true_positive,0.5250123739242554,0.8205465380429607
+c31aa396-beb4f81b,traffic light,false_positive,0.2802522182464599,0.14039556072406986
+c31aa396-beb4f81b,traffic light,true_positive,0.2765034735202789,0.7229603974214027
+c31aa396-beb4f81b,traffic light,true_positive,0.2751629650592804,0.690324403225098
+c342b42d-09b85192,car,true_positive,0.806168794631958,0.8257796601348901
+c342b42d-09b85192,car,true_positive,0.7995709776878357,0.8920930556426623
+c342b42d-09b85192,car,false_positive,0.502557098865509,0.1707888994754968
+c342b42d-09b85192,car,false_positive,0.2509323060512543,0.33236324339401907
+c342b42d-09b85192,car,false_negative,,
+c342b42d-09b85192,car,false_negative,,
+c342b42d-09b85192,car,false_negative,,
+c342b42d-09b85192,car,false_negative,,
+c342b42d-09b85192,car,false_negative,,
+c342b42d-09b85192,car,false_negative,,
+c342b42d-09b85192,car,false_negative,,
+c342b42d-09b85192,car,false_negative,,
+c342b42d-09b85192,person,true_positive,0.7806368470191956,0.8490792403075655
+c342b42d-09b85192,person,true_positive,0.5213823914527893,0.7331321002405959
+c342b42d-09b85192,person,false_negative,,
+c342b42d-09b85192,person,false_negative,,
+c342b42d-09b85192,person,false_negative,,
+c342b42d-09b85192,person,false_negative,,
+c342b42d-09b85192,traffic light,false_positive,0.3109482824802398,0.0
+c342b42d-09b85192,traffic light,false_positive,0.2611507773399353,0.419445469997338
+c342b42d-09b85192,traffic light,false_negative,,
+c342b42d-09b85192,traffic light,false_negative,,
+c342b42d-09b85192,traffic light,false_negative,,
+c342b42d-09b85192,traffic light,false_negative,,
+c342b42d-09b85192,traffic light,false_negative,,
+c342b42d-09b85192,traffic light,false_negative,,
+c342b42d-09b85192,traffic light,false_negative,,
+c342b42d-09b85192,traffic light,false_negative,,
+c342b42d-09b85192,truck,false_negative,,
+c385a199-0bb19524,car,true_positive,0.798245906829834,0.8268861606926168
+c385a199-0bb19524,car,true_positive,0.6973003149032593,0.7003965383445222
+c385a199-0bb19524,car,false_negative,,
+c385a199-0bb19524,car,false_negative,,
+c385a199-0bb19524,car,false_negative,,
+c385a199-0bb19524,car,false_negative,,
+c385a199-0bb19524,car,false_negative,,
+c385a199-0bb19524,car,false_negative,,
+c39f04ad-07b3e09f,car,true_positive,0.7729997634887695,0.9157183548359009
+c39f04ad-07b3e09f,car,true_positive,0.718629777431488,0.9239249828012767
+c39f04ad-07b3e09f,car,true_positive,0.5379223227500916,0.9247993795601325
+c39f04ad-07b3e09f,car,true_positive,0.535830557346344,0.8757715595757853
+c39f04ad-07b3e09f,car,true_positive,0.5104232430458069,0.9021711715324264
+c39f04ad-07b3e09f,car,false_negative,,
+c39f04ad-07b3e09f,car,false_negative,,
+c39f04ad-07b3e09f,car,false_negative,,
+c39f04ad-07b3e09f,car,false_negative,,
+c39f04ad-07b3e09f,car,false_negative,,
+c39f04ad-07b3e09f,car,false_negative,,
+c39f04ad-07b3e09f,car,false_negative,,
+c39f04ad-07b3e09f,car,false_negative,,
+c422771c-1619481d,car,true_positive,0.8452101945877075,0.9692283576770282
+c422771c-1619481d,car,true_positive,0.6036494970321655,0.7804248672922787
+c422771c-1619481d,car,false_negative,,
+c43daa45-612283ce,car,true_positive,0.8199647068977356,0.8865439798667107
+c43daa45-612283ce,car,true_positive,0.699864387512207,0.8815306446303968
+c43daa45-612283ce,car,true_positive,0.4642681181430816,0.8559609919190809
+c43daa45-612283ce,car,true_positive,0.4486394226551056,0.8108232117879033
+c43daa45-612283ce,car,false_positive,0.3715827465057373,0.43059185665410804
+c43daa45-612283ce,car,true_positive,0.3504676818847656,0.6252017254253747
+c43daa45-612283ce,car,false_negative,,
+c43daa45-612283ce,car,false_negative,,
+c43daa45-612283ce,car,false_negative,,
+c43daa45-612283ce,car,false_negative,,
+c44d8c58-1e08c667,car,true_positive,0.5193378925323486,0.923921318055218
+c44d8c58-1e08c667,car,true_positive,0.4065864682197571,0.7332867246807429
+c44d8c58-1e08c667,car,true_positive,0.2804402709007263,0.5839344390860164
+c44d8c58-1e08c667,car,false_negative,,
+c44d8c58-1e08c667,car,false_negative,,
+c44d8c58-1e08c667,car,false_negative,,
+c44d8c58-1e08c667,car,false_negative,,
+c44d8c58-1e08c667,car,false_negative,,
+c44d8c58-1e08c667,traffic light,false_negative,,
+c44d8c58-1e08c667,traffic light,false_negative,,
+c44e7068-cc04270e,car,true_positive,0.7721237540245056,0.9674135623832115
+c44e7068-cc04270e,car,true_positive,0.7653668522834778,0.8828489984787699
+c44e7068-cc04270e,car,true_positive,0.7366575002670288,0.9569122995646807
+c44e7068-cc04270e,car,true_positive,0.7123778462409973,0.8106786227642782
+c44e7068-cc04270e,car,true_positive,0.4047481715679168,0.6975059512917675
+c44e7068-cc04270e,car,false_positive,0.3826031684875488,0.0
+c44e7068-cc04270e,car,true_positive,0.3346626460552215,0.7753050823019713
+c44e7068-cc04270e,car,false_negative,,
+c44e7068-cc04270e,car,false_negative,,
+c44e7068-cc04270e,car,false_negative,,
+c44e7068-cc04270e,car,false_negative,,
+c44e7068-cc04270e,car,false_negative,,
+c44e7068-cc04270e,car,false_negative,,
+c44e7068-cc04270e,car,false_negative,,
+c44e7068-cc04270e,car,false_negative,,
+c44e7068-cc04270e,person,false_positive,0.2597648501396179,0.0
+c44e7068-cc04270e,person,false_negative,,
+c482a775-8e9c09c8,bus,true_positive,0.2922233939170837,0.8387406174577342
+c482a775-8e9c09c8,car,true_positive,0.8342741131782532,0.8626052719773987
+c482a775-8e9c09c8,car,true_positive,0.7518039345741272,0.8119147263911134
+c482a775-8e9c09c8,car,true_positive,0.7250140905380249,0.910063284417331
+c482a775-8e9c09c8,car,false_positive,0.4430023729801178,0.40615029842338474
+c482a775-8e9c09c8,car,true_positive,0.429279625415802,0.5516839112928935
+c482a775-8e9c09c8,car,false_positive,0.3666113018989563,0.0
+c482a775-8e9c09c8,car,true_positive,0.3374387919902801,0.7330630078320352
+c482a775-8e9c09c8,car,false_positive,0.3368902802467346,0.0
+c482a775-8e9c09c8,car,false_positive,0.301365315914154,0.2551987213306584
+c482a775-8e9c09c8,car,false_negative,,
+c482a775-8e9c09c8,car,false_negative,,
+c482a775-8e9c09c8,car,false_negative,,
+c482a775-8e9c09c8,car,false_negative,,
+c482a775-8e9c09c8,car,false_negative,,
+c482a775-8e9c09c8,car,false_negative,,
+c482a775-8e9c09c8,car,false_negative,,
+c482a775-8e9c09c8,car,false_negative,,
+c482a775-8e9c09c8,person,false_negative,,
+c482a775-8e9c09c8,person,false_negative,,
+c482a775-8e9c09c8,person,false_negative,,
+c482a775-8e9c09c8,traffic light,false_positive,0.3406207263469696,0.0
+c482a775-8e9c09c8,traffic light,false_negative,,
+c482a775-8e9c09c8,truck,false_positive,0.2503647208213806,0.0
+c48ba79f-a2bf2dcf,car,true_positive,0.8030211329460144,0.9287656839332017
+c48ba79f-a2bf2dcf,car,true_positive,0.7616280317306519,0.8449478575076708
+c48ba79f-a2bf2dcf,car,true_positive,0.6163256764411926,0.8877032204793195
+c48ba79f-a2bf2dcf,car,true_positive,0.5743521451950073,0.7912203642896142
+c48ba79f-a2bf2dcf,car,true_positive,0.402946263551712,0.885325687872146
+c48ba79f-a2bf2dcf,car,false_positive,0.3960371613502502,0.36344377297227143
+c48ba79f-a2bf2dcf,car,false_positive,0.3508645892143249,0.0
+c48ba79f-a2bf2dcf,car,false_positive,0.3107315003871918,0.0
+c48ba79f-a2bf2dcf,car,false_negative,,
+c48ba79f-a2bf2dcf,car,false_negative,,
+c48ba79f-a2bf2dcf,car,false_negative,,
+c48ba79f-a2bf2dcf,car,false_negative,,
+c48ba79f-a2bf2dcf,car,false_negative,,
+c48ba79f-a2bf2dcf,car,false_negative,,
+c48ba79f-a2bf2dcf,car,false_negative,,
+c48ba79f-a2bf2dcf,car,false_negative,,
+c48ba79f-a2bf2dcf,car,false_negative,,
+c48ba79f-a2bf2dcf,car,false_negative,,
+c48ba79f-a2bf2dcf,car,false_negative,,
+c48ba79f-a2bf2dcf,car,false_negative,,
+c48ba79f-a2bf2dcf,car,false_negative,,
+c48ba79f-a2bf2dcf,traffic light,false_positive,0.2607089579105377,0.3282306171466909
+c48ba79f-a2bf2dcf,traffic light,false_negative,,
+c48ba79f-a2bf2dcf,traffic light,false_negative,,
+c48ba79f-a2bf2dcf,traffic light,false_negative,,
+c48ba79f-a2bf2dcf,traffic light,false_negative,,
+c48ba79f-a2bf2dcf,traffic light,false_negative,,
+c48ba79f-a2bf2dcf,traffic light,false_negative,,
+c48ba79f-a2bf2dcf,traffic light,false_negative,,
+c48ba79f-a2bf2dcf,traffic light,false_negative,,
+c48ba79f-a2bf2dcf,traffic light,false_negative,,
+c4a19ba6-872ab53e,car,true_positive,0.8777077794075012,0.9700014160543718
+c4a19ba6-872ab53e,car,true_positive,0.8132255673408508,0.9197944351837241
+c4a19ba6-872ab53e,car,true_positive,0.6133590936660767,0.7840426865068155
+c4a19ba6-872ab53e,car,true_positive,0.5267483592033386,0.88868498591654
+c4a19ba6-872ab53e,car,false_negative,,
+c4a19ba6-872ab53e,car,false_negative,,
+c4a19ba6-872ab53e,car,false_negative,,
+c4a19ba6-872ab53e,car,false_negative,,
+c4a19ba6-872ab53e,car,false_negative,,
+c4a19ba6-872ab53e,car,false_negative,,
+c4a19ba6-872ab53e,car,false_negative,,
+c4a19ba6-872ab53e,motorcycle,false_negative,,
+c4a19ba6-872ab53e,person,true_positive,0.5390762686729431,0.8313453233287019
+c4a19ba6-872ab53e,person,true_positive,0.5154091119766235,0.7635471007270245
+c4a19ba6-872ab53e,person,true_positive,0.3851288855075836,0.7241044257393457
+c4a19ba6-872ab53e,person,true_positive,0.3315944075584411,0.8576609755932042
+c4a19ba6-872ab53e,person,false_negative,,
+c4a19ba6-872ab53e,person,false_negative,,
+c4a19ba6-872ab53e,person,false_negative,,
+c4a19ba6-872ab53e,person,false_negative,,
+c4a19ba6-872ab53e,person,false_negative,,
+c4a19ba6-872ab53e,person,false_negative,,
+c4a19ba6-872ab53e,person,false_negative,,
+c4a19ba6-872ab53e,person,false_negative,,
+c4a19ba6-872ab53e,person,false_negative,,
+c4a19ba6-872ab53e,person,false_negative,,
+c4a19ba6-872ab53e,person,false_negative,,
+c4a19ba6-872ab53e,person,false_negative,,
+c4a19ba6-872ab53e,person,false_negative,,
+c4a19ba6-872ab53e,person,false_negative,,
+c4a19ba6-872ab53e,traffic light,false_negative,,
+c4a19ba6-872ab53e,traffic light,false_negative,,
+c4a19ba6-872ab53e,traffic light,false_negative,,
+c4a19ba6-872ab53e,traffic light,false_negative,,
+c4a19ba6-872ab53e,traffic light,false_negative,,
+c4a19ba6-872ab53e,traffic light,false_negative,,
+c4a19ba6-872ab53e,traffic light,false_negative,,
+c4a19ba6-872ab53e,traffic light,false_negative,,
+c4e92086-e0ea5438,car,true_positive,0.7851685881614685,0.8785448390253169
+c4e92086-e0ea5438,car,true_positive,0.7244189977645874,0.888320035305713
+c4e92086-e0ea5438,car,true_positive,0.7153503894805908,0.8979881788006292
+c4e92086-e0ea5438,car,true_positive,0.6290131211280823,0.790892913982402
+c4e92086-e0ea5438,car,true_positive,0.5497694611549377,0.7847350635883326
+c4e92086-e0ea5438,car,true_positive,0.4895766973495483,0.9005911887581057
+c4e92086-e0ea5438,car,true_positive,0.3094311654567718,0.5268704363916872
+c4e92086-e0ea5438,car,false_positive,0.3040764927864074,0.0
+c4e92086-e0ea5438,car,false_negative,,
+c4e92086-e0ea5438,car,false_negative,,
+c4e92086-e0ea5438,car,false_negative,,
+c4e92086-e0ea5438,car,false_negative,,
+c4e92086-e0ea5438,car,false_negative,,
+c4e92086-e0ea5438,car,false_negative,,
+c4e92086-e0ea5438,car,false_negative,,
+c4e92086-e0ea5438,car,false_negative,,
+c4e92086-e0ea5438,car,false_negative,,
+c4e92086-e0ea5438,traffic light,false_negative,,
+c4e92086-e0ea5438,traffic light,false_negative,,
+c4e92086-e0ea5438,traffic light,false_negative,,
+c4e92086-e0ea5438,traffic light,false_negative,,
+c4e92086-e0ea5438,traffic light,false_negative,,
+c4e92086-e0ea5438,traffic light,false_negative,,
+c4e92086-e0ea5438,traffic light,false_negative,,
+c4e92086-e0ea5438,traffic light,false_negative,,
+c4e92086-e0ea5438,traffic light,false_negative,,
+c53986c1-9107e7a9,car,true_positive,0.5186464190483093,0.79069653776094
+c53986c1-9107e7a9,car,false_negative,,
+c53986c1-9107e7a9,traffic light,false_positive,0.4777387976646423,0.0
+c53986c1-9107e7a9,traffic light,false_negative,,
+c53986c1-9107e7a9,truck,true_positive,0.8228914141654968,0.9269286333496654
+c53986c1-9107e7a9,truck,false_negative,,
+c589f726-1a6459e8,car,true_positive,0.6342962980270386,0.9190189515458834
+c589f726-1a6459e8,car,true_positive,0.6241775751113892,0.8992819060563004
+c589f726-1a6459e8,car,true_positive,0.559842050075531,0.8721187370423639
+c589f726-1a6459e8,car,true_positive,0.5484488010406494,0.793423390416987
+c589f726-1a6459e8,car,true_positive,0.4726846516132355,0.8950491693233019
+c589f726-1a6459e8,car,false_negative,,
+c589f726-1a6459e8,person,false_negative,,
+c589f726-1a6459e8,person,false_negative,,
+c589f726-1a6459e8,person,false_negative,,
+c589f726-1a6459e8,person,false_negative,,
+c589f726-1a6459e8,traffic light,false_negative,,
+c589f726-1a6459e8,truck,false_negative,,
+c589f726-1a6459e8,truck,false_negative,,
+c589f726-1a6459e8,truck,false_negative,,
+c589f726-1a6459e8,truck,false_negative,,
+c5a4ccc0-87c6df6e,car,true_positive,0.8220513463020325,0.8596597273989579
+c5a4ccc0-87c6df6e,car,true_positive,0.5408884286880493,0.8254835209813067
+c5a4ccc0-87c6df6e,car,true_positive,0.521439254283905,0.9669023038126148
+c5a4ccc0-87c6df6e,car,true_positive,0.3446105420589447,0.5162514578634833
+c5a4ccc0-87c6df6e,car,false_negative,,
+c5a4ccc0-87c6df6e,car,false_negative,,
+c5a4ccc0-87c6df6e,car,false_negative,,
+c5a4ccc0-87c6df6e,car,false_negative,,
+c5a4ccc0-87c6df6e,car,false_negative,,
+c5a4ccc0-87c6df6e,car,false_negative,,
+c5a4ccc0-87c6df6e,car,false_negative,,
+c5a4ccc0-87c6df6e,car,false_negative,,
+c5a4ccc0-87c6df6e,car,false_negative,,
+c5a4ccc0-87c6df6e,car,false_negative,,
+c5a4ccc0-87c6df6e,car,false_negative,,
+c5a4ccc0-87c6df6e,car,false_negative,,
+c5a4ccc0-87c6df6e,car,false_negative,,
+c5a4ccc0-87c6df6e,car,false_negative,,
+c5a4ccc0-87c6df6e,car,false_negative,,
+c5a4ccc0-87c6df6e,person,false_negative,,
+c5a4ccc0-87c6df6e,traffic light,true_positive,0.6693301796913147,0.8829967567330872
+c5a4ccc0-87c6df6e,traffic light,true_positive,0.6090630888938904,0.7776992065604323
+c5a4ccc0-87c6df6e,traffic light,true_positive,0.4182499349117279,0.8974916954714969
+c5a4ccc0-87c6df6e,traffic light,true_positive,0.3492623269557953,0.7949272776867112
+c5a4ccc0-87c6df6e,traffic light,false_negative,,
+c5a4ccc0-87c6df6e,traffic light,false_negative,,
+c5a4ccc0-87c6df6e,traffic light,false_negative,,
+c5a4ccc0-87c6df6e,truck,true_positive,0.7809420228004456,0.9567301407433653
+c5a4ccc0-87c6df6e,truck,true_positive,0.7740107774734497,0.9372918218972215
+c5a4ccc0-87c6df6e,truck,false_positive,0.5077173709869385,0.0
+c5caf169-f75db8a9,car,false_negative,,
+c5caf169-f75db8a9,car,false_negative,,
+c5caf169-f75db8a9,car,false_negative,,
+c5caf169-f75db8a9,car,false_negative,,
+c605bc6e-b329a5c1,car,true_positive,0.7954253554344177,0.9223580851162242
+c605bc6e-b329a5c1,car,true_positive,0.6972982287406921,0.9453397679638421
+c605bc6e-b329a5c1,car,true_positive,0.4625747501850128,0.5182331305859115
+c605bc6e-b329a5c1,car,true_positive,0.4270178973674774,0.686099444761195
+c605bc6e-b329a5c1,car,false_positive,0.3682776093482971,0.4651765058309756
+c605bc6e-b329a5c1,car,true_positive,0.2788932919502258,0.7121747897103995
+c605bc6e-b329a5c1,car,false_positive,0.2730139195919037,0.0
+c605bc6e-b329a5c1,car,false_positive,0.2532305419445038,0.057214575610586876
+c605bc6e-b329a5c1,car,false_negative,,
+c605bc6e-b329a5c1,car,false_negative,,
+c605bc6e-b329a5c1,car,false_negative,,
+c605bc6e-b329a5c1,car,false_negative,,
+c605bc6e-b329a5c1,car,false_negative,,
+c605bc6e-b329a5c1,car,false_negative,,
+c605bc6e-b329a5c1,car,false_negative,,
+c605bc6e-b329a5c1,car,false_negative,,
+c605bc6e-b329a5c1,car,false_negative,,
+c605bc6e-b329a5c1,car,false_negative,,
+c605bc6e-b329a5c1,person,false_negative,,
+c605bc6e-b329a5c1,person,false_negative,,
+c605bc6e-b329a5c1,person,false_negative,,
+c605bc6e-b329a5c1,traffic light,false_positive,0.501133143901825,0.26069380769526074
+c605bc6e-b329a5c1,traffic light,false_positive,0.3586128950119018,0.4742254622492579
+c605bc6e-b329a5c1,traffic light,true_positive,0.3070561289787292,0.6881047345702674
+c605bc6e-b329a5c1,traffic light,false_negative,,
+c605bc6e-b329a5c1,traffic light,false_negative,,
+c605bc6e-b329a5c1,traffic light,false_negative,,
+c605bc6e-b329a5c1,traffic light,false_negative,,
+c605bc6e-b329a5c1,traffic light,false_negative,,
+c605bc6e-b329a5c1,traffic light,false_negative,,
+c614250f-060df27c,car,false_negative,,
+c614250f-060df27c,car,false_negative,,
+c614250f-060df27c,car,false_negative,,
+c614250f-060df27c,car,false_negative,,
+c614250f-060df27c,car,false_negative,,
+c614250f-060df27c,car,false_negative,,
+c614250f-060df27c,car,false_negative,,
+c64dd3d9-3981f6e3,car,true_positive,0.8643239736557007,0.9695945978065295
+c64dd3d9-3981f6e3,car,true_positive,0.8494164347648621,0.9000102691219323
+c64dd3d9-3981f6e3,car,true_positive,0.7469694018363953,0.8630745587964681
+c64dd3d9-3981f6e3,car,true_positive,0.7327495813369751,0.8493407782801522
+c64dd3d9-3981f6e3,car,false_negative,,
+c64dd3d9-3981f6e3,car,false_negative,,
+c64dd3d9-3981f6e3,car,false_negative,,
+c64dd3d9-3981f6e3,car,false_negative,,
+c65d48bf-be0f479e,car,true_positive,0.5239030718803406,0.7361456943945731
+c65d48bf-be0f479e,car,false_negative,,
+c65d48bf-be0f479e,traffic light,false_positive,0.318998783826828,0.3920064417021954
+c65d48bf-be0f479e,traffic light,false_positive,0.2631483972072601,0.32137640020395936
+c65d48bf-be0f479e,traffic light,false_negative,,
+c66cd6fa-bd40ffc6,car,true_positive,0.5918624401092529,0.5764899244127305
+c66cd6fa-bd40ffc6,car,true_positive,0.3156066238880157,0.6415592980220077
+c66cd6fa-bd40ffc6,car,true_positive,0.3093409538269043,0.6347840876228681
+c66cd6fa-bd40ffc6,car,false_positive,0.2688961029052734,0.4826067159830016
+c66cd6fa-bd40ffc6,car,false_negative,,
+c66cd6fa-bd40ffc6,car,false_negative,,
+c66cd6fa-bd40ffc6,car,false_negative,,
+c66cd6fa-bd40ffc6,car,false_negative,,
+c66cd6fa-bd40ffc6,car,false_negative,,
+c66cd6fa-bd40ffc6,car,false_negative,,
+c66cd6fa-bd40ffc6,car,false_negative,,
+c66cd6fa-bd40ffc6,car,false_negative,,
+c66cd6fa-bd40ffc6,car,false_negative,,
+c66cd6fa-bd40ffc6,motorcycle,false_negative,,
+c66cd6fa-bd40ffc6,traffic light,false_positive,0.2871282994747162,0.0
+c66cd6fa-bd40ffc6,traffic light,false_negative,,
+c66cd6fa-bd40ffc6,traffic light,false_negative,,
+c6af6422-517e663a,bus,false_negative,,
+c6af6422-517e663a,bus,false_negative,,
+c6af6422-517e663a,car,true_positive,0.8968601226806641,0.9603550171447817
+c6af6422-517e663a,car,true_positive,0.8190898299217224,0.9188355850220428
+c6af6422-517e663a,car,true_positive,0.7115100622177124,0.7912212335005268
+c6af6422-517e663a,car,true_positive,0.7012287378311157,0.914671543384937
+c6af6422-517e663a,car,false_positive,0.6347931027412415,0.015772791727407538
+c6af6422-517e663a,car,false_positive,0.4031297266483307,0.4878666836825284
+c6af6422-517e663a,car,false_positive,0.2972183227539062,0.0
+c6af6422-517e663a,car,false_negative,,
+c6af6422-517e663a,car,false_negative,,
+c6af6422-517e663a,car,false_negative,,
+c6af6422-517e663a,car,false_negative,,
+c6af6422-517e663a,car,false_negative,,
+c6af6422-517e663a,traffic light,false_positive,0.3173564672470093,0.4908421222876562
+c6af6422-517e663a,traffic light,false_negative,,
+c6af6422-517e663a,traffic light,false_negative,,
+c6af6422-517e663a,truck,false_positive,0.7470545172691345,0.0
+c6af6422-517e663a,truck,false_negative,,
+c7284932-c3a7badf,car,false_positive,0.3127071559429168,0.3191308706476185
+c7284932-c3a7badf,car,false_positive,0.2575083673000335,0.20060745055871632
+c7284932-c3a7badf,car,false_negative,,
+c7284932-c3a7badf,car,false_negative,,
+c7284932-c3a7badf,car,false_negative,,
+c7284932-c3a7badf,car,false_negative,,
+c7284932-c3a7badf,car,false_negative,,
+c7284932-c3a7badf,car,false_negative,,
+c7284932-c3a7badf,car,false_negative,,
+c7284932-c3a7badf,car,false_negative,,
+c7284932-c3a7badf,car,false_negative,,
+c7284932-c3a7badf,car,false_negative,,
+c7284932-c3a7badf,car,false_negative,,
+c7284932-c3a7badf,car,false_negative,,
+c7284932-c3a7badf,car,false_negative,,
+c7284932-c3a7badf,car,false_negative,,
+c7284932-c3a7badf,car,false_negative,,
+c7284932-c3a7badf,traffic light,false_negative,,
+c7284932-c3a7badf,traffic light,false_negative,,
+c7284932-c3a7badf,traffic light,false_negative,,
+c7284932-c3a7badf,traffic light,false_negative,,
+c7284932-c3a7badf,traffic light,false_negative,,
+c7284932-c3a7badf,traffic light,false_negative,,
+c7284932-c3a7badf,traffic light,false_negative,,
+c7284932-c3a7badf,traffic light,false_negative,,
+c737e602-e8793fdc,car,true_positive,0.9088361859321594,0.9644523799912393
+c737e602-e8793fdc,car,true_positive,0.888602077960968,0.960968602083517
+c737e602-e8793fdc,car,true_positive,0.8389954566955566,0.9318297282779905
+c737e602-e8793fdc,car,true_positive,0.6687095165252686,0.739732058036021
+c737e602-e8793fdc,car,true_positive,0.5484499335289001,0.7865673392655114
+c737e602-e8793fdc,car,true_positive,0.4771413207054138,0.5328339681384547
+c737e602-e8793fdc,car,true_positive,0.4765277802944183,0.7646052438587015
+c737e602-e8793fdc,car,true_positive,0.3206562399864197,0.7187065355892178
+c737e602-e8793fdc,car,true_positive,0.3134212791919708,0.7351764761935938
+c737e602-e8793fdc,car,false_positive,0.2621190547943115,0.17426673173617624
+c737e602-e8793fdc,car,false_negative,,
+c737e602-e8793fdc,car,false_negative,,
+c737e602-e8793fdc,car,false_negative,,
+c737e602-e8793fdc,car,false_negative,,
+c737e602-e8793fdc,car,false_negative,,
+c737e602-e8793fdc,motorcycle,false_negative,,
+c737e602-e8793fdc,traffic light,true_positive,0.8691930174827576,0.7696628607353186
+c737e602-e8793fdc,traffic light,true_positive,0.7075085639953613,0.817635739948764
+c737e602-e8793fdc,traffic light,true_positive,0.6969988942146301,0.8625477535297851
+c737e602-e8793fdc,traffic light,true_positive,0.3958567380905151,0.7078627759982832
+c737e602-e8793fdc,traffic light,true_positive,0.352615475654602,0.7453553218992828
+c737e602-e8793fdc,traffic light,false_negative,,
+c737e602-e8793fdc,traffic light,false_negative,,
+c737e602-e8793fdc,traffic light,false_negative,,
+c737e602-e8793fdc,traffic light,false_negative,,
+c737e602-e8793fdc,traffic light,false_negative,,
+c7472294-e121cc79,car,true_positive,0.7961113452911377,0.9478226684115312
+c7472294-e121cc79,car,true_positive,0.4800869226455688,0.5627805633984042
+c7472294-e121cc79,car,false_negative,,
+c7472294-e121cc79,traffic light,false_negative,,
+c752e922-355b0f70,car,true_positive,0.9117842316627502,0.9656862946413475
+c752e922-355b0f70,car,true_positive,0.899263322353363,0.9374590131828672
+c752e922-355b0f70,car,true_positive,0.834300696849823,0.8376942809864791
+c752e922-355b0f70,car,true_positive,0.7596400380134583,0.8668325869085437
+c752e922-355b0f70,car,true_positive,0.7034891247749329,0.7946901241537223
+c752e922-355b0f70,car,true_positive,0.6916788816452026,0.845202881411982
+c752e922-355b0f70,car,true_positive,0.4668789207935333,0.7841661845979397
+c752e922-355b0f70,car,false_positive,0.4635583758354187,0.4625418591042308
+c752e922-355b0f70,car,true_positive,0.2859601676464081,0.7300748233351028
+c752e922-355b0f70,car,false_positive,0.2541424334049225,0.0
+c752e922-355b0f70,car,false_negative,,
+c752e922-355b0f70,car,false_negative,,
+c752e922-355b0f70,car,false_negative,,
+c752e922-355b0f70,car,false_negative,,
+c752e922-355b0f70,car,false_negative,,
+c752e922-355b0f70,car,false_negative,,
+c752e922-355b0f70,car,false_negative,,
+c752e922-355b0f70,car,false_negative,,
+c752e922-355b0f70,car,false_negative,,
+c752e922-355b0f70,car,false_negative,,
+c752e922-355b0f70,car,false_negative,,
+c752e922-355b0f70,car,false_negative,,
+c752e922-355b0f70,car,false_negative,,
+c752e922-355b0f70,car,false_negative,,
+c752e922-355b0f70,car,false_negative,,
+c752e922-355b0f70,traffic light,false_negative,,
+c752e922-355b0f70,traffic light,false_negative,,
+c760a824-730269a3,car,true_positive,0.8894078135490417,0.9627273236765569
+c760a824-730269a3,car,true_positive,0.8772019147872925,0.9827298411375285
+c760a824-730269a3,car,true_positive,0.7999477386474609,0.9570923354566011
+c760a824-730269a3,car,true_positive,0.773160994052887,0.8707898291110514
+c760a824-730269a3,car,true_positive,0.7409864068031311,0.8800668285985812
+c760a824-730269a3,car,true_positive,0.7343947887420654,0.6753152179925517
+c760a824-730269a3,car,true_positive,0.6982864737510681,0.9608147710888896
+c760a824-730269a3,car,true_positive,0.6646623611450195,0.8892606167246558
+c760a824-730269a3,car,true_positive,0.505894124507904,0.7973392649977283
+c760a824-730269a3,car,true_positive,0.2908262908458709,0.6734858201488982
+c760a824-730269a3,car,false_negative,,
+c760a824-730269a3,car,false_negative,,
+c760a824-730269a3,car,false_negative,,
+c760a824-730269a3,car,false_negative,,
+c760a824-730269a3,car,false_negative,,
+c760a824-730269a3,car,false_negative,,
+c760a824-730269a3,car,false_negative,,
+c760a824-730269a3,car,false_negative,,
+c760a824-730269a3,car,false_negative,,
+c760a824-730269a3,car,false_negative,,
+c760a824-730269a3,car,false_negative,,
+c76fbaa1-cd6c2860,car,true_positive,0.9010871648788452,0.9667329740419675
+c76fbaa1-cd6c2860,car,true_positive,0.893726110458374,0.9530063399784156
+c76fbaa1-cd6c2860,car,true_positive,0.8446318507194519,0.7764654442571886
+c76fbaa1-cd6c2860,car,true_positive,0.817936897277832,0.9147733269867884
+c76fbaa1-cd6c2860,car,true_positive,0.4057891070842743,0.7863109152351839
+c76fbaa1-cd6c2860,car,false_positive,0.3460359871387481,0.07666958777326002
+c76fbaa1-cd6c2860,car,true_positive,0.3217368423938751,0.579720912568061
+c76fbaa1-cd6c2860,car,false_positive,0.2690199017524719,0.0
+c76fbaa1-cd6c2860,car,false_positive,0.2516087889671325,0.0
+c76fbaa1-cd6c2860,car,false_negative,,
+c76fbaa1-cd6c2860,person,false_positive,0.346682071685791,0.3738912159386002
+c76fbaa1-cd6c2860,person,false_negative,,
+c76fbaa1-cd6c2860,person,false_negative,,
+c76fbaa1-cd6c2860,person,false_negative,,
+c76fbaa1-cd6c2860,person,false_negative,,
+c76fbaa1-cd6c2860,person,false_negative,,
+c76fbaa1-cd6c2860,person,false_negative,,
+c76fbaa1-cd6c2860,person,false_negative,,
+c76fbaa1-cd6c2860,person,false_negative,,
+c76fbaa1-cd6c2860,person,false_negative,,
+c76fbaa1-cd6c2860,person,false_negative,,
+c76fbaa1-cd6c2860,person,false_negative,,
+c76fbaa1-cd6c2860,traffic light,false_negative,,
+c76fbaa1-cd6c2860,traffic light,false_negative,,
+c76fbaa1-cd6c2860,traffic light,false_negative,,
+c76fbaa1-cd6c2860,traffic light,false_negative,,
+c776d10b-06d930cf,car,true_positive,0.8612100481987,0.8118027414163542
+c776d10b-06d930cf,car,true_positive,0.8310749530792236,0.8987537947306703
+c776d10b-06d930cf,car,true_positive,0.7148117423057556,0.7181169606618942
+c776d10b-06d930cf,car,false_negative,,
+c776d10b-06d930cf,car,false_negative,,
+c776d10b-06d930cf,car,false_negative,,
+c776d10b-06d930cf,car,false_negative,,
+c776d10b-06d930cf,car,false_negative,,
+c776d10b-06d930cf,person,true_positive,0.6264846324920654,0.8484349665931148
+c776d10b-06d930cf,traffic light,false_positive,0.370184063911438,0.0
+c776d10b-06d930cf,traffic light,false_negative,,
+c776d10b-06d930cf,traffic light,false_negative,,
+c78f7d9c-783ee02d,car,true_positive,0.8386073708534241,0.9428574661067027
+c78f7d9c-783ee02d,car,true_positive,0.4451490640640259,0.574031569023879
+c78f7d9c-783ee02d,car,false_negative,,
+c78f7d9c-783ee02d,car,false_negative,,
+c78f7d9c-783ee02d,car,false_negative,,
+c78f7d9c-783ee02d,car,false_negative,,
+c78f7d9c-783ee02d,car,false_negative,,
+c78f7d9c-783ee02d,car,false_negative,,
+c78f7d9c-783ee02d,car,false_negative,,
+c78f7d9c-783ee02d,car,false_negative,,
+c78f7d9c-783ee02d,car,false_negative,,
+c7922063-76dde2db,car,true_positive,0.9219660758972168,0.9504965956368115
+c7922063-76dde2db,car,true_positive,0.7094968557357788,0.908911086179698
+c7922063-76dde2db,car,true_positive,0.7038060426712036,0.8239447258887932
+c7922063-76dde2db,car,true_positive,0.6973068714141846,0.8097010534336716
+c7922063-76dde2db,car,true_positive,0.6171239018440247,0.8124801533731894
+c7922063-76dde2db,car,false_positive,0.4683710038661957,0.4931790159168024
+c7922063-76dde2db,car,true_positive,0.2886487245559692,0.5077578337666411
+c7922063-76dde2db,car,false_positive,0.2840979099273681,0.3314032786227741
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,car,false_negative,,
+c7922063-76dde2db,person,false_negative,,
+c7922063-76dde2db,person,false_negative,,
+c7922063-76dde2db,person,false_negative,,
+c7922063-76dde2db,traffic light,false_negative,,
+c7922063-76dde2db,traffic light,false_negative,,
+c7930146-1a9e5399,car,true_positive,0.6633192896842957,0.8574729049055981
+c7930146-1a9e5399,car,true_positive,0.4885779619216919,0.6369975148021588
+c7930146-1a9e5399,car,true_positive,0.4839664697647095,0.7326135584032147
+c7930146-1a9e5399,car,false_negative,,
+c7930146-1a9e5399,motorcycle,false_positive,0.4195986986160278,0.0
+c7d72934-2162b615,car,true_positive,0.8894423246383667,0.9286754332576234
+c7d72934-2162b615,car,true_positive,0.8418366312980652,0.853733776007148
+c7d72934-2162b615,car,true_positive,0.8293017745018005,0.8092294429929128
+c7d72934-2162b615,car,true_positive,0.8025751113891602,0.7307159043941379
+c7d72934-2162b615,car,false_positive,0.4648541808128357,0.0
+c7d72934-2162b615,car,false_positive,0.4448653161525726,0.4355067147482299
+c7d72934-2162b615,car,true_positive,0.3624533712863922,0.6687489511154626
+c7d72934-2162b615,car,true_positive,0.3610479235649109,0.8346790729141662
+c7d72934-2162b615,car,false_positive,0.3533982634544372,0.0
+c7d72934-2162b615,car,true_positive,0.3373492062091827,0.6446834475049247
+c7d72934-2162b615,car,false_positive,0.2984773814678192,0.2141802585056961
+c7d72934-2162b615,car,false_positive,0.2545815110206604,0.3997309338684205
+c7d72934-2162b615,car,false_negative,,
+c7d72934-2162b615,car,false_negative,,
+c7d72934-2162b615,car,false_negative,,
+c7d72934-2162b615,car,false_negative,,
+c7d72934-2162b615,car,false_negative,,
+c7d72934-2162b615,car,false_negative,,
+c7d72934-2162b615,car,false_negative,,
+c7d72934-2162b615,car,false_negative,,
+c7d72934-2162b615,car,false_negative,,
+c7d72934-2162b615,traffic light,false_negative,,
+c7dab685-05c2f1df,bus,false_positive,0.6812378168106079,0.0
+c7dab685-05c2f1df,car,false_positive,0.7234848737716675,0.4090585579734703
+c7dab685-05c2f1df,car,true_positive,0.5335217714309692,0.8727011510516918
+c7dab685-05c2f1df,car,false_positive,0.3466965854167938,0.29397537989965883
+c7dab685-05c2f1df,car,false_negative,,
+c7dab685-05c2f1df,car,false_negative,,
+c7dab685-05c2f1df,car,false_negative,,
+c7dab685-05c2f1df,car,false_negative,,
+c7dab685-05c2f1df,traffic light,true_positive,0.4256064593791961,0.6716170261730279
+c7dab685-05c2f1df,traffic light,true_positive,0.3435692191123962,0.6110547431268238
+c7dab685-05c2f1df,traffic light,true_positive,0.3024504482746124,0.8143312417352746
+c7dab685-05c2f1df,traffic light,false_negative,,
+c7dab685-05c2f1df,traffic light,false_negative,,
+c7dab685-05c2f1df,traffic light,false_negative,,
+c7dab685-05c2f1df,traffic light,false_negative,,
+c7dab685-05c2f1df,traffic light,false_negative,,
+c7dab685-05c2f1df,traffic light,false_negative,,
+c7dab685-05c2f1df,traffic light,false_negative,,
+c80bf9a4-757fadcb,car,true_positive,0.7868662476539612,0.9642868526778913
+c80bf9a4-757fadcb,car,true_positive,0.67901611328125,0.7132705671833353
+c80bf9a4-757fadcb,car,true_positive,0.5943038463592529,0.7154829928034834
+c80bf9a4-757fadcb,car,true_positive,0.5227452516555786,0.7611819077243743
+c80bf9a4-757fadcb,car,false_positive,0.3664847910404205,0.4482860118951917
+c80bf9a4-757fadcb,car,true_positive,0.3572069406509399,0.827350783263824
+c80bf9a4-757fadcb,car,false_positive,0.3512431383132934,0.10041868889382603
+c80bf9a4-757fadcb,car,false_positive,0.3452416360378265,0.0
+c80bf9a4-757fadcb,car,true_positive,0.3203336596488952,0.7469745524321117
+c80bf9a4-757fadcb,car,false_positive,0.305332750082016,0.32574098120858686
+c80bf9a4-757fadcb,car,false_positive,0.2640452682971954,0.18871567521644808
+c80bf9a4-757fadcb,car,false_negative,,
+c80bf9a4-757fadcb,car,false_negative,,
+c80bf9a4-757fadcb,car,false_negative,,
+c80bf9a4-757fadcb,car,false_negative,,
+c80bf9a4-757fadcb,car,false_negative,,
+c82b8f6c-0e90f4f7,car,true_positive,0.5202671885490417,0.7500889530079565
+c82b8f6c-0e90f4f7,car,false_positive,0.3160122334957123,0.4933085439213808
+c82b8f6c-0e90f4f7,car,false_negative,,
+c82b8f6c-0e90f4f7,car,false_negative,,
+c82b8f6c-0e90f4f7,car,false_negative,,
+c82b8f6c-0e90f4f7,car,false_negative,,
+c82b8f6c-0e90f4f7,car,false_negative,,
+c82b8f6c-0e90f4f7,car,false_negative,,
+c82b8f6c-0e90f4f7,car,false_negative,,
+c82b8f6c-0e90f4f7,car,false_negative,,
+c82b8f6c-0e90f4f7,car,false_negative,,
+c8359900-96959e0f,car,true_positive,0.3061111867427826,0.6344053019570852
+c8359900-96959e0f,car,false_negative,,
+c838d26c-769b5f1b,car,true_positive,0.7111290693283081,0.7704441846766801
+c838d26c-769b5f1b,car,true_positive,0.5311963558197021,0.6085398954064642
+c838d26c-769b5f1b,car,false_negative,,
+c838d26c-769b5f1b,car,false_negative,,
+c838d26c-769b5f1b,person,true_positive,0.751446008682251,0.7510939327108418
+c838d26c-769b5f1b,person,false_negative,,
+c838d26c-769b5f1b,person,false_negative,,
+c838d26c-769b5f1b,person,false_negative,,
+c838d26c-769b5f1b,traffic light,false_negative,,
+c838d26c-769b5f1b,traffic light,false_negative,,
+c838d26c-769b5f1b,traffic light,false_negative,,
+c838d26c-769b5f1b,traffic light,false_negative,,
+c85d1e8c-a96baacd,bus,false_negative,,
+c85d1e8c-a96baacd,car,true_positive,0.6092099547386169,0.9252866710812611
+c85d1e8c-a96baacd,car,false_negative,,
+c85d1e8c-a96baacd,car,false_negative,,
+c85d1e8c-a96baacd,truck,false_positive,0.5269975662231445,0.0
+c889c950-53fabe91,car,true_positive,0.7760367393493652,0.9007887544741969
+c889c950-53fabe91,car,false_negative,,
+c889c950-53fabe91,car,false_negative,,
+c889c950-53fabe91,car,false_negative,,
+c889c950-53fabe91,car,false_negative,,
+c889c950-53fabe91,car,false_negative,,
+c889c950-53fabe91,car,false_negative,,
+c889c950-53fabe91,car,false_negative,,
+c889c950-53fabe91,car,false_negative,,
+c889c950-53fabe91,car,false_negative,,
+c889c950-865ca5b6,car,true_positive,0.2924985587596893,0.7355715083172327
+c889c950-865ca5b6,car,false_negative,,
+c889c950-865ca5b6,car,false_negative,,
+c889c950-865ca5b6,car,false_negative,,
+c889c950-865ca5b6,car,false_negative,,
+c8c21a87-5eb41ad6,bus,false_negative,,
+c8c21a87-5eb41ad6,car,true_positive,0.7530050873756409,0.8627274801361409
+c8c21a87-5eb41ad6,car,true_positive,0.5434445738792419,0.900054862284726
+c8c21a87-5eb41ad6,car,true_positive,0.5263960957527161,0.7553498027397996
+c8c21a87-5eb41ad6,car,false_positive,0.5256063938140869,0.00533780986778923
+c8c21a87-5eb41ad6,car,true_positive,0.4669444262981415,0.5298149340438193
+c8c21a87-5eb41ad6,car,false_positive,0.4375822842121124,0.0
+c8c21a87-5eb41ad6,car,false_positive,0.3859145641326904,0.0
+c8c21a87-5eb41ad6,car,true_positive,0.3834706246852875,0.6938362314400703
+c8c21a87-5eb41ad6,car,true_positive,0.376212477684021,0.6027799387383533
+c8c21a87-5eb41ad6,car,true_positive,0.3298498392105102,0.7856149795303595
+c8c21a87-5eb41ad6,car,false_positive,0.3041847646236419,0.0
+c8c21a87-5eb41ad6,car,true_positive,0.2956388592720032,0.5059640397624477
+c8c21a87-5eb41ad6,car,true_positive,0.264454185962677,0.617093671423239
+c8c21a87-5eb41ad6,car,false_negative,,
+c8c21a87-5eb41ad6,car,false_negative,,
+c8c21a87-5eb41ad6,car,false_negative,,
+c8c21a87-5eb41ad6,car,false_negative,,
+c8c21a87-5eb41ad6,car,false_negative,,
+c8c21a87-5eb41ad6,car,false_negative,,
+c8c21a87-5eb41ad6,car,false_negative,,
+c8c21a87-5eb41ad6,car,false_negative,,
+c8c21a87-5eb41ad6,car,false_negative,,
+c8c21a87-5eb41ad6,car,false_negative,,
+c8c21a87-5eb41ad6,person,false_negative,,
+c8c21a87-5eb41ad6,person,false_negative,,
+c8c21a87-5eb41ad6,traffic light,false_negative,,
+c8c21a87-5eb41ad6,traffic light,false_negative,,
+c8c21a87-5eb41ad6,traffic light,false_negative,,
+c8c21a87-5eb41ad6,traffic light,false_negative,,
+c8c21a87-5eb41ad6,traffic light,false_negative,,
+c8c21a87-5eb41ad6,truck,false_negative,,
+c8c40f8e-20c429b3,car,true_positive,0.8746675848960876,0.8018575289191658
+c8c40f8e-20c429b3,car,true_positive,0.8745668530464172,0.8931663806470697
+c8c40f8e-20c429b3,car,true_positive,0.8149641752243042,0.8239727872439216
+c8c40f8e-20c429b3,car,true_positive,0.74555903673172,0.9282617429352777
+c8c40f8e-20c429b3,car,true_positive,0.7386303544044495,0.918772801557255
+c8c40f8e-20c429b3,car,true_positive,0.6316330432891846,0.9029916624744756
+c8c40f8e-20c429b3,car,false_negative,,
+c8c40f8e-20c429b3,car,false_negative,,
+c926408d-366b16ee,car,true_positive,0.8554480075836182,0.9522505422124077
+c926408d-366b16ee,car,true_positive,0.3153267204761505,0.6736154208206835
+c926408d-366b16ee,car,false_negative,,
+c926408d-366b16ee,car,false_negative,,
+c926408d-366b16ee,car,false_negative,,
+c926408d-366b16ee,car,false_negative,,
+c926408d-366b16ee,car,false_negative,,
+c926408d-366b16ee,car,false_negative,,
+c926408d-366b16ee,car,false_negative,,
+c926408d-366b16ee,car,false_negative,,
+c926408d-366b16ee,car,false_negative,,
+c926408d-366b16ee,car,false_negative,,
+c926408d-366b16ee,traffic light,false_positive,0.261916846036911,0.0
+c9557697-e1fc666a,car,true_positive,0.7321277260780334,0.8344808818104817
+c9557697-e1fc666a,car,true_positive,0.6834999322891235,0.6408326048410704
+c9557697-e1fc666a,car,true_positive,0.5861019492149353,0.813255448859528
+c9557697-e1fc666a,car,true_positive,0.3987118303775787,0.599951640012152
+c9557697-e1fc666a,car,false_positive,0.3689815700054168,0.2668109559772435
+c9557697-e1fc666a,car,false_negative,,
+c9557697-e1fc666a,car,false_negative,,
+c9557697-e1fc666a,car,false_negative,,
+c9557697-e1fc666a,car,false_negative,,
+c9557697-e1fc666a,traffic light,false_negative,,
+c9557697-e1fc666a,traffic light,false_negative,,
+c9557697-e1fc666a,traffic light,false_negative,,
+c9557697-e1fc666a,traffic light,false_negative,,
+c9557697-e1fc666a,truck,false_negative,,
+c95fecc3-4a1dd709,car,true_positive,0.8213742971420288,0.9717075509702956
+c95fecc3-4a1dd709,car,true_positive,0.7224130034446716,0.9332293820300995
+c95fecc3-4a1dd709,car,true_positive,0.5652270913124084,0.776013358706727
+c95fecc3-4a1dd709,car,true_positive,0.5448664426803589,0.6651642689534574
+c95fecc3-4a1dd709,car,true_positive,0.4824919998645782,0.8690086507358421
+c95fecc3-4a1dd709,car,false_positive,0.3945730924606323,0.4032446515875313
+c95fecc3-4a1dd709,car,false_positive,0.3845534026622772,0.345595085913096
+c95fecc3-4a1dd709,car,false_positive,0.3169190883636474,0.3618776738974673
+c95fecc3-4a1dd709,car,false_positive,0.30185067653656,0.37830762175075566
+c95fecc3-4a1dd709,car,false_positive,0.2637257575988769,0.4689085617637991
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,car,false_negative,,
+c95fecc3-4a1dd709,person,true_positive,0.3792126178741455,0.8234099241700061
+c97fc7da-ed179cad,car,true_positive,0.8689987063407898,0.9385582488726611
+c97fc7da-ed179cad,car,true_positive,0.7984616756439209,0.8432768750575259
+c97fc7da-ed179cad,car,true_positive,0.5536450147628784,0.915167450599413
+c97fc7da-ed179cad,car,true_positive,0.2601590156555176,0.6711937102784976
+c97fc7da-ed179cad,car,false_negative,,
+c97fc7da-ed179cad,car,false_negative,,
+c97fc7da-ed179cad,car,false_negative,,
+c97fc7da-ed179cad,car,false_negative,,
+c97fc7da-ed179cad,car,false_negative,,
+c97fc7da-ed179cad,person,true_positive,0.6914570331573486,0.821236348636791
+c97fc7da-ed179cad,person,false_negative,,
+c97fc7da-ed179cad,person,false_negative,,
+c97fc7da-ed179cad,traffic light,false_positive,0.2736916244029999,0.2952368234099193
+c97fc7da-ed179cad,traffic light,false_negative,,
+c97fc7da-ed179cad,traffic light,false_negative,,
+c97fc7da-ed179cad,traffic light,false_negative,,
+c97fc7da-ed179cad,traffic light,false_negative,,
+c97fc7da-ed179cad,traffic light,false_negative,,
+c97fc7da-ed179cad,traffic light,false_negative,,
+c981c004-35dc44b9,bus,false_positive,0.6111018061637878,0.0
+c981c004-35dc44b9,bus,false_positive,0.5180760025978088,0.0
+c981c004-35dc44b9,car,true_positive,0.6339533925056458,0.8746836886575046
+c981c004-35dc44b9,car,false_negative,,
+c981c004-35dc44b9,truck,false_negative,,
+c981c004-35dc44b9,truck,false_negative,,
+c98a01d0-a1e7bb72,car,true_positive,0.861475944519043,0.9098484793707856
+c98a01d0-a1e7bb72,car,true_positive,0.5246007442474365,0.8130146617904276
+c98a01d0-a1e7bb72,car,true_positive,0.4571596086025238,0.7544465120731336
+c98a01d0-a1e7bb72,car,false_positive,0.4155015051364898,0.3305994862846065
+c98a01d0-a1e7bb72,car,true_positive,0.378747820854187,0.6831687977625898
+c98a01d0-a1e7bb72,car,true_positive,0.2521821856498718,0.5292596609730248
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,car,false_negative,,
+c98a01d0-a1e7bb72,traffic light,false_negative,,
+c98a01d0-a1e7bb72,traffic light,false_negative,,
+c994e726-d8b6115b,car,true_positive,0.7693889737129211,0.9655500890590106
+c994e726-d8b6115b,car,true_positive,0.4732965528964996,0.8453315333772687
+c994e726-d8b6115b,car,false_positive,0.3700415194034576,0.4389966976752143
+c994e726-d8b6115b,car,false_positive,0.3253625631332397,0.4693921361988579
+c994e726-d8b6115b,car,true_positive,0.2884556949138641,0.6301210969455768
+c994e726-d8b6115b,car,true_positive,0.2659689784049988,0.7041698375805402
+c994e726-d8b6115b,car,false_negative,,
+c994e726-d8b6115b,car,false_negative,,
+c994e726-d8b6115b,car,false_negative,,
+c994e726-d8b6115b,car,false_negative,,
+c994e726-d8b6115b,car,false_negative,,
+c994e726-d8b6115b,car,false_negative,,
+c994e726-d8b6115b,car,false_negative,,
+c994e726-d8b6115b,car,false_negative,,
+c994e726-d8b6115b,car,false_negative,,
+c994e726-d8b6115b,car,false_negative,,
+c994e726-d8b6115b,car,false_negative,,
+c994e726-d8b6115b,car,false_negative,,
+c994e726-d8b6115b,car,false_negative,,
+c9d6dbc7-edc72471,car,true_positive,0.683526873588562,0.8535464325821124
+c9d6dbc7-edc72471,car,true_positive,0.5441151857376099,0.8803593604039884
+c9d6dbc7-edc72471,car,true_positive,0.5265418887138367,0.8398824450619047
+c9d6dbc7-edc72471,car,true_positive,0.476252019405365,0.5585806683856875
+c9d6dbc7-edc72471,car,true_positive,0.42069011926651,0.7603092418882937
+c9d6dbc7-edc72471,car,true_positive,0.3942630290985107,0.5467479585258551
+c9d6dbc7-edc72471,car,true_positive,0.3881998658180237,0.7004312115604233
+c9d6dbc7-edc72471,car,false_positive,0.3861020803451538,0.24449908043352164
+c9d6dbc7-edc72471,car,false_positive,0.38082355260849,0.4010039431748623
+c9d6dbc7-edc72471,car,true_positive,0.3566013276576996,0.661879826625941
+c9d6dbc7-edc72471,car,true_positive,0.3210784494876861,0.65475862666467
+c9d6dbc7-edc72471,car,true_positive,0.3027935922145843,0.683371116667882
+c9d6dbc7-edc72471,car,true_positive,0.2990226447582245,0.8938738483020612
+c9d6dbc7-edc72471,car,false_positive,0.2836650907993316,0.1611023949251172
+c9d6dbc7-edc72471,car,false_negative,,
+c9d6dbc7-edc72471,car,false_negative,,
+c9d6dbc7-edc72471,car,false_negative,,
+c9de245d-d0bf2816,bus,true_positive,0.8845462799072266,0.97363122338552
+c9de245d-d0bf2816,car,true_positive,0.9152005910873412,0.9723991919918321
+c9de245d-d0bf2816,car,true_positive,0.5934382677078247,0.8562738693399962
+c9de245d-d0bf2816,car,true_positive,0.452562004327774,0.6647109884905289
+c9de245d-d0bf2816,car,false_negative,,
+c9de245d-d0bf2816,car,false_negative,,
+c9fb1a4c-0bd0ea9d,car,true_positive,0.5145453214645386,0.5110663894071058
+c9fb1a4c-0bd0ea9d,car,true_positive,0.4471287131309509,0.5915937975530933
+c9fb1a4c-0bd0ea9d,car,false_negative,,
+c9fb1a4c-0bd0ea9d,car,false_negative,,
+c9fb1a4c-0bd0ea9d,car,false_negative,,
+c9fb1a4c-0bd0ea9d,car,false_negative,,
+c9fb1a4c-0bd0ea9d,car,false_negative,,
+ca17cd93-f9c06b09,car,true_positive,0.6513068079948425,0.8291400750672231
+ca17cd93-f9c06b09,car,false_positive,0.4302153885364532,0.0
+ca17cd93-f9c06b09,car,false_positive,0.3992495238780975,0.0
+ca17cd93-f9c06b09,car,true_positive,0.3751450181007385,0.7727588414277934
+ca17cd93-f9c06b09,car,true_positive,0.3441794216632843,0.8958816610566754
+ca17cd93-f9c06b09,car,true_positive,0.2677094936370849,0.7712732973029489
+ca17cd93-f9c06b09,car,false_negative,,
+ca17cd93-f9c06b09,car,false_negative,,
+ca17cd93-f9c06b09,car,false_negative,,
+ca17cd93-f9c06b09,traffic light,false_negative,,
+ca17cd93-f9c06b09,traffic light,false_negative,,
+ca17cd93-f9c06b09,traffic light,false_negative,,
+ca17cd93-f9c06b09,traffic light,false_negative,,
+ca17cd93-f9c06b09,traffic light,false_negative,,
+ca28f275-cac4f254,car,true_positive,0.943061351776123,0.9673621710110192
+ca28f275-cac4f254,car,true_positive,0.4045431017875671,0.664054295088438
+ca28f275-cac4f254,car,true_positive,0.2517708539962768,0.7945211568424628
+ca28f275-cac4f254,car,false_negative,,
+ca28f275-cac4f254,car,false_negative,,
+ca28f275-cac4f254,car,false_negative,,
+ca28f275-cac4f254,car,false_negative,,
+ca28f275-cac4f254,car,false_negative,,
+ca28f275-cac4f254,car,false_negative,,
+ca28f275-cac4f254,car,false_negative,,
+ca28f275-cac4f254,person,true_positive,0.5768037438392639,0.8821100527234678
+ca28f275-cac4f254,person,true_positive,0.4091244041919708,0.7111040363939007
+ca28f275-cac4f254,person,false_negative,,
+ca28f275-cac4f254,person,false_negative,,
+ca28f275-cac4f254,person,false_negative,,
+ca28f275-cac4f254,traffic light,false_positive,0.2998439967632293,0.1701958427123643
+ca28f275-cac4f254,traffic light,false_negative,,
+ca28f275-cac4f254,traffic light,false_negative,,
+ca28f275-cac4f254,traffic light,false_negative,,
+ca28f275-cac4f254,traffic light,false_negative,,
+ca28f275-cac4f254,traffic light,false_negative,,
+ca28f275-cac4f254,traffic light,false_negative,,
+ca28f275-cac4f254,traffic light,false_negative,,
+ca28f275-cac4f254,traffic light,false_negative,,
+ca28f275-cac4f254,traffic light,false_negative,,
+ca28f275-cac4f254,traffic light,false_negative,,
+ca28f275-cac4f254,traffic light,false_negative,,
+ca28f275-cac4f254,traffic light,false_negative,,
+ca28f275-cac4f254,traffic light,false_negative,,
+ca28f275-cac4f254,traffic light,false_negative,,
+ca40ddd3-f81f28e9,bicycle,true_positive,0.2642056345939636,0.670672137900249
+ca40ddd3-f81f28e9,bicycle,false_negative,,
+ca40ddd3-f81f28e9,bicycle,false_negative,,
+ca40ddd3-f81f28e9,bicycle,false_negative,,
+ca40ddd3-f81f28e9,bicycle,false_negative,,
+ca40ddd3-f81f28e9,bicycle,false_negative,,
+ca40ddd3-f81f28e9,car,true_positive,0.820436418056488,0.8497008419319245
+ca40ddd3-f81f28e9,car,true_positive,0.6812068819999695,0.8760694895467395
+ca40ddd3-f81f28e9,car,true_positive,0.5450047850608826,0.7383726912363814
+ca40ddd3-f81f28e9,car,false_positive,0.2948680520057678,0.3818100836522738
+ca40ddd3-f81f28e9,car,false_negative,,
+ca40ddd3-f81f28e9,car,false_negative,,
+ca40ddd3-f81f28e9,car,false_negative,,
+ca40ddd3-f81f28e9,person,false_positive,0.5966677665710449,0.0
+ca40ddd3-f81f28e9,person,false_positive,0.2746223211288452,0.0
+ca40ddd3-f81f28e9,traffic light,false_negative,,
+ca40ddd3-f81f28e9,traffic light,false_negative,,
+ca656c47-e483f464,car,true_positive,0.8876200914382935,0.9000005083871794
+ca656c47-e483f464,car,true_positive,0.8240130543708801,0.8751931091085544
+ca656c47-e483f464,car,true_positive,0.5470086932182312,0.7788243952026112
+ca656c47-e483f464,car,true_positive,0.5321692824363708,0.8348852773606749
+ca656c47-e483f464,car,true_positive,0.523794412612915,0.8312852199118569
+ca656c47-e483f464,car,true_positive,0.3411349654197693,0.5991647135666761
+ca656c47-e483f464,car,true_positive,0.2840567827224731,0.6741504885823423
+ca656c47-e483f464,car,false_negative,,
+ca656c47-e483f464,car,false_negative,,
+ca656c47-e483f464,car,false_negative,,
+ca656c47-e483f464,car,false_negative,,
+ca656c47-e483f464,car,false_negative,,
+ca656c47-e483f464,car,false_negative,,
+ca656c47-e483f464,car,false_negative,,
+ca656c47-e483f464,car,false_negative,,
+ca656c47-e483f464,car,false_negative,,
+ca656c47-e483f464,car,false_negative,,
+ca656c47-e483f464,person,true_positive,0.8050248026847839,0.8235679913569737
+ca656c47-e483f464,person,true_positive,0.7865736484527588,0.7018704115013158
+ca679a1e-cee7f0bc,car,true_positive,0.7622801661491394,0.8892968364056849
+ca679a1e-cee7f0bc,car,true_positive,0.5848181247711182,0.8399200029206996

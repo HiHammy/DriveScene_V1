@@ -1,0 +1,14 @@
+tracker_type: bytetrack
+
+# Allow every detection admitted by YOLO at conf=0.15
+# to participate in first-stage association.
+track_high_thresh: 0.15
+
+# Allow detections admitted at conf=0.15 to start tracks.
+new_track_thresh: 0.15
+
+# Keep remaining ByteTrack settings at their defaults.
+track_low_thresh: 0.10
+track_buffer: 30
+match_thresh: 0.80
+fuse_score: true

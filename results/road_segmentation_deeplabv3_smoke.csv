@@ -1,0 +1,2 @@
+stage,stage_epoch,global_epoch,learning_rate,train_loss,validation_loss,pixel_accuracy,mean_iou,foreground_mean_iou,background_iou,drivable_iou,alternative_iou,lane_iou
+classifier_head,1,1,0.001,1.4299220383167266,1.3420307636260986,0.835768461227417,0.40536847710609436,0.2538639008998871,0.859882116317749,0.47106945514678955,0.2075563222169876,0.08296595513820648

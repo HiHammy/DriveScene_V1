@@ -1,0 +1,201 @@
+video_id,sequence_name,frame_count,weather,scene,timeofday
+1,b1c66a42-6f7d68ca,202,overcast,city street,daytime
+2,b1c81faa-3df17267,202,clear,highway,night
+3,b1c81faa-c80764c5,202,clear,highway,night
+4,b1c9c847-3bda4659,203,undefined,city street,daytime
+5,b1ca2e5d-84cf9134,203,clear,city street,night
+6,b1cac6a7-04e33135,106,rainy,city street,daytime
+7,b1cd1e94-549d0bfe,203,undefined,city street,daytime
+8,b1ceb32e-3f481b43,202,clear,city street,night
+9,b1ceb32e-51852abe,203,clear,city street,dawn/dusk
+10,b1cebfb7-284f5117,202,clear,highway,daytime
+11,b1d0091f-75824d0d,202,rainy,highway,daytime
+12,b1d0091f-f2c2d2ae,202,overcast,highway,daytime
+13,b1d0a191-03dcecc2,202,snowy,city street,daytime
+14,b1d0a191-06deb55d,202,snowy,city street,daytime
+15,b1d0a191-28f0e779,202,snowy,city street,daytime
+16,b1d0a191-2ed2269e,203,snowy,city street,daytime
+17,b1d0a191-5490450b,204,snowy,residential,daytime
+18,b1d0a191-65deaeef,202,snowy,city street,daytime
+19,b1d0a191-de8948f6,202,snowy,highway,daytime
+20,b1d10d08-5b108225,202,clear,city street,dawn/dusk
+21,b1d10d08-743fd86c,202,clear,city street,night
+22,b1d10d08-c35503b8,202,clear,city street,daytime
+23,b1d10d08-da110fcb,203,clear,city street,dawn/dusk
+24,b1d10d08-ec660956,202,snowy,residential,daytime
+25,b1d22449-117aa773,202,clear,highway,night
+26,b1d22449-15fb948f,202,clear,city street,night
+27,b1d22ed6-f1cac061,203,undefined,city street,daytime
+28,b1d3907b-2278601b,202,clear,city street,night
+29,b1d4b62c-60aab822,203,clear,residential,dawn/dusk
+30,b1d59b1f-a38aec79,203,clear,city street,dawn/dusk
+31,b1d7b3ac-0bdb47dc,202,clear,city street,dawn/dusk
+32,b1d7b3ac-36f2d3b7,202,clear,residential,daytime
+33,b1d7b3ac-5744370e,202,clear,city street,daytime
+34,b1d7b3ac-995f9d8a,203,clear,residential,daytime
+35,b1d7b3ac-9e14f05f,202,clear,residential,dawn/dusk
+36,b1d7b3ac-afa57f22,202,clear,residential,dawn/dusk
+37,b1d968b9-563405f4,203,overcast,city street,daytime
+38,b1d968b9-ce42734f,203,overcast,highway,dawn/dusk
+39,b1d971b4-ac67ca0d,199,overcast,residential,daytime
+40,b1d9e136-6c94ea3f,202,undefined,city street,daytime
+41,b1d9e136-9ab25cb3,202,undefined,city street,daytime
+42,b1dac7f7-6b2e0382,202,clear,city street,daytime
+43,b1db7e22-cfa74dc3,203,clear,city street,night
+44,b1dce572-c6a8cb5e,202,clear,residential,daytime
+45,b1dd58c1-8b546ba7,197,partly cloudy,city street,dawn/dusk
+46,b1df722f-57d21f3f,202,clear,highway,daytime
+47,b1df722f-5bcc3db7,202,clear,highway,daytime
+48,b1e0c01d-dd9e6e2f,202,overcast,city street,daytime
+49,b1e1a7b8-0aec80e8,203,rainy,city street,dawn/dusk
+50,b1e1a7b8-65ec7612,202,rainy,highway,daytime
+51,b1e1a7b8-a7426a97,203,rainy,highway,daytime
+52,b1e1a7b8-b397c445,202,rainy,city street,daytime
+53,b1e2346e-c5f98707,202,clear,highway,night
+54,b1e3e9f5-92377424,203,clear,residential,daytime
+55,b1e62c91-eca210a9,203,clear,residential,night
+56,b1e6efc0-2552cc5d,203,snowy,highway,daytime
+57,b1e88fd2-c1e4fd2b,202,clear,highway,night
+58,b1e8ad72-c3c79240,203,clear,highway,daytime
+59,b1e9ee0e-67e26f2e,203,rainy,parking lot,daytime
+60,b1ea0ae4-4f770228,202,partly cloudy,highway,daytime
+61,b1eb9133-5cc75c18,202,overcast,highway,dawn/dusk
+62,b1ebfc3c-740ec84a,203,clear,city street,night
+63,b1ebfc3c-cc9c2bb8,202,clear,city street,night
+64,b1ee702d-0ae1fc10,203,clear,city street,night
+65,b1ee702d-4a193906,203,clear,city street,night
+66,b1f022d3-45162c67,202,undefined,city street,daytime
+67,b1f0efd9-37a14dda,203,undefined,residential,dawn/dusk
+68,b1f0efd9-e900c6e5,202,clear,city street,daytime
+69,b1f20aa0-3401c3bf,202,clear,city street,night
+70,b1f20aa0-50213047,203,clear,city street,night
+71,b1f20aa0-6ef1db42,202,clear,city street,night
+72,b1f25ff6-1ddb7e43,203,partly cloudy,residential,daytime
+73,b1f4491b-07b32e8c,203,undefined,city street,daytime
+74,b1f4491b-09593e90,202,undefined,city street,undefined
+75,b1f4491b-16256d7c,202,undefined,city street,daytime
+76,b1f4491b-33824f31,202,partly cloudy,city street,daytime
+77,b1f4491b-846d8cb2,202,partly cloudy,highway,daytime
+78,b1f4491b-97465266,203,clear,city street,daytime
+79,b1f4491b-9958bd99,202,undefined,city street,daytime
+80,b1f4491b-bf7d513f,203,undefined,highway,daytime
+81,b1f4491b-cf446195,202,overcast,highway,daytime
+82,b1f4491b-d8d1459c,203,undefined,city street,daytime
+83,b1f4491b-dd8dfed5,203,overcast,highway,daytime
+84,b1f6c103-5ce1f3c6,203,clear,highway,night
+85,b1f6c103-8b75ea3e,202,clear,city street,night
+86,b1f6c103-b00e8aad,202,clear,city street,night
+87,b1f85377-44885085,203,overcast,highway,daytime
+88,b1fbaab8-68db7df7,202,clear,highway,dawn/dusk
+89,b1fbf878-b31a8293,203,clear,city street,night
+90,b1fc95c9-644e3c3f,202,undefined,city street,daytime
+91,b1fc95c9-cb2882c7,202,overcast,city street,daytime
+92,b1ff4656-0435391e,202,overcast,city street,daytime
+93,b1ff4656-94ee8536,203,clear,highway,daytime
+94,b1ff4656-ebcfeb35,203,overcast,city street,daytime
+95,b200b84e-4a792877,203,clear,city street,night
+96,b200e97a-bf074435,202,overcast,residential,daytime
+97,b20234fd-822029be,202,clear,city street,night
+98,b202cae2-672e61c5,203,clear,highway,daytime
+99,b202cae2-f46c74a6,202,clear,city street,daytime
+100,b2036451-aa924fd1,202,rainy,residential,dawn/dusk
+101,b204a5c1-05981158,102,snowy,city street,daytime
+102,b204a5c1-064b0040,202,snowy,city street,daytime
+103,b204a5c1-fa3d5b88,202,snowy,city street,daytime
+104,b205eb4d-f84aaa1a,202,clear,highway,daytime
+105,b2064e61-2beadd45,203,rainy,highway,night
+106,b206a78b-99f405ab,202,clear,city street,night
+107,b2080dc7-f9b98a5f,202,clear,city street,night
+108,b20841f9-cef732d5,203,clear,highway,daytime
+109,b20b69d2-64b9cdb8,203,clear,highway,daytime
+110,b20b69d2-650e674d,202,clear,residential,daytime
+111,b20b69d2-6e2b9e73,203,clear,highway,daytime
+112,b20b69d2-7767e6b6,203,clear,city street,daytime
+113,b20b69d2-bd242bf0,203,clear,highway,daytime
+114,b20b69d2-ca16c907,203,clear,highway,daytime
+115,b20b69d2-e31380a7,202,clear,highway,daytime
+116,b20b69d2-ffc1d6af,203,clear,residential,daytime
+117,b20b9c19-91e01a50,202,overcast,highway,daytime
+118,b20d494a-cdebe83e,203,clear,highway,daytime
+119,b20e291a-32ac11c1,202,undefined,city street,daytime
+120,b20e291a-6012d836,203,clear,residential,daytime
+121,b20eae11-149766ce,203,rainy,city street,night
+122,b20eae11-18cd8ca2,202,rainy,highway,night
+123,b20eae11-6817ba7a,202,rainy,city street,night
+124,b20ff95c-b9444127,102,clear,city street,daytime
+125,b2102d00-5eb86b71,202,clear,city street,night
+126,b2102d00-a8c09be1,202,clear,city street,night
+127,b2131b7b-e58faab7,202,clear,city street,night
+128,b213e4eb-09c01a17,202,partly cloudy,city street,daytime
+129,b214d1e1-f248c616,200,clear,city street,night
+130,b21547c1-73e457f8,203,clear,residential,night
+131,b21547c1-796757ac,202,clear,city street,night
+132,b2156f8e-72e1547c,202,rainy,highway,daytime
+133,b215943a-10e44587,203,undefined,city street,daytime
+134,b216243d-55963da2,103,clear,city street,night
+135,b216243d-ad4306b9,103,clear,city street,dawn/dusk
+136,b2169b74-fa197951,203,clear,highway,daytime
+137,b21742c2-0e7a2b57,202,undefined,city street,daytime
+138,b21742c2-18d3463a,202,undefined,city street,daytime
+139,b2194b15-1825056a,203,clear,city street,night
+140,b21bfb83-ea32f716,202,clear,city street,night
+141,b21c68e6-65674a17,203,clear,city street,night
+142,b21c86ac-0dc77d82,202,overcast,city street,dawn/dusk
+143,b21c86ac-2eb7ba16,203,partly cloudy,city street,dawn/dusk
+144,b21c86ac-71205084,202,overcast,city street,dawn/dusk
+145,b21d5efb-5e2cd743,202,clear,city street,night
+146,b2208b0f-2796a692,203,clear,city street,daytime
+147,b229488e-e4714bb7,202,clear,highway,night
+148,b22a4d9f-48b2e986,203,partly cloudy,highway,daytime
+149,b22a4d9f-73cc8810,203,partly cloudy,city street,daytime
+150,b22e02cd-6af68e18,202,clear,city street,night
+151,b22f385b-5d7e5202,202,overcast,city street,daytime
+152,b230132b-ff8f2719,203,clear,city street,night
+153,b230a7b2-c881c382,203,clear,city street,night
+154,b231a630-c4522992,202,clear,city street,daytime
+155,b232c7c9-d251d9ee,202,undefined,city street,daytime
+156,b2331b83-648e56ca,202,clear,highway,night
+157,b2331b83-a28e6b57,203,clear,city street,daytime
+158,b23493b1-3200de1c,202,partly cloudy,city street,daytime
+159,b237db93-fab44bf2,203,snowy,highway,daytime
+160,b23a79d1-43dfeecd,203,clear,highway,night
+161,b23a79d1-e434acaa,203,partly cloudy,highway,dawn/dusk
+162,b23adb0d-72704b27,202,clear,highway,night
+163,b23adb0d-8a7aaced,203,clear,city street,night
+164,b23b2649-1a78948d,202,partly cloudy,city street,daytime
+165,b23b2649-6af03cd5,203,overcast,residential,daytime
+166,b23b2649-8349d2a1,202,overcast,gas stations,daytime
+167,b23bb45f-ddeea1d8,203,undefined,undefined,daytime
+168,b23c9e00-b425de1b,202,clear,highway,night
+169,b23f7012-32d284ce,203,rainy,city street,night
+170,b23f7012-fab06dac,202,rainy,city street,night
+171,b23fe89b-c704fe97,203,clear,highway,night
+172,b24071b8-b3ee1196,202,overcast,city street,daytime
+173,b2408e45-984ba5aa,203,overcast,highway,daytime
+174,b242929f-3051abca,202,snowy,highway,daytime
+175,b242f6b2-0033bdfb,202,clear,city street,night
+176,b242f6b2-99d2f2c1,203,clear,city street,night
+177,b242f6b2-eaa39345,202,clear,city street,night
+178,b242f6b2-f5da110f,202,clear,city street,night
+179,b24380ab-63272e5a,202,clear,city street,night
+180,b24380ab-6dbeb908,202,rainy,highway,night
+181,b24c9ee6-e43a6e8b,202,clear,highway,night
+182,b24ca67a-594d7d3c,202,clear,highway,night
+183,b24d283f-33783d1b,202,overcast,city street,daytime
+184,b24f03f7-ff66eaca,202,clear,city street,night
+185,b24f7455-e8c55d6a,202,clear,city street,daytime
+186,b2505382-1423f56a,202,clear,city street,night
+187,b2505382-272e7823,202,clear,city street,night
+188,b2505382-2905b23c,202,clear,city street,night
+189,b2505382-549785d3,202,clear,city street,night
+190,b2505382-de5238f0,202,clear,city street,night
+191,b250fb0c-01a1b8d3,202,clear,city street,daytime
+192,b251064f-30002542,202,overcast,highway,daytime
+193,b251064f-4696b75e,202,overcast,highway,daytime
+194,b251064f-5f6b663e,203,overcast,city street,daytime
+195,b251064f-8d92db81,202,clear,city street,daytime
+196,b251064f-e7a165fd,202,undefined,city street,daytime
+197,b251b746-00138418,203,clear,city street,night
+198,b255cd6c-0bdf0ac7,202,snowy,highway,night
+199,b255cd6c-2f889586,203,snowy,city street,daytime
+200,b255cd6c-5ccba454,203,snowy,highway,night

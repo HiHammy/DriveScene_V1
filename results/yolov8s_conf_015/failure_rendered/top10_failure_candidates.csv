@@ -1,0 +1,11 @@
+sample_id,gt_count,pred_count,true_positives,false_positives,false_negatives,precision,recall,weather,scene,time_of_day,image_path,label_path,failure_score
+bcf55067-920ad457,45,19,11,8,34,0.5789473684210527,0.2444444444444444,clear,residential,daytime,data/bdd100k_sample/images/val/bcf55067-920ad457.jpg,data/bdd100k_sample/labels/detection/bcf55067-920ad457.json,76
+c1557ff7-0103f652,37,10,7,3,30,0.7,0.1891891891891892,clear,city street,night,data/bdd100k_sample/images/val/c1557ff7-0103f652.jpg,data/bdd100k_sample/labels/detection/c1557ff7-0103f652.json,63
+bdd0049d-8c592c39,43,36,20,16,23,0.5555555555555556,0.4651162790697674,clear,city street,daytime,data/bdd100k_sample/images/val/bdd0049d-8c592c39.jpg,data/bdd100k_sample/labels/detection/bdd0049d-8c592c39.json,62
+b7e98aaf-df117cd8,30,19,7,12,23,0.3684210526315789,0.2333333333333333,clear,residential,night,data/bdd100k_sample/images/val/b7e98aaf-df117cd8.jpg,data/bdd100k_sample/labels/detection/b7e98aaf-df117cd8.json,58
+c7922063-76dde2db,36,15,10,5,26,0.6666666666666666,0.2777777777777778,overcast,city street,daytime,data/bdd100k_sample/images/val/c7922063-76dde2db.jpg,data/bdd100k_sample/labels/detection/c7922063-76dde2db.json,57
+bb97c366-2adf3cdc,35,22,12,10,23,0.5454545454545454,0.3428571428571428,overcast,city street,daytime,data/bdd100k_sample/images/val/bb97c366-2adf3cdc.jpg,data/bdd100k_sample/labels/detection/bb97c366-2adf3cdc.json,56
+c1ed2bc1-883eb236,31,20,9,11,22,0.45,0.2903225806451613,snowy,city street,night,data/bdd100k_sample/images/val/c1ed2bc1-883eb236.jpg,data/bdd100k_sample/labels/detection/c1ed2bc1-883eb236.json,55
+b803d91d-17b149ce,40,29,18,11,22,0.6206896551724138,0.45,snowy,city street,daytime,data/bdd100k_sample/images/val/b803d91d-17b149ce.jpg,data/bdd100k_sample/labels/detection/b803d91d-17b149ce.json,55
+bcd37eef-1b958ae3,29,17,7,10,22,0.4117647058823529,0.2413793103448276,clear,highway,night,data/bdd100k_sample/images/val/bcd37eef-1b958ae3.jpg,data/bdd100k_sample/labels/detection/bcd37eef-1b958ae3.json,54
+b43bcc83-c97d569e,32,23,11,12,21,0.4782608695652174,0.34375,partly cloudy,city street,daytime,data/bdd100k_sample/images/val/b43bcc83-c97d569e.jpg,data/bdd100k_sample/labels/detection/b43bcc83-c97d569e.json,54

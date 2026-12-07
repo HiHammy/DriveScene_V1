@@ -1,0 +1,2 @@
+model,group,sequence_count,frames_evaluated,ground_truth_boxes_evaluated,true_positives,false_positives,false_negatives,precision,recall,f1,mean_matched_iou_weighted,ground_truth_tracks,matched_ground_truth_tracks,total_id_switches,id_switches_per_matched_track,id_switches_per_1000_gt_boxes,mean_track_coverage_macro,mean_track_consistency_macro
+yolov8m,all_sequences,12,2316,27922,13904,1800,14018,0.8853795211411105,0.4979585989542296,0.6374180534543621,0.7845766027765891,1215,778,1265,1.6259640102827764,45.30477759472817,0.3594453824900658,0.7824396333183947

@@ -1,0 +1,2 @@
+frames_evaluated,true_positives,false_positives,false_negatives,precision,recall,f1,mean_matched_iou,ground_truth_tracks,matched_ground_truth_tracks,total_id_switches,mean_track_coverage,mean_track_consistency,ground_truth_rows_loaded_before_ignore,ground_truth_rows_ignored,prediction_rows_loaded_before_mapping,prediction_rows_skipped,iou_threshold,ignored_gt_classes
+202,1781,215,2440,0.8922845691382766,0.421937929400616,0.5729451503940808,0.7609491570624877,144,100,227,0.3459071071192257,0.750226778554071,4221,0,1996,0,0.5,rider

@@ -1,0 +1,32 @@
+Sample ID: bdd0049d-8c592c39
+Scene: city street
+Weather: clear
+Time of day: daytime
+
+Overall:
+  GT objects: 43
+  YOLO predictions: 36
+  True positives: 20
+  False positives: 16
+  False negatives: 23
+  Precision: 0.556
+  Recall: 0.465
+
+True positives by class:
+  person: 12
+  car: 5
+  traffic light: 2
+  truck: 1
+
+False negatives (missed objects) by class:
+  traffic light: 11
+  person: 7
+  car: 4
+  truck: 1
+
+False positives by class:
+  person: 6
+  car: 4
+  traffic light: 3
+  bicycle: 2
+  motorcycle: 1

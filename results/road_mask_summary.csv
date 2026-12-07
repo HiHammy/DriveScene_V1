@@ -1,0 +1,201 @@
+sample_id,mask_path,unique_values,drivable_polygons,alternative_polygons,lane_polylines
+b1ceb32e-3f481b43,data/bdd100k_sample/masks/road/b1ceb32e-3f481b43_road_mask.png,"[0, 1, 3]",1,0,6
+b1dce572-c6a8cb5e,data/bdd100k_sample/masks/road/b1dce572-c6a8cb5e_road_mask.png,"[0, 1, 3]",1,0,7
+b1ff4656-ebcfeb35,data/bdd100k_sample/masks/road/b1ff4656-ebcfeb35_road_mask.png,"[0, 1, 3]",1,0,8
+b205eb4d-f84aaa1a,data/bdd100k_sample/masks/road/b205eb4d-f84aaa1a_road_mask.png,"[0, 1, 2, 3]",1,2,7
+b23f7012-32d284ce,data/bdd100k_sample/masks/road/b23f7012-32d284ce_road_mask.png,"[0, 1]",1,0,0
+b2778280-4179c4af,data/bdd100k_sample/masks/road/b2778280-4179c4af_road_mask.png,"[0, 1, 2, 3]",1,2,6
+b284c0e8-b813f3cf,data/bdd100k_sample/masks/road/b284c0e8-b813f3cf_road_mask.png,"[0, 1, 2, 3]",1,3,11
+b2b70230-bad4ff6e,data/bdd100k_sample/masks/road/b2b70230-bad4ff6e_road_mask.png,"[0, 1, 2, 3]",1,4,8
+b2c88d3b-1c1ad881,data/bdd100k_sample/masks/road/b2c88d3b-1c1ad881_road_mask.png,"[0, 1, 2, 3]",1,2,11
+b2edfbf5-e0fc7810,data/bdd100k_sample/masks/road/b2edfbf5-e0fc7810_road_mask.png,"[0, 1, 3]",1,0,3
+b3079ec6-df7b2d92,data/bdd100k_sample/masks/road/b3079ec6-df7b2d92_road_mask.png,"[0, 1, 3]",1,0,3
+b30b460d-73d12a29,data/bdd100k_sample/masks/road/b30b460d-73d12a29_road_mask.png,"[0, 1]",1,0,0
+b394dd7a-db2b62a1,data/bdd100k_sample/masks/road/b394dd7a-db2b62a1_road_mask.png,"[0, 1, 2, 3]",1,1,20
+b39ffdda-eec0cc38,data/bdd100k_sample/masks/road/b39ffdda-eec0cc38_road_mask.png,"[0, 1, 2, 3]",1,2,19
+b3a9281a-74ae5b60,data/bdd100k_sample/masks/road/b3a9281a-74ae5b60_road_mask.png,"[0, 1, 3]",1,0,6
+b41ace08-c8468690,data/bdd100k_sample/masks/road/b41ace08-c8468690_road_mask.png,"[0, 1, 2, 3]",1,2,9
+b42df626-3c4d9bfd,data/bdd100k_sample/masks/road/b42df626-3c4d9bfd_road_mask.png,"[0, 1, 2, 3]",1,2,12
+b43bcc83-c97d569e,data/bdd100k_sample/masks/road/b43bcc83-c97d569e_road_mask.png,"[0, 2, 3]",0,1,10
+b46d2f57-82953e7a,data/bdd100k_sample/masks/road/b46d2f57-82953e7a_road_mask.png,"[0, 1, 3]",1,0,14
+b4715825-7c265849,data/bdd100k_sample/masks/road/b4715825-7c265849_road_mask.png,"[0, 1, 3]",1,0,4
+b4888487-83bb5db4,data/bdd100k_sample/masks/road/b4888487-83bb5db4_road_mask.png,"[0, 1, 3]",1,0,3
+b4a2565f-3fc0ab61,data/bdd100k_sample/masks/road/b4a2565f-3fc0ab61_road_mask.png,"[0, 1, 2, 3]",1,2,7
+b4a8ec73-0c39599d,data/bdd100k_sample/masks/road/b4a8ec73-0c39599d_road_mask.png,"[0, 1, 2, 3]",1,2,9
+b4aefa17-2444bcc7,data/bdd100k_sample/masks/road/b4aefa17-2444bcc7_road_mask.png,"[0, 2, 3]",0,1,19
+b4b09f5b-11633a17,data/bdd100k_sample/masks/road/b4b09f5b-11633a17_road_mask.png,"[0, 1, 2, 3]",1,1,12
+b4f9f50c-35823e7c,data/bdd100k_sample/masks/road/b4f9f50c-35823e7c_road_mask.png,"[0, 1]",1,0,0
+b4fa53bd-ca8d0317,data/bdd100k_sample/masks/road/b4fa53bd-ca8d0317_road_mask.png,"[0, 2, 3]",0,2,3
+b5032e1d-d2f24352,data/bdd100k_sample/masks/road/b5032e1d-d2f24352_road_mask.png,"[0, 1, 2, 3]",1,2,14
+b5465c6e-0aad0ec3,data/bdd100k_sample/masks/road/b5465c6e-0aad0ec3_road_mask.png,"[0, 1, 3]",1,0,6
+b5479087-2e92b8f5,data/bdd100k_sample/masks/road/b5479087-2e92b8f5_road_mask.png,"[0, 1, 2, 3]",1,1,12
+b56edcfa-49d5dd9e,data/bdd100k_sample/masks/road/b56edcfa-49d5dd9e_road_mask.png,"[0, 1, 2, 3]",1,2,12
+b57b9ee8-3e089c95,data/bdd100k_sample/masks/road/b57b9ee8-3e089c95_road_mask.png,"[0, 1, 2, 3]",1,2,7
+b585f637-93030b36,data/bdd100k_sample/masks/road/b585f637-93030b36_road_mask.png,"[0, 1, 3]",1,0,1
+b5a4b486-dde596cb,data/bdd100k_sample/masks/road/b5a4b486-dde596cb_road_mask.png,"[0, 1, 2, 3]",1,3,11
+b5cd3939-4a911068,data/bdd100k_sample/masks/road/b5cd3939-4a911068_road_mask.png,"[0, 3]",0,0,5
+b5dd20c5-250725fa,data/bdd100k_sample/masks/road/b5dd20c5-250725fa_road_mask.png,"[0, 1, 3]",1,0,5
+b5dd20c5-ed2da652,data/bdd100k_sample/masks/road/b5dd20c5-ed2da652_road_mask.png,"[0, 1, 3]",1,0,4
+b605d5d8-aec799ca,data/bdd100k_sample/masks/road/b605d5d8-aec799ca_road_mask.png,"[0, 1, 3]",1,0,4
+b62279e2-257b5cc0,data/bdd100k_sample/masks/road/b62279e2-257b5cc0_road_mask.png,"[0, 1, 2, 3]",1,1,5
+b63b1c14-f01a2f6b,data/bdd100k_sample/masks/road/b63b1c14-f01a2f6b_road_mask.png,"[0, 1, 3]",1,0,9
+b641595b-a1ea9ccc,data/bdd100k_sample/masks/road/b641595b-a1ea9ccc_road_mask.png,"[0, 1, 3]",1,0,8
+b645271a-42c7ec52,data/bdd100k_sample/masks/road/b645271a-42c7ec52_road_mask.png,"[0, 2, 3]",0,1,22
+b6658d33-fe2d18f8,data/bdd100k_sample/masks/road/b6658d33-fe2d18f8_road_mask.png,"[0, 1, 3]",1,0,1
+b6aeb288-6615a6dc,data/bdd100k_sample/masks/road/b6aeb288-6615a6dc_road_mask.png,"[0, 1, 3]",1,0,6
+b6d82c09-389f4f78,data/bdd100k_sample/masks/road/b6d82c09-389f4f78_road_mask.png,"[0, 1, 2, 3]",1,2,9
+b6decb24-3f0404d4,data/bdd100k_sample/masks/road/b6decb24-3f0404d4_road_mask.png,"[0, 2, 3]",0,1,8
+b6ff1331-f6d3fba8,data/bdd100k_sample/masks/road/b6ff1331-f6d3fba8_road_mask.png,"[0, 1, 2, 3]",1,2,8
+b75da19e-a1d997ec,data/bdd100k_sample/masks/road/b75da19e-a1d997ec_road_mask.png,"[0, 1, 2, 3]",1,2,6
+b764f1b2-7ce1c79f,data/bdd100k_sample/masks/road/b764f1b2-7ce1c79f_road_mask.png,"[0, 3]",0,0,13
+b766079c-62ff02f3,data/bdd100k_sample/masks/road/b766079c-62ff02f3_road_mask.png,"[0, 2, 3]",0,1,5
+b7872bf3-ddf64f77,data/bdd100k_sample/masks/road/b7872bf3-ddf64f77_road_mask.png,"[0, 1, 2, 3]",1,1,4
+b7e98aaf-df117cd8,data/bdd100k_sample/masks/road/b7e98aaf-df117cd8_road_mask.png,"[0, 1, 3]",1,0,9
+b803d91d-17b149ce,data/bdd100k_sample/masks/road/b803d91d-17b149ce_road_mask.png,"[0, 1, 3]",1,0,3
+b82f91d7-7c84fdc5,data/bdd100k_sample/masks/road/b82f91d7-7c84fdc5_road_mask.png,"[0, 1, 3]",1,0,2
+b83ec6be-953a634b,data/bdd100k_sample/masks/road/b83ec6be-953a634b_road_mask.png,"[0, 1, 3]",1,0,3
+b84146a1-a5f588ef,data/bdd100k_sample/masks/road/b84146a1-a5f588ef_road_mask.png,"[0, 1, 2, 3]",1,3,7
+b851c0af-7345afd1,data/bdd100k_sample/masks/road/b851c0af-7345afd1_road_mask.png,"[0, 1, 3]",1,0,2
+b85d7504-1eef8eea,data/bdd100k_sample/masks/road/b85d7504-1eef8eea_road_mask.png,"[0, 1, 2, 3]",1,1,8
+b869965a-88ad8b77,data/bdd100k_sample/masks/road/b869965a-88ad8b77_road_mask.png,"[0, 1, 2, 3]",1,2,6
+b87ca2c5-c3c18e68,data/bdd100k_sample/masks/road/b87ca2c5-c3c18e68_road_mask.png,"[0, 3]",0,0,15
+b8c0d4a5-0b8ec726,data/bdd100k_sample/masks/road/b8c0d4a5-0b8ec726_road_mask.png,"[0, 1, 2, 3]",1,2,9
+b928271b-fe5cc5d1,data/bdd100k_sample/masks/road/b928271b-fe5cc5d1_road_mask.png,"[0, 1, 2, 3]",1,4,10
+b9ca94a2-7f349303,data/bdd100k_sample/masks/road/b9ca94a2-7f349303_road_mask.png,"[0, 1, 3]",1,0,7
+ba122c97-69a4038b,data/bdd100k_sample/masks/road/ba122c97-69a4038b_road_mask.png,"[0, 1, 3]",1,0,1
+ba147ca3-583de3f4,data/bdd100k_sample/masks/road/ba147ca3-583de3f4_road_mask.png,"[0, 1, 3]",1,0,1
+ba36b0a9-6c380330,data/bdd100k_sample/masks/road/ba36b0a9-6c380330_road_mask.png,"[0, 1, 2, 3]",1,3,14
+ba9e2861-004544a0,data/bdd100k_sample/masks/road/ba9e2861-004544a0_road_mask.png,"[0, 1, 2, 3]",1,2,7
+bab0332c-a7074812,data/bdd100k_sample/masks/road/bab0332c-a7074812_road_mask.png,"[0, 1, 2, 3]",1,2,4
+bab692c9-35904fdb,data/bdd100k_sample/masks/road/bab692c9-35904fdb_road_mask.png,"[0, 1, 2, 3]",1,1,4
+bab9f7f7-1cc4e542,data/bdd100k_sample/masks/road/bab9f7f7-1cc4e542_road_mask.png,"[0, 1, 2, 3]",1,1,1
+bae47c98-102dd98e,data/bdd100k_sample/masks/road/bae47c98-102dd98e_road_mask.png,"[0, 1, 2, 3]",1,1,7
+bafad57f-2e29ac87,data/bdd100k_sample/masks/road/bafad57f-2e29ac87_road_mask.png,"[0, 1, 2, 3]",1,2,11
+bb0479a0-b3c8e0ea,data/bdd100k_sample/masks/road/bb0479a0-b3c8e0ea_road_mask.png,"[0, 3]",0,0,1
+bb0c13d5-3a2adbe3,data/bdd100k_sample/masks/road/bb0c13d5-3a2adbe3_road_mask.png,"[0, 2, 3]",0,1,10
+bb123691-777cee95,data/bdd100k_sample/masks/road/bb123691-777cee95_road_mask.png,"[0, 1, 3]",1,0,7
+bb160b7f-0553000b,data/bdd100k_sample/masks/road/bb160b7f-0553000b_road_mask.png,"[0, 3]",0,0,2
+bb2f678a-af43ed71,data/bdd100k_sample/masks/road/bb2f678a-af43ed71_road_mask.png,"[0, 1, 3]",1,0,3
+bb3d0123-3c8183bd,data/bdd100k_sample/masks/road/bb3d0123-3c8183bd_road_mask.png,"[0, 1, 3]",1,0,14
+bb69d2b0-fc67c3d9,data/bdd100k_sample/masks/road/bb69d2b0-fc67c3d9_road_mask.png,"[0, 1, 3]",1,0,4
+bb76c63a-f232154d,data/bdd100k_sample/masks/road/bb76c63a-f232154d_road_mask.png,"[0, 1, 2, 3]",1,1,4
+bb7792f1-e7ef3677,data/bdd100k_sample/masks/road/bb7792f1-e7ef3677_road_mask.png,"[0, 1, 3]",1,0,5
+bb856696-8aa6a20a,data/bdd100k_sample/masks/road/bb856696-8aa6a20a_road_mask.png,"[0, 1, 3]",1,0,8
+bb9712ba-8ec90d89,data/bdd100k_sample/masks/road/bb9712ba-8ec90d89_road_mask.png,"[0, 1, 3]",1,0,13
+bb97c366-2adf3cdc,data/bdd100k_sample/masks/road/bb97c366-2adf3cdc_road_mask.png,"[0, 1, 3]",1,0,20
+bbd20d96-3f8c363a,data/bdd100k_sample/masks/road/bbd20d96-3f8c363a_road_mask.png,"[0, 1, 3]",1,0,13
+bbe7c596-88457d26,data/bdd100k_sample/masks/road/bbe7c596-88457d26_road_mask.png,"[0, 1, 3]",1,0,1
+bc07bbae-a3783fe4,data/bdd100k_sample/masks/road/bc07bbae-a3783fe4_road_mask.png,"[0, 1, 2, 3]",1,2,17
+bc07d865-b2971089,data/bdd100k_sample/masks/road/bc07d865-b2971089_road_mask.png,"[0, 1, 2, 3]",1,2,13
+bc19c993-c0a0f85f,data/bdd100k_sample/masks/road/bc19c993-c0a0f85f_road_mask.png,"[0, 1, 2, 3]",1,2,16
+bc2552ff-c72260e0,data/bdd100k_sample/masks/road/bc2552ff-c72260e0_road_mask.png,"[0, 1, 2, 3]",1,3,22
+bc5e32e9-f71674c4,data/bdd100k_sample/masks/road/bc5e32e9-f71674c4_road_mask.png,"[0, 1, 2, 3]",1,2,18
+bcbc98a8-5f8e6e4f,data/bdd100k_sample/masks/road/bcbc98a8-5f8e6e4f_road_mask.png,"[0, 1, 2, 3]",1,1,23
+bcbfbfb8-297deca0,data/bdd100k_sample/masks/road/bcbfbfb8-297deca0_road_mask.png,"[0, 1, 2, 3]",1,2,8
+bcd37eef-1b958ae3,data/bdd100k_sample/masks/road/bcd37eef-1b958ae3_road_mask.png,"[0, 1, 2, 3]",1,3,9
+bcd900a7-02adf687,data/bdd100k_sample/masks/road/bcd900a7-02adf687_road_mask.png,"[0, 1, 3]",1,0,9
+bcde71de-1bf86b19,data/bdd100k_sample/masks/road/bcde71de-1bf86b19_road_mask.png,"[0, 1, 2, 3]",1,3,13
+bcef7536-5c2e5a49,data/bdd100k_sample/masks/road/bcef7536-5c2e5a49_road_mask.png,"[0, 1, 3]",1,0,1
+bcf55067-920ad457,data/bdd100k_sample/masks/road/bcf55067-920ad457_road_mask.png,"[0, 1, 2, 3]",1,2,12
+bcfdd6af-698c03e3,data/bdd100k_sample/masks/road/bcfdd6af-698c03e3_road_mask.png,"[0, 1, 2, 3]",1,2,9
+bd1b8b79-16ecdafa,data/bdd100k_sample/masks/road/bd1b8b79-16ecdafa_road_mask.png,"[0, 1, 2, 3]",1,1,22
+bd50478a-4eb79ba3,data/bdd100k_sample/masks/road/bd50478a-4eb79ba3_road_mask.png,"[0, 1, 3]",1,0,18
+bd60211c-07f21245,data/bdd100k_sample/masks/road/bd60211c-07f21245_road_mask.png,"[0, 1, 3]",1,0,2
+bd605431-86ad04a8,data/bdd100k_sample/masks/road/bd605431-86ad04a8_road_mask.png,"[0, 1, 2, 3]",1,1,2
+bd626633-ad3626a7,data/bdd100k_sample/masks/road/bd626633-ad3626a7_road_mask.png,"[0, 1, 3]",1,0,11
+bdd0049d-8c592c39,data/bdd100k_sample/masks/road/bdd0049d-8c592c39_road_mask.png,"[0, 1, 2, 3]",1,1,24
+bdf8fcad-f9afb0af,data/bdd100k_sample/masks/road/bdf8fcad-f9afb0af_road_mask.png,"[0, 1, 2, 3]",1,1,23
+bdfd3a09-7a86654b,data/bdd100k_sample/masks/road/bdfd3a09-7a86654b_road_mask.png,"[0, 1, 2, 3]",1,1,4
+be377d8f-7c22e445,data/bdd100k_sample/masks/road/be377d8f-7c22e445_road_mask.png,"[0, 1, 3]",1,0,2
+be8bceff-efda56f8,data/bdd100k_sample/masks/road/be8bceff-efda56f8_road_mask.png,"[0, 1, 3]",1,0,1
+beb53c44-f3619124,data/bdd100k_sample/masks/road/beb53c44-f3619124_road_mask.png,"[0, 1, 2, 3]",1,1,12
+bed3db3f-f0ce3c29,data/bdd100k_sample/masks/road/bed3db3f-f0ce3c29_road_mask.png,"[0, 1, 2, 3]",1,3,16
+bedd1376-090caeff,data/bdd100k_sample/masks/road/bedd1376-090caeff_road_mask.png,"[0, 1, 3]",1,0,13
+bf293835-27fe9270,data/bdd100k_sample/masks/road/bf293835-27fe9270_road_mask.png,"[0, 1, 3]",1,0,18
+bf2c174a-547a550a,data/bdd100k_sample/masks/road/bf2c174a-547a550a_road_mask.png,"[0, 1, 3]",1,0,10
+bfb4dfcd-2f987f2b,data/bdd100k_sample/masks/road/bfb4dfcd-2f987f2b_road_mask.png,"[0, 1, 3]",1,0,1
+bfc5dbe7-792c876f,data/bdd100k_sample/masks/road/bfc5dbe7-792c876f_road_mask.png,"[0, 1, 2, 3]",1,1,14
+bfe587eb-6335f4b3,data/bdd100k_sample/masks/road/bfe587eb-6335f4b3_road_mask.png,"[0, 1, 2, 3]",1,3,12
+bfe587eb-9394a16a,data/bdd100k_sample/masks/road/bfe587eb-9394a16a_road_mask.png,"[0, 1, 2, 3]",1,1,5
+c0035eda-6e1b34d6,data/bdd100k_sample/masks/road/c0035eda-6e1b34d6_road_mask.png,"[0, 1, 2, 3]",1,3,18
+c07ceafc-344c73cd,data/bdd100k_sample/masks/road/c07ceafc-344c73cd_road_mask.png,"[0, 1, 2, 3]",1,1,11
+c09f3c10-25c675f4,data/bdd100k_sample/masks/road/c09f3c10-25c675f4_road_mask.png,"[0, 1, 3]",1,0,6
+c0be0e03-063c7cf7,data/bdd100k_sample/masks/road/c0be0e03-063c7cf7_road_mask.png,"[0, 1, 3]",1,0,6
+c0c23a94-d914f7ec,data/bdd100k_sample/masks/road/c0c23a94-d914f7ec_road_mask.png,"[0, 1, 2, 3]",1,3,14
+c0c9ec9a-ce2ae421,data/bdd100k_sample/masks/road/c0c9ec9a-ce2ae421_road_mask.png,"[0, 1, 2, 3]",1,1,4
+c0dc9cd3-ff30805f,data/bdd100k_sample/masks/road/c0dc9cd3-ff30805f_road_mask.png,"[0, 1, 3]",1,0,12
+c1059f09-10ccdbd4,data/bdd100k_sample/masks/road/c1059f09-10ccdbd4_road_mask.png,"[0, 1, 2, 3]",1,2,19
+c12ea027-1f29fc11,data/bdd100k_sample/masks/road/c12ea027-1f29fc11_road_mask.png,"[0, 1, 3]",1,0,10
+c1362f73-3bafc956,data/bdd100k_sample/masks/road/c1362f73-3bafc956_road_mask.png,"[0, 1, 3]",1,0,9
+c1557ff7-0103f652,data/bdd100k_sample/masks/road/c1557ff7-0103f652_road_mask.png,"[0, 1, 2, 3]",1,1,15
+c159a842-7a45f3d9,data/bdd100k_sample/masks/road/c159a842-7a45f3d9_road_mask.png,"[0, 1, 2, 3]",1,2,4
+c15c29a5-6881956e,data/bdd100k_sample/masks/road/c15c29a5-6881956e_road_mask.png,"[0, 1, 2, 3]",1,2,9
+c15c29a5-b3da941e,data/bdd100k_sample/masks/road/c15c29a5-b3da941e_road_mask.png,"[0, 1, 3]",1,0,1
+c174a2be-b32a8285,data/bdd100k_sample/masks/road/c174a2be-b32a8285_road_mask.png,"[0, 1, 3]",1,0,16
+c18b5a00-f7a987d8,data/bdd100k_sample/masks/road/c18b5a00-f7a987d8_road_mask.png,"[0, 1, 2, 3]",1,2,4
+c1ed2bc1-883eb236,data/bdd100k_sample/masks/road/c1ed2bc1-883eb236_road_mask.png,"[0, 2, 3]",0,1,2
+c1f9f357-ab0da339,data/bdd100k_sample/masks/road/c1f9f357-ab0da339_road_mask.png,"[0, 1, 2, 3]",1,1,3
+c1fbed4d-18be096c,data/bdd100k_sample/masks/road/c1fbed4d-18be096c_road_mask.png,"[0, 1, 3]",1,0,8
+c20ae70f-0e43133b,data/bdd100k_sample/masks/road/c20ae70f-0e43133b_road_mask.png,"[0, 1, 2, 3]",1,1,6
+c2f06deb-e3f1630a,data/bdd100k_sample/masks/road/c2f06deb-e3f1630a_road_mask.png,"[0, 1, 2, 3]",1,1,12
+c308561a-7b825f0b,data/bdd100k_sample/masks/road/c308561a-7b825f0b_road_mask.png,"[0, 1, 2, 3]",1,1,12
+c30f013a-9e9fe3ce,data/bdd100k_sample/masks/road/c30f013a-9e9fe3ce_road_mask.png,"[0, 1, 2, 3]",1,1,25
+c315b14e-429b1108,data/bdd100k_sample/masks/road/c315b14e-429b1108_road_mask.png,"[0, 1, 2, 3]",1,2,30
+c31aa396-beb4f81b,data/bdd100k_sample/masks/road/c31aa396-beb4f81b_road_mask.png,"[0, 1, 3]",1,0,4
+c342b42d-09b85192,data/bdd100k_sample/masks/road/c342b42d-09b85192_road_mask.png,"[0, 1, 3]",1,0,15
+c385a199-0bb19524,data/bdd100k_sample/masks/road/c385a199-0bb19524_road_mask.png,"[0, 1, 3]",1,0,9
+c39f04ad-07b3e09f,data/bdd100k_sample/masks/road/c39f04ad-07b3e09f_road_mask.png,"[0, 1]",1,0,0
+c422771c-1619481d,data/bdd100k_sample/masks/road/c422771c-1619481d_road_mask.png,"[0, 1, 2, 3]",1,1,6
+c43daa45-612283ce,data/bdd100k_sample/masks/road/c43daa45-612283ce_road_mask.png,"[0, 1, 3]",1,0,1
+c44d8c58-1e08c667,data/bdd100k_sample/masks/road/c44d8c58-1e08c667_road_mask.png,"[0, 1]",1,0,0
+c44e7068-cc04270e,data/bdd100k_sample/masks/road/c44e7068-cc04270e_road_mask.png,"[0, 1, 2, 3]",1,1,15
+c482a775-8e9c09c8,data/bdd100k_sample/masks/road/c482a775-8e9c09c8_road_mask.png,"[0, 1, 2, 3]",1,2,11
+c48ba79f-a2bf2dcf,data/bdd100k_sample/masks/road/c48ba79f-a2bf2dcf_road_mask.png,"[0, 1, 3]",1,0,4
+c4a19ba6-872ab53e,data/bdd100k_sample/masks/road/c4a19ba6-872ab53e_road_mask.png,"[0, 1, 3]",1,0,16
+c4e92086-e0ea5438,data/bdd100k_sample/masks/road/c4e92086-e0ea5438_road_mask.png,"[0, 1, 3]",1,0,6
+c53986c1-9107e7a9,data/bdd100k_sample/masks/road/c53986c1-9107e7a9_road_mask.png,"[0, 1]",1,0,0
+c589f726-1a6459e8,data/bdd100k_sample/masks/road/c589f726-1a6459e8_road_mask.png,"[0, 1, 2, 3]",1,2,9
+c5a4ccc0-87c6df6e,data/bdd100k_sample/masks/road/c5a4ccc0-87c6df6e_road_mask.png,"[0, 1, 2, 3]",1,2,10
+c5caf169-f75db8a9,data/bdd100k_sample/masks/road/c5caf169-f75db8a9_road_mask.png,"[0, 1, 3]",1,0,1
+c605bc6e-b329a5c1,data/bdd100k_sample/masks/road/c605bc6e-b329a5c1_road_mask.png,"[0, 1, 2, 3]",1,2,4
+c614250f-060df27c,data/bdd100k_sample/masks/road/c614250f-060df27c_road_mask.png,"[0, 1, 2, 3]",1,1,3
+c64dd3d9-3981f6e3,data/bdd100k_sample/masks/road/c64dd3d9-3981f6e3_road_mask.png,"[0, 1, 2, 3]",1,2,11
+c65d48bf-be0f479e,data/bdd100k_sample/masks/road/c65d48bf-be0f479e_road_mask.png,"[0, 1, 2, 3]",1,2,4
+c66cd6fa-bd40ffc6,data/bdd100k_sample/masks/road/c66cd6fa-bd40ffc6_road_mask.png,"[0, 1, 3]",1,0,2
+c6af6422-517e663a,data/bdd100k_sample/masks/road/c6af6422-517e663a_road_mask.png,"[0, 1, 3]",1,0,6
+c7284932-c3a7badf,data/bdd100k_sample/masks/road/c7284932-c3a7badf_road_mask.png,"[0, 1, 3]",1,0,6
+c737e602-e8793fdc,data/bdd100k_sample/masks/road/c737e602-e8793fdc_road_mask.png,"[0, 1, 3]",1,0,12
+c7472294-e121cc79,data/bdd100k_sample/masks/road/c7472294-e121cc79_road_mask.png,"[0, 1, 3]",1,0,2
+c752e922-355b0f70,data/bdd100k_sample/masks/road/c752e922-355b0f70_road_mask.png,"[0, 1, 3]",1,0,10
+c760a824-730269a3,data/bdd100k_sample/masks/road/c760a824-730269a3_road_mask.png,"[0, 1, 2, 3]",1,1,7
+c76fbaa1-cd6c2860,data/bdd100k_sample/masks/road/c76fbaa1-cd6c2860_road_mask.png,"[0, 1, 3]",1,0,2
+c776d10b-06d930cf,data/bdd100k_sample/masks/road/c776d10b-06d930cf_road_mask.png,"[0, 1, 3]",1,0,1
+c78f7d9c-783ee02d,data/bdd100k_sample/masks/road/c78f7d9c-783ee02d_road_mask.png,"[0, 1, 3]",1,0,7
+c7922063-76dde2db,data/bdd100k_sample/masks/road/c7922063-76dde2db_road_mask.png,"[0, 1, 2, 3]",1,3,9
+c7930146-1a9e5399,data/bdd100k_sample/masks/road/c7930146-1a9e5399_road_mask.png,"[0, 1, 3]",1,0,3
+c7d72934-2162b615,data/bdd100k_sample/masks/road/c7d72934-2162b615_road_mask.png,"[0, 1, 2, 3]",1,1,5
+c7dab685-05c2f1df,data/bdd100k_sample/masks/road/c7dab685-05c2f1df_road_mask.png,"[0, 1, 2, 3]",1,1,13
+c80bf9a4-757fadcb,data/bdd100k_sample/masks/road/c80bf9a4-757fadcb_road_mask.png,"[0, 1, 2, 3]",1,2,9
+c82b8f6c-0e90f4f7,data/bdd100k_sample/masks/road/c82b8f6c-0e90f4f7_road_mask.png,"[0, 1, 2, 3]",1,1,6
+c8359900-96959e0f,data/bdd100k_sample/masks/road/c8359900-96959e0f_road_mask.png,"[0, 1, 3]",1,0,6
+c838d26c-769b5f1b,data/bdd100k_sample/masks/road/c838d26c-769b5f1b_road_mask.png,"[0, 1, 2, 3]",1,2,10
+c85d1e8c-a96baacd,data/bdd100k_sample/masks/road/c85d1e8c-a96baacd_road_mask.png,"[0, 1, 2, 3]",1,1,7
+c889c950-53fabe91,data/bdd100k_sample/masks/road/c889c950-53fabe91_road_mask.png,"[0, 1, 2, 3]",1,1,5
+c889c950-865ca5b6,data/bdd100k_sample/masks/road/c889c950-865ca5b6_road_mask.png,"[0, 1, 2, 3]",1,2,6
+c8c21a87-5eb41ad6,data/bdd100k_sample/masks/road/c8c21a87-5eb41ad6_road_mask.png,"[0, 3]",0,0,3
+c8c40f8e-20c429b3,data/bdd100k_sample/masks/road/c8c40f8e-20c429b3_road_mask.png,"[0, 3]",0,0,3
+c926408d-366b16ee,data/bdd100k_sample/masks/road/c926408d-366b16ee_road_mask.png,"[0, 1, 2, 3]",1,1,4
+c9557697-e1fc666a,data/bdd100k_sample/masks/road/c9557697-e1fc666a_road_mask.png,"[0, 1, 2, 3]",1,3,16
+c95fecc3-4a1dd709,data/bdd100k_sample/masks/road/c95fecc3-4a1dd709_road_mask.png,"[0, 1, 3]",1,0,10
+c97fc7da-ed179cad,data/bdd100k_sample/masks/road/c97fc7da-ed179cad_road_mask.png,"[0, 1, 3]",1,0,5
+c981c004-35dc44b9,data/bdd100k_sample/masks/road/c981c004-35dc44b9_road_mask.png,"[0, 1, 3]",1,0,1
+c98a01d0-a1e7bb72,data/bdd100k_sample/masks/road/c98a01d0-a1e7bb72_road_mask.png,"[0, 1]",1,0,0
+c994e726-d8b6115b,data/bdd100k_sample/masks/road/c994e726-d8b6115b_road_mask.png,"[0, 1, 3]",1,0,1
+c9d6dbc7-edc72471,data/bdd100k_sample/masks/road/c9d6dbc7-edc72471_road_mask.png,"[0, 1, 3]",1,0,8
+c9de245d-d0bf2816,data/bdd100k_sample/masks/road/c9de245d-d0bf2816_road_mask.png,"[0, 1, 2, 3]",1,2,8
+c9fb1a4c-0bd0ea9d,data/bdd100k_sample/masks/road/c9fb1a4c-0bd0ea9d_road_mask.png,"[0, 1, 3]",1,0,7
+ca17cd93-f9c06b09,data/bdd100k_sample/masks/road/ca17cd93-f9c06b09_road_mask.png,"[0, 1, 2, 3]",1,2,10
+ca28f275-cac4f254,data/bdd100k_sample/masks/road/ca28f275-cac4f254_road_mask.png,"[0, 2, 3]",0,1,4
+ca40ddd3-f81f28e9,data/bdd100k_sample/masks/road/ca40ddd3-f81f28e9_road_mask.png,"[0, 2, 3]",0,2,4
+ca656c47-e483f464,data/bdd100k_sample/masks/road/ca656c47-e483f464_road_mask.png,"[0, 1, 3]",1,0,2
+ca679a1e-cee7f0bc,data/bdd100k_sample/masks/road/ca679a1e-cee7f0bc_road_mask.png,"[0, 1, 3]",1,0,2

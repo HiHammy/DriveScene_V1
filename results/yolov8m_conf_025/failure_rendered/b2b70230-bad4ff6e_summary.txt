@@ -1,0 +1,25 @@
+Sample ID: b2b70230-bad4ff6e
+Scene: parking lot
+Weather: partly cloudy
+Time of day: daytime
+
+Overall:
+  GT objects: 32
+  YOLO predictions: 18
+  True positives: 11
+  False positives: 7
+  False negatives: 21
+  Precision: 0.611
+  Recall: 0.344
+
+True positives by class:
+  car: 11
+
+False negatives (missed objects) by class:
+  car: 10
+  traffic light: 10
+  person: 1
+
+False positives by class:
+  car: 4
+  truck: 3

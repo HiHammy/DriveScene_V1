@@ -1,0 +1,11 @@
+sample_id,gt_count,pred_count,true_positives,false_positives,false_negatives,precision,recall,weather,scene,time_of_day,image_path,label_path,failure_score
+bcf55067-920ad457,45,12,10,2,35,0.8333333333333334,0.2222222222222222,clear,residential,daytime,data/bdd100k_sample/images/val/bcf55067-920ad457.jpg,data/bdd100k_sample/labels/detection/bcf55067-920ad457.json,72
+c1557ff7-0103f652,37,11,8,3,29,0.7272727272727273,0.2162162162162162,clear,city street,night,data/bdd100k_sample/images/val/c1557ff7-0103f652.jpg,data/bdd100k_sample/labels/detection/c1557ff7-0103f652.json,61
+c7922063-76dde2db,36,13,9,4,27,0.6923076923076923,0.25,overcast,city street,daytime,data/bdd100k_sample/images/val/c7922063-76dde2db.jpg,data/bdd100k_sample/labels/detection/c7922063-76dde2db.json,58
+bc2552ff-c72260e0,33,7,6,1,27,0.8571428571428571,0.1818181818181818,clear,city street,daytime,data/bdd100k_sample/images/val/bc2552ff-c72260e0.jpg,data/bdd100k_sample/labels/detection/bc2552ff-c72260e0.json,55
+b803d91d-17b149ce,40,24,17,7,23,0.7083333333333334,0.425,snowy,city street,daytime,data/bdd100k_sample/images/val/b803d91d-17b149ce.jpg,data/bdd100k_sample/labels/detection/b803d91d-17b149ce.json,53
+bb97c366-2adf3cdc,35,18,12,6,23,0.6666666666666666,0.3428571428571428,overcast,city street,daytime,data/bdd100k_sample/images/val/bb97c366-2adf3cdc.jpg,data/bdd100k_sample/labels/detection/bb97c366-2adf3cdc.json,52
+bd626633-ad3626a7,33,11,9,2,24,0.8181818181818182,0.2727272727272727,clear,city street,night,data/bdd100k_sample/images/val/bd626633-ad3626a7.jpg,data/bdd100k_sample/labels/detection/bd626633-ad3626a7.json,50
+c4a19ba6-872ab53e,38,16,14,2,24,0.875,0.3684210526315789,undefined,city street,daytime,data/bdd100k_sample/images/val/c4a19ba6-872ab53e.jpg,data/bdd100k_sample/labels/detection/c4a19ba6-872ab53e.json,50
+b2b70230-bad4ff6e,32,19,11,8,21,0.5789473684210527,0.34375,partly cloudy,parking lot,daytime,data/bdd100k_sample/images/val/b2b70230-bad4ff6e.jpg,data/bdd100k_sample/labels/detection/b2b70230-bad4ff6e.json,50
+c1ed2bc1-883eb236,31,15,9,6,22,0.6,0.2903225806451613,snowy,city street,night,data/bdd100k_sample/images/val/c1ed2bc1-883eb236.jpg,data/bdd100k_sample/labels/detection/c1ed2bc1-883eb236.json,50

@@ -1,0 +1,78 @@
+# macOS
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Large datasets and local footage
+data/*
+!data/manifests/
+!data/manifests/*.csv
+
+# Model checkpoints and downloaded weights
+models/
+*.pt
+*.pth
+
+# Generated result images
+results/**/*.jpg
+results/**/*.jpeg
+results/**/*.png
+
+# Archives and temporary files
+*.zip
+project_tree.txt
+
+# Local project inspection files
+git_status_current.txt
+project_tree_current.txt
+tracked_results.txt
+
+# Generated benchmark internals
+results/benchmark/detection_survival/
+results/benchmark/detection_survival_recall015/
+results/benchmark/evaluations/
+results/benchmark/ground_truth/
+results/benchmark/raw_evaluations/
+results/benchmark/raw_runs/
+results/benchmark/runs/
+results/benchmark/tracker_tuning/
+results/benchmark/tracker_tuning_evaluations/
+
+# Large/generated tracking artifacts
+results/tracking/**/*.mp4
+results/tracking/**/bytetrack_predictions.csv
+results/tracking/**/ground_truth_tracks.csv
+results/tracking/**/tracking_eval_matches.csv
+
+# Local project inspection files
+git_status_current.txt
+project_tree_current.txt
+tracked_results.txt
+
+# Generated benchmark internals
+results/benchmark/detection_survival/
+results/benchmark/detection_survival_recall015/
+results/benchmark/evaluations/
+results/benchmark/ground_truth/
+results/benchmark/raw_evaluations/
+results/benchmark/raw_runs/
+results/benchmark/runs/
+results/benchmark/tracker_tuning/
+results/benchmark/tracker_tuning_evaluations/
+
+# Large/generated tracking artifacts
+results/tracking/**/*.mp4
+results/tracking/**/bytetrack_predictions.csv
+results/tracking/**/ground_truth_tracks.csv
+results/tracking/**/tracking_eval_matches.csv
+
+# Additional local V1 diagnostics
+results/benchmark/detector_only_class_predictions.csv
+results/benchmark/sequence_inventory.json
+
+# Preserve existing committed tracking summaries, but ignore new/generated V1 tracking outputs
+results/tracking/**

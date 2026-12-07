@@ -1,0 +1,13 @@
+benchmark_category,video_id,sequence_name,frame_count,weather,scene,timeofday,archive_files,compressed_mib,uncompressed_mib
+rainy,100,b2036451-aa924fd1,202,rainy,residential,dawn/dusk,202,23.83,23.9
+rainy,121,b20eae11-149766ce,203,rainy,city street,night,203,14.29,14.42
+snowy,101,b204a5c1-05981158,102,snowy,city street,daytime,102,20.03,20.07
+snowy,159,b237db93-fab44bf2,203,snowy,highway,daytime,203,23.65,23.92
+night,189,b2505382-549785d3,202,clear,city street,night,202,10.11,10.3
+night,55,b1e62c91-eca210a9,203,clear,residential,night,203,15.54,15.62
+highway_day,81,b1f4491b-cf446195,202,overcast,highway,daytime,202,21.79,21.88
+highway_day,60,b1ea0ae4-4f770228,202,partly cloudy,highway,daytime,202,21.95,22.01
+residential_day,54,b1e3e9f5-92377424,203,clear,residential,daytime,203,35.35,35.43
+residential_day,110,b20b69d2-650e674d,202,clear,residential,daytime,202,39.38,39.48
+city_day,151,b22f385b-5d7e5202,202,overcast,city street,daytime,202,34.15,34.23
+city_day,157,b2331b83-a28e6b57,203,clear,city street,daytime,203,29.61,29.81
