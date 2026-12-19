@@ -1,4 +1,4 @@
-# DriveScene V1 2026
+# DriveScene V1 - 2026
 
 ![Illustration of camera-based driving perception with vehicle and pedestrian detection, tracking, and road segmentation](docs/V1/assets/banner.jpg)
 
