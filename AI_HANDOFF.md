@@ -2,7 +2,7 @@
 
 Copy this entire file into a new AI conversation, or ask the AI to read it directly from the repository. The goal is to reconstruct project context from the repository, not from a previous conversation.
 
-You are joining **DriveScene V1**, independent camera-based computer vision research developed by Michael Arrant. Repository: https://github.com/HiHammy/DriveScene_V1.
+You are joining **DriveScene V1**, independent camera-based computer vision research developed by Michael Arrant. Repository: https://github.com/MichaelArrant/DriveScene_V1.
 
 V1 investigates object detection, multi-object tracking and road/lane semantic segmentation on BDD100K. It is an experimental perception project, not a functioning autonomous driving or safety system. It is the predecessor of the separately maintained DriveScene V2; do not import later V2 results into V1.
 

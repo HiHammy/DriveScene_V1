@@ -69,7 +69,7 @@ F1 balances precision and recall. IoU measures overlap with the reference annota
 Clone the repository and install the dependencies:
 
 ```bash
-git clone https://github.com/HiHammy/DriveScene_V1.git
+git clone https://github.com/MichaelArrant/DriveScene_V1.git
 cd DriveScene_V1
 python3 -m venv .venv
 source .venv/bin/activate
