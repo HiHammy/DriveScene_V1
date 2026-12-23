@@ -2,7 +2,7 @@
 
 **Earlier observations (t−2, t−1) → Current observation (t)**
 
-![Illustrative top-down view of vehicles retaining IDs 17 and 24 across three successive observations.](../../assets/v1-multi-object-tracking-concept.jpg)
+![Illustrative top-down view of vehicles retaining IDs 17 and 24 across three successive observations.](../../assets/v1-temporal-identity-concept.jpg)
 
 *Concept illustration — Faded vehicles represent earlier observations; solid vehicles represent the current observation. Each vehicle retains its ID (17 or 24) across time, illustrating temporal association rather than independent detections. This illustration is shared with DriveScene V2; actual V1 research outputs appear in the gallery.*
 
