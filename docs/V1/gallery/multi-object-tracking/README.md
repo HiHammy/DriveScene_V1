@@ -6,8 +6,6 @@
 
 *Concept illustration — Left: earlier frame. Right: later frame. The same vehicles retain the same IDs (12 and 24) as their positions change. This illustrates association across time, rather than independent detection in just one frame. Not a measured research output.*
 
-[All visual galleries](../../Visuals.md) · [Project overview](../../../../README.md)
-
 **Research question:** Can detections be associated across successive frames while retaining useful observations and persistent object identities?
 
 **What we tried:** YOLOv8m detections with ByteTrack; raw-versus-tracked comparisons and investigation of track activation, confidence settings, lost detections and identity switches.
@@ -18,14 +16,17 @@
 
 **What this does not prove:** These box-matching statistics do not by themselves quantify identity persistence, and a single tracked still cannot establish tracking accuracy or operational reliability.
 
-## Visual demonstrations
+## Research materials
 
-[Open screenshots and original research examples](Visuals.md).
+**[Visual Gallery](Visuals.md) · [Capability Report (PDF excerpt, 16 pages)](Report_Excerpt.pdf)**
 
-## Evidence and navigation
+The capability report reproduces selected original V1 report pages; shared methodology and limitations may overlap other excerpts.
 
-- [Technical report (PDF)](../../DriveScene_V1_FinalReport.pdf)
+## Supporting evidence
+
 - [Experimental results](../../Experimental_Results.md#tracking-failure-investigation) — measured development comparisons.
 - [Raw versus tracked results](../../../../results/benchmark/raw_vs_tracked_overall.csv) · [Comparison plot](../../../../results/benchmark/plots/06_raw_yolo_vs_bytetrack.pdf)
 - [Project development log](../../V1_project_log.md)
 - [Source code](../../../../src/) · [Configurations](../../../../configs/)
+
+[Full V1 Technical Report (46 pages)](../../DriveScene_V1_FinalReport.pdf) · [V1 Home](../../../../README.md)

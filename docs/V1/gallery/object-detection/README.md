@@ -4,8 +4,6 @@
 
 *Concept illustration — Recognizing object classes and bounding boxes in a single camera frame, not linking identities over time. Not a measured research output.*
 
-[All visual galleries](../../Visuals.md) · [Project overview](../../../../README.md)
-
 **Research question:** Compare camera-based object detectors and confidence thresholds on the BDD100K development benchmark.
 
 **What we tried:** YOLOv8m, YOLO11m and RT-DETR-L, with confidence sweeps and analysis by time of day, class and object size.
@@ -16,14 +14,17 @@
 
 **What this does not prove:** The small detector ranking difference does not establish superiority on an independent test set, nor was controlled real-time inference performance benchmarked.
 
-## Visual demonstrations
+## Research materials
 
-[Open screenshots and original research examples](Visuals.md).
+**[Visual Gallery](Visuals.md) · [Capability Report (PDF excerpt, 20 pages)](Report_Excerpt.pdf)**
 
-## Evidence and navigation
+The capability report reproduces selected original V1 report pages; shared methodology and limitations may overlap other excerpts.
 
-- [Technical report (PDF)](../../DriveScene_V1_FinalReport.pdf)
+## Supporting evidence
+
 - [Experimental results](../../Experimental_Results.md#object-detection-benchmark) — measured development comparisons.
 - [Detector benchmark plots](../../../../results/benchmark/plots/) · [Archived predictions](../../../../results/yolov8m_conf_015/yolo_predictions.csv)
 - [Project development log](../../V1_project_log.md)
 - [Source code](../../../../src/) · [Configurations](../../../../configs/)
+
+[Full V1 Technical Report (46 pages)](../../DriveScene_V1_FinalReport.pdf) · [V1 Home](../../../../README.md)

@@ -1,10 +1,10 @@
 # DriveScene V1 — Visual gallery
 
-[Project overview](../../README.md) · [Technical report](DriveScene_V1_FinalReport.pdf) · [Detailed experimental results](Experimental_Results.md)
+[V1 Home](../../README.md) · [Full V1 Technical Report (46 pages)](DriveScene_V1_FinalReport.pdf) · [Full Experimental Results](Experimental_Results.md)
 
 ## Three core perception capabilities
 
-These concept illustrations explain each task at a glance. **They are not experimental results.** Select **Capability Overview** for the research question, methods, decisions, results and limitations. Select a cover or **Visual Gallery** for the actual archived outputs. The naming and navigation follow the DriveScene V2 documentation structure.
+These concept illustrations explain each task at a glance. **They are not experimental results.** Select **Capability Overview** for the research question, methods, decisions, results and limitations. Select a cover or **Visual Gallery** for the actual archived outputs. Each overview includes a focused excerpt of the original V1 technical report.
 
 <table>
 <tr>

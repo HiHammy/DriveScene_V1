@@ -1,0 +1,74 @@
+[
+  {
+    "asset": "detect-urban-day.jpg",
+    "sample_id": "b1ff4656-ebcfeb35",
+    "time_of_day": "daytime",
+    "weather": "overcast",
+    "scene": "city street",
+    "displayed_boxes": 4,
+    "confidence_min": 0.2
+  },
+  {
+    "asset": "detect-highway-day.jpg",
+    "sample_id": "b205eb4d-f84aaa1a",
+    "time_of_day": "daytime",
+    "weather": "clear",
+    "scene": "highway",
+    "displayed_boxes": 11,
+    "confidence_min": 0.2
+  },
+  {
+    "asset": "detect-residential-day.jpg",
+    "sample_id": "b1dce572-c6a8cb5e",
+    "time_of_day": "daytime",
+    "weather": "clear",
+    "scene": "residential",
+    "displayed_boxes": 13,
+    "confidence_min": 0.2
+  },
+  {
+    "asset": "detect-city-night.jpg",
+    "sample_id": "b1ceb32e-3f481b43",
+    "time_of_day": "night",
+    "weather": "clear",
+    "scene": "city street",
+    "displayed_boxes": 8,
+    "confidence_min": 0.2
+  },
+  {
+    "asset": "detect-rain-night.jpg",
+    "sample_id": "b23f7012-32d284ce",
+    "time_of_day": "night",
+    "weather": "rainy",
+    "scene": "city street",
+    "displayed_boxes": 8,
+    "confidence_min": 0.2
+  },
+  {
+    "asset": "detect-snowy-highway.jpg",
+    "sample_id": "b5cd3939-4a911068",
+    "time_of_day": "daytime",
+    "weather": "snowy",
+    "scene": "highway",
+    "displayed_boxes": 15,
+    "confidence_min": 0.2
+  },
+  {
+    "asset": "detect-dawn-dusk.jpg",
+    "sample_id": "b394dd7a-db2b62a1",
+    "time_of_day": "dawn/dusk",
+    "weather": "clear",
+    "scene": "city street",
+    "displayed_boxes": 4,
+    "confidence_min": 0.2
+  },
+  {
+    "asset": "detect-parking-lot.jpg",
+    "sample_id": "b2b70230-bad4ff6e",
+    "time_of_day": "daytime",
+    "weather": "partly cloudy",
+    "scene": "parking lot",
+    "displayed_boxes": 20,
+    "confidence_min": 0.2
+  }
+]
