@@ -6,9 +6,12 @@ Independent computer vision research by **Michael Arrant**. DriveScene V1 invest
 
 ## Explore DriveScene V1
 
-- **[Visual Gallery & Research Overviews](docs/V1/Visuals.md)** — Explore the three core perception capabilities, research methods, experimental results and visual demonstrations.
-- **[Project Video Overview](https://www.youtube.com/watch?v=-aNRKurDHWU)** — Watch a walkthrough of the perception pipeline and research findings.
-- **[Full Technical Report (PDF)](docs/V1/DriveScene_V1_FinalReport.pdf)** — Review the detailed methodology, quantitative evaluation and engineering limitations.
+> [!NOTE]
+> **Start here — [Visual Gallery & Research Overviews](docs/V1/Visuals.md)**
+>
+> Explore object detection, multi-object tracking, and road and lane segmentation through research overviews, archived screenshots and quantitative results.
+
+**[▶ YouTube Overview](https://www.youtube.com/watch?v=-aNRKurDHWU)** · **[▤ Full Technical PDF](docs/V1/DriveScene_V1_FinalReport.pdf)**
 
 ## Project overview
 
