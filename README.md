@@ -6,7 +6,6 @@ Independent computer vision research by **Michael Arrant**. DriveScene V1 invest
 
 ## Explore DriveScene V1
 
-> [!NOTE]
 > **Start here — [Visual Gallery & Research Overviews](docs/V1/Visuals.md)**
 >
 > Explore object detection, multi-object tracking, and road and lane segmentation through research overviews, archived screenshots and quantitative results.
