@@ -10,19 +10,21 @@ Independent computer vision research by **Michael Arrant**. DriveScene V1 invest
 
 ## Project overview
 
-### Object detection
+Three core computer vision capabilities:
+
+## Object Detection
 
 Recognize vehicles, pedestrians and other objects in a camera image. Each bounding box shows where the model believes an object is, its predicted class and confidence score.
 
 ![Actual V1 YOLOv8m detection output with boxes and confidence scores](docs/V1/assets/object-detection.jpg)
 
-### Multi-object tracking
+## Multi-Object Tracking
 
 Follow detected objects over successive frames, assigning an ID to each object. In this example, ID 71 is the silver car ahead; tracking aims to retain that identity as the scene changes.
 
 ![Actual V1 YOLO and ByteTrack output with track identities](docs/V1/assets/object-tracking.jpg)
 
-### Road and lane semantic segmentation
+## Road and Lane Semantic Segmentation
 
 Classify individual image pixels to estimate the layout of the road. In the DeepLabV3 prediction below, blue marks the main drivable area, purple marks alternative drivable area and yellow marks lane markings. The colored areas are model estimates, not verified safe driving space.
 
