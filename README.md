@@ -6,8 +6,6 @@ Independent computer vision research by **Michael Arrant**. DriveScene V1 invest
 
 [**Technical report (PDF)**](docs/V1/DriveScene_V1_FinalReport.pdf) · [**Project Video Overview**](https://www.youtube.com/watch?v=-aNRKurDHWU) · [**Visual gallery**](docs/V1/Visuals.md)
 
-[AI handoff — catch up a new AI on this project](AI_HANDOFF.md)
-
 ## Project overview
 
 Three core computer vision capabilities:
