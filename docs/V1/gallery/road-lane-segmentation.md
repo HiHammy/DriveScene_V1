@@ -1,27 +1,5 @@
-# DriveScene V1 — Road and Lane Semantic Segmentation
+# Road and Lane Semantic Segmentation
 
-[All visual galleries](../Visuals.md) · [Project overview](../../../README.md) · [Technical report](../DriveScene_V1_FinalReport.pdf) · [Experimental results](../Experimental_Results.md#semantic-segmentation)
+This gallery now uses the shared DriveScene documentation structure.
 
-![Illustrative semantic regions showing blue main drivable area, purple alternative drivable area and yellow lane markings.](../assets/v1-road-lane-segmentation-concept.jpg)
-
-*Concept illustration — explains the task; not a model output or experimental evidence.*
-
-## How we did it
-
-Convert BDD100K annotations into pixel-level training masks, investigate U-Net training and loss behavior, and compare U-Net with pretrained DeepLabV3. Evaluate class-level intersection-over-union (IoU), including the thin lane-marking class. [Read the experimental results and comparisons](../Experimental_Results.md#semantic-segmentation).
-
-## Actual archived research examples
-
-![DeepLabV3 pixel-level predictions over the camera image](../assets/road-lane-segmentation.jpg)
-
-Each pixel is assigned a semantic class, rather than enclosing objects in rectangles. Blue marks the predicted main drivable area, purple marks alternative drivable area and yellow marks lane-marking pixels. These are estimated labels, not verified free space.
-
-### Original comparison
-
-![Original image, human annotation, and DeepLabV3 prediction from left to right](../assets/segmentation-comparison.jpg)
-
-Left: camera image. Middle: human-annotated ground truth. Right: DeepLabV3 prediction. The mask matches the broad road layout but the yellow lane markings are imperfect.
-
-Source: archived documentary asset C:/Users/Michael/DriveScene-Video/public/continuation-assets/segmentation_success_deeplabv3.jpg. The single image above is a crop of the prediction panel; the original comparison is retained here.
-
-See the [quantitative segmentation results](../Experimental_Results.md#semantic-segmentation) for class-level IoU and limitations.
+[Capability Overview](road-lane-segmentation/README.md) · [Visual Gallery](road-lane-segmentation/Visuals.md) · [All visual galleries](../Visuals.md)
