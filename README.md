@@ -4,7 +4,11 @@
 
 Independent computer vision research by **Michael Arrant**. DriveScene V1 investigates how camera-based perception detects objects, follows them over time and identifies road and lane regions using BDD100K driving data. The emphasis is on measuring performance, understanding failure cases and evaluating improvements — **not a road-ready driving system**.
 
-[**Technical report (PDF)**](docs/V1/DriveScene_V1_FinalReport.pdf) · [**Project Video Overview**](https://www.youtube.com/watch?v=-aNRKurDHWU) · [**Visual gallery**](docs/V1/Visuals.md)
+## Explore DriveScene V1
+
+- **[Visual Gallery & Research Overviews](docs/V1/Visuals.md)** — Explore the three core perception capabilities, research methods, experimental results and visual demonstrations.
+- **[Project Video Overview](https://www.youtube.com/watch?v=-aNRKurDHWU)** — Watch a walkthrough of the perception pipeline and research findings.
+- **[Full Technical Report (PDF)](docs/V1/DriveScene_V1_FinalReport.pdf)** — Review the detailed methodology, quantitative evaluation and engineering limitations.
 
 ## Project overview
 
