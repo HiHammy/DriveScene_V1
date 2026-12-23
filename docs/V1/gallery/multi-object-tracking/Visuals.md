@@ -1,10 +1,10 @@
 # Multi-Object Tracking — Visual Gallery
 
-**Earlier frame (left) → Later frame (right)**
+**Earlier observations (t−2, t−1) → Current observation (t)**
 
-![Illustrative earlier and later road-camera frames with matching ID 12 and ID 24.](../../assets/v1-multi-object-tracking-concept.jpg)
+![Illustrative top-down view of vehicles retaining IDs 17 and 24 across three successive observations.](../../assets/v1-multi-object-tracking-concept.jpg)
 
-*Concept illustration — Left: earlier frame. Right: later frame. The same vehicles retain the same IDs (12 and 24) as their positions change. This illustrates association across time, rather than independent detection in just one frame. Not a measured research output.*
+*Concept illustration — Faded vehicles represent earlier observations; solid vehicles represent the current observation. Each vehicle retains its ID (17 or 24) across time, illustrating temporal association rather than independent detections. This illustration is shared with DriveScene V2; actual V1 research outputs appear in the gallery.*
 
 **[Capability Overview](README.md) · [Capability Report (PDF excerpt)](Report_Excerpt.pdf)**
 
